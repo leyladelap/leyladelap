@@ -28,22 +28,6 @@ const offers = [
     links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }],
   },
   {
-    title: "Meditación y breathwork",
-    summary: "Online, en vivo",
-    label: "ONLINE",
-    body: "Acompañamiento en vivo para respirar, sentir y habitarte, sin tener que entender todo lo que estás viviendo. Todos los días, 5:00 a 8:00 pm, 45 minutos.",
-    price: "$25 USD",
-    links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }],
-  },
-  {
-    title: "Tu plan meditativo gratis",
-    summary: "Diseñado para ti · a tu ritmo",
-    label: "ONLINE",
-    body: "Respondes unas preguntas sobre tu momento y yo diseño tu plan meditativo: qué meditar, qué ejercicios hacer y en qué orden. Tú lo sigues a tu ritmo, desde donde estés, con tracker de tus prácticas. gratis.",
-    price: "gratis",
-    links: [{ label: "Instagram", href: "/plan" }],
-  },
-  {
     title: "Meditaciones",
     summary: "Para escuchar cuando las necesites",
     label: "SPOTIFY · YOUTUBE",

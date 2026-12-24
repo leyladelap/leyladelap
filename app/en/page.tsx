@@ -19,8 +19,6 @@ const collage = [
 ];
 const offers = [
   { title: "Sensory therapy", summary: "Sound bath · tea", label: "MÉRIDA", body: "In-person 1:1 session in Mérida to turn down the noise and truly rest. Sound bath with drum, singing bowl, rain stick and maracas, gentle yoga stretches, and tea. You leave lighter, with a quieter mind and a looser body. Tuesdays and Thursdays, 5:00 to 7:00 pm. 90 minutes, $55 USD. Package of 4 sessions: $200 USD. You can also gift a session.", price: "$55 USD", links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }] },
-  { title: "Meditation and breathwork", summary: "Online, live", label: "ONLINE", body: "Live accompaniment to breathe, feel, and inhabit yourself, without having to understand everything you are living. Every day, 5:00 to 8:00 pm (Mérida time), 45 minutes, in English or Spanish.", price: "$25 USD", links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }] },
-  { title: "Your free meditation plan", summary: "7 days · at your own pace", label: "ONLINE", body: "Answer a few questions about where you are and build your 7-day plan, with 10 to 15 minute daily practices for beginners and a tracker for your practices. Free.", price: "free", links: [{ label: "Make my free plan", href: "/en/plan" }] },
   { title: "Meditations", summary: "To listen whenever you need them", label: "SPOTIFY · YOUTUBE", body: "Meditations and reflections to accompany you in audio, whenever you need them.", price: "", links: [{ label: "Listen on Spotify", href: "https://open.spotify.com/show/1IOIyOneCAObBoqus3eaj1" }, { label: "Watch on YouTube", href: "https://www.youtube.com/channel/UC4pfigR03OvVJLAVjJPQZSw" }] },
 ];
 export default function HomeEn() {
