@@ -1,0 +1,41 @@
+export const metadata = { title: "Casa Interior | Leyla de la Peña", description: "Acompañamiento online de meditación y breathwork. 3 y 6 meses." };
+const reviews = [
+  "Al terminar me sentí muy tranquilo, estaba sorprendido de hecho hasta mi confianza subió por momentos y me reí y estuve muy bien.",
+  "Me encanta el acompañamiento porque das las herramientas para yo poderlas utilizar por mi propia cuenta.",
+  "Es un espacio para soltar toda preocupación externa, no sabes cuánto lo disfruto.",
+  "Me siento muy ligero y he sido más consciente de mis respiraciones estos últimos días.",
+  "Es algo que quiero seguir implementando en mi vida diaria, pero acompañada también porque las veces que he ido contigo, me enseñas muchísimo.",
+  "Está muy dinámico el que me pongas actividades, el dibujar, escribir, dejarme expresarme. Siento que es un espacio donde puedo abrirme por completo, me siento en la confianza.",
+  "Los mejores minutos de mi día. Y la voz mega hermosa y dulce.",
+];
+export default function CasaInterior() {
+  return <main className="casa-page">
+    <a className="casa-back" href="/">← leyladelap.com</a>
+    <p className="section-kicker">CASA INTERIOR · ACOMPAÑAMIENTO ONLINE</p>
+    <h1>Meditar cambia tu vida. Hacerlo acompañada, la transforma.</h1>
+    <p className="casa-intro">Menos ruido mental. Más calma, más claridad y más capacidad de elegirte en tu día a día. En Casa Interior meditas conmigo en vivo, 2 veces por semana, con un seguimiento pensado para que la práctica se quede en tu vida, no solo en la clase.</p>
+    <section><h2>Cómo funciona</h2><ol>
+      <li><strong>Clases online 1:1 de 45 minutos</strong>, meditación y breathwork, 2 por semana en tu horario.</li>
+      <li><strong>Seguimiento real:</strong> preguntas y ejercicios entre sesiones para que lo vivas, no solo lo escuches.</li>
+      <li><strong>Herramientas tuyas:</strong> respiración, escritura y prácticas que puedes usar por tu cuenta, para siempre.</li>
+    </ol></section>
+    <section><h2>Para ti si…</h2><ul>
+      <li>Sientes mucho y tu mente no para.</li><li>Quieres empezar a meditar y sola no lo sostienes.</li>
+      <li>Estás en un momento de cambio y quieres acompañamiento, no solo información.</li></ul></section>
+    <section className="casa-prices"><h2>Elige tu proceso</h2>
+      <div><h3>3 meses</h3><p className="casa-price">$550 USD</p><p>24 clases online de 45 minutos + seguimiento.</p></div>
+      <div><h3>6 meses</h3><p className="casa-price">$1,000 USD</p><p>48 clases online de 45 minutos + seguimiento. La transformación completa.</p></div>
+      <p>$25 USD por clase. Pago por PayPal, de una vez o mensual.</p>
+      <a className="casa-cta" href="https://www.instagram.com/leyladelap/">quiero empezar →</a>
+    </section>
+    <section><h2>Lo que dicen quienes ya estuvieron</h2>
+      {reviews.map((r) => <blockquote key={r}>“{r}”</blockquote>)}
+      <p><a href="https://www.instagram.com/p/Dc9NnGEiVHc/">Ver las reviews en mi Instagram →</a></p>
+    </section>
+    <section className="casa-plan"><h2>¿Prefieres ir a tu ritmo?</h2>
+      <p><strong>Tu plan meditativo personalizado — $99 USD.</strong> Respondes unas preguntas sobre tu momento y yo diseño tu plan: qué meditar, qué ejercicios hacer y en qué orden. Tú lo sigues a tu ritmo, desde donde estés.</p>
+      <a className="casa-cta" href="https://www.instagram.com/leyladelap/">quiero mi plan →</a>
+    </section>
+    <footer><a href="mailto:universe@leyladelap.com">universe@leyladelap.com</a></footer>
+  </main>;
+}
