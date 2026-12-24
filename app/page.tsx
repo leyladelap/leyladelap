@@ -90,7 +90,7 @@ export default function Home() {
       <section className="casa-lead" aria-label="Casa Interior, acompañamiento">
         <p className="section-kicker">CASA INTERIOR · ACOMPAÑAMIENTO ONLINE</p>
         <h2>Empezar a meditar, acompañada.</h2>
-        <p>Menos ruido mental. Más calma, más claridad y más capacidad de elegirte en tu día a día. En Casa Interior tienes tu plan meditativo personalizado, 1 acompañamiento semanal conmigo en vivo y seguimiento por WhatsApp, pensado para que la práctica se quede en tu vida, no solo en el acompañamiento.</p>
+        <p>Una serie de herramientas y técnicas para encontrar el momento presente y reconectar contigo: respiración, dibujo libre, journaling con preguntas honestas, silencio, escaneo corporal, observar la luna o una vela, bailar sin pasos. Cada plan es distinto, según tu momento, para bajar el ruido y bajar el ritmo. Incluye tu plan personalizado, 1 acompañamiento semanal conmigo en vivo y seguimiento por WhatsApp.</p>
         <p className="casa-lead-detail">Acompañamiento online 1:1 de 45 minutos, en español o English · $25 USD por acompañamiento · 3 meses $450 USD · 6 meses $800 USD</p>
         <a className="casa-lead-cta" href="/casa-interior">quiero empezar →</a>
       </section>
@@ -122,7 +122,7 @@ export default function Home() {
           <span className="casa-hero-doodle">el protagonista ♡</span>
           <p className="section-kicker">CASA INTERIOR · <span className="offer-label">ONLINE</span></p>
           <h3>Empezar a meditar, acompañada.</h3>
-          <p>Para una transformación real, no sesiones sueltas. Menos ruido mental, más calma y más capacidad de elegirte en tu día a día, con seguimiento pensado para que la práctica se quede en tu vida.</p>
+          <p>Para una transformación real, no sesiones sueltas. Una serie de herramientas y técnicas para encontrar el momento presente y reconectar contigo, para bajar el ruido y bajar el ritmo. Cada plan es distinto según la persona: puede incluir respiración suave Nadi Shodhana y otros pranayamas, dibujo libre en hoja en blanco, journaling con preguntas honestas sin bien ni mal, sentarte en silencio y notar, escaneo corporal lento, observar la luna, la naturaleza o una vela, escribir lo que no puedes decir, una carta a tu niña o bailar sin pasos.</p>
           <ul>
             <li>Tu <strong>plan meditativo personalizado</strong>, diseñado para tu momento</li>
             <li><strong>1 acompañamiento online semanal</strong> conmigo, 45 minutos, en español o English</li>

@@ -42,7 +42,7 @@ export default function HomeEn() {
       <section className="casa-lead" aria-label="Casa Interior, accompaniment">
         <p className="section-kicker">CASA INTERIOR · ONLINE ACCOMPANIMENT</p>
         <h2>Starting to meditate, accompanied.</h2>
-        <p>Less mental noise. More calm, more clarity, and more capacity to choose yourself in your everyday life. In Casa Interior you get your personalized meditation plan, one weekly live accompaniment with me, and WhatsApp follow-up, designed so the practice stays in your life, not only in the accompaniment.</p>
+        <p>A series of tools and techniques to find the present moment and reconnect with yourself: breathing, free drawing, journaling with honest questions, silence, body scan, watching the moon or a candle, dancing with no steps. Every plan is different, made for where you are, to lower the noise and slow the pace. It includes your personalized plan, one weekly live accompaniment with me, and WhatsApp follow-up.</p>
         <p className="casa-lead-detail">1:1 online accompaniment, 45 minutes, in English or Spanish · $25 USD per accompaniment · 3 months $450 USD · 6 months $800 USD</p>
         <a className="casa-lead-cta" href="/en/casa-interior">I want to start →</a>
       </section>
@@ -71,7 +71,7 @@ export default function HomeEn() {
           <span className="casa-hero-doodle">the main one ♡</span>
           <p className="section-kicker">CASA INTERIOR · <span className="offer-label">ONLINE</span></p>
           <h3>Starting to meditate, accompanied.</h3>
-          <p>For a real transformation, not one-off sessions. Less mental noise, more calm, and more capacity to choose yourself in your everyday life, with follow-up designed so the practice stays in your life.</p>
+          <p>For a real transformation, not one-off sessions. A series of tools and techniques to find the present moment and reconnect with yourself, to lower the noise and slow the pace. Every plan is different for every person: it may include gentle Nadi Shodhana breathing and other pranayamas, free drawing on a blank page, journaling with honest questions with no right or wrong, sitting in silence and noticing, a slow body scan, watching the moon, nature, or a candle, writing what you cannot say, a letter to your inner child, or dancing with no steps.</p>
           <ul>
             <li>Your <strong>personalized meditation plan</strong>, designed for where you are</li>
             <li><strong>One weekly online accompaniment</strong> with me, 45 minutes, in English or Spanish</li>

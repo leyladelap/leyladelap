@@ -1,4 +1,4 @@
-export const metadata = { title: "Casa Interior | Leyla de la Peña", description: "Acompañamiento online de meditación y breathwork. 3 y 6 meses." };
+export const metadata = { title: "Casa Interior | Leyla de la Peña", description: "Herramientas y técnicas para encontrar el momento presente y reconectar contigo. Acompañamiento online, 3 y 6 meses." };
 const reviews = [
   "Al terminar me sentí muy tranquilo, estaba sorprendido de hecho hasta mi confianza subió por momentos y me reí y estuve muy bien.",
   "Me encanta el acompañamiento porque das las herramientas para yo poderlas utilizar por mi propia cuenta.",
@@ -14,9 +14,21 @@ export default function CasaInterior() {
     <span className="lang-toggle"><strong>ES</strong> | <a href="/en/casa-interior">EN</a></span>
     <p className="section-kicker">CASA INTERIOR · ACOMPAÑAMIENTO ONLINE</p>
     <h1>Empezar a meditar, acompañada.</h1>
-    <span className="casa-doodle">habitarte, elegirte, construir. 𖦹</span><div className="casa-photos"><img src="https://lh3.googleusercontent.com/d/17KYotlIlBsGbZ68tpzo0twbgf0uda7Uf=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP=w800" alt="" /></div><p className="casa-intro">Menos ruido mental. Más calma, más claridad y más capacidad de elegirte en tu día a día. En Casa Interior tienes tu plan meditativo personalizado, 1 acompañamiento semanal conmigo en vivo y seguimiento por WhatsApp, pensado para que la práctica se quede en tu vida, no solo en el acompañamiento.</p>
+    <span className="casa-doodle">habitarte, elegirte, construir. 𖦹</span><div className="casa-photos"><img src="https://lh3.googleusercontent.com/d/17KYotlIlBsGbZ68tpzo0twbgf0uda7Uf=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP=w800" alt="" /></div><p className="casa-intro">Una serie de herramientas y técnicas para encontrar el momento presente y reconectar contigo: respiración, dibujo libre, journaling con preguntas honestas, silencio, escaneo corporal, observar la luna o una vela, bailar sin pasos. Cada plan es distinto, según tu momento, para bajar el ruido y bajar el ritmo. Incluye tu plan personalizado, 1 acompañamiento semanal conmigo en vivo y seguimiento por WhatsApp.</p>
+    <section><h2>Las herramientas</h2>
+      <p>Casa Interior es una serie de herramientas y técnicas para encontrar el momento presente y reconectar contigo. Cada plan es distinto según la persona y su momento, para bajar el ruido y bajar el ritmo. Algunas de las actividades que pueden tocarte:</p>
+      <ul>
+      <li><strong>Respiración:</strong> Nadi Shodhana suave y otros pranayamas, como Bhastrika, Bhramari (bee breathing) y Shanmukhi mudra.</li>
+      <li><strong>Dibujo libre</strong> en hoja en blanco, sin que quede bonito.</li>
+      <li><strong>Journaling con preguntas honestas</strong>, sin bien ni mal: ¿en qué momentos me distraigo de mí?, ¿cómo me hablo cuando nadie me escucha?</li>
+      <li><strong>Silencio:</strong> sentarte sin técnica y notar lo que aparece.</li>
+      <li><strong>Escaneo corporal lento</strong>, buscando la tensión que normalmente ignoras.</li>
+      <li><strong>Observar</strong> la luna, la naturaleza o una vela, con música de fondo elegida para ti.</li>
+      <li><strong>Escribir lo que no puedes decir</strong>, o una carta a tu niña.</li>
+      <li><strong>Bailar sin pasos</strong>, dejar que el cuerpo hable.</li>
+      </ul></section>
     <section><h2>Cómo funciona</h2><ol>
-      <li><strong>Tu plan meditativo gratis</strong>, diseñado para tu momento, con preguntas y ejercicios.</li><li><strong>1 acompañamiento online 1:1 de 45 minutos por semana</strong>, meditación y breathwork, en español o English.</li><li><strong>Seguimiento por WhatsApp</strong> entre sesiones, para que no lo camines sola.</li>
+      <li><strong>Tu plan personalizado</strong>, distinto según tu momento, con las herramientas y técnicas que te toquen.</li><li><strong>1 acompañamiento online 1:1 de 45 minutos por semana</strong>, meditación y breathwork, en español o English.</li><li><strong>Seguimiento por WhatsApp</strong> entre sesiones, para que no lo camines sola.</li>
       <li><strong>Seguimiento real:</strong> preguntas y ejercicios entre sesiones para que lo vivas, no solo lo escuches.</li>
       <li><strong>Tracker de tus prácticas:</strong> llevas registro de lo que practicas, cómo te sientes y lo que va cambiando en ti.</li>
       <li><strong>Herramientas tuyas:</strong> respiración, escritura y prácticas que puedes usar por tu cuenta, para siempre.</li>
