@@ -278,3 +278,9 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 @media(max-width:760px){.about-simple{padding:0 20px 70px 0;grid-template-columns:58% 42%;gap:18px;text-align:left}.about-photo{height:460px}.about-simple-copy p{margin-left:0}}
 .collage-h{height:400px}.collage-i{height:340px;margin-top:40px}
 @media(max-width:760px){.collage-h{height:280px}.collage-i{height:250px}}
+.about-simple{padding:10px 24px 56px 0;grid-template-columns:minmax(0,32%) minmax(0,360px);gap:44px}
+.about-photo{height:360px}
+.about-simple-copy h2{font-size:1.7rem;margin:10px 0 10px}
+.about-simple-copy p{font-size:.85rem;line-height:1.7}
+.about-hand{font-size:1.25rem!important;margin-top:14px}
+@media(max-width:760px){.about-simple{grid-template-columns:44% 56%;gap:16px;padding-bottom:44px}.about-photo{height:300px}}
