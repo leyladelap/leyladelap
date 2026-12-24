@@ -19,6 +19,14 @@ function SpiralIcon({ className = "" }: { className?: string }) {
 
 const offers = [
   {
+    title: "Casa Interior",
+    summary: "Acompañamiento online · 3 y 6 meses",
+    label: "ONLINE",
+    body: "Para una transformación real, no sesiones sueltas. Un seguimiento online Clases online de 45 minutos de meditación y breathwork, 2 por semana, en tu horario de 5:00 a 8:00 pm. $25 USD por clase. 3 meses: $550 USD. 6 meses: $1,000 USD.",
+    price: "$25 USD",
+    links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }],
+  },
+  {
     title: "Terapia sensorial",
     summary: "Baño de sonido · tecito",
     label: "",
@@ -31,14 +39,6 @@ const offers = [
     summary: "Online, en vivo",
     label: "ONLINE",
     body: "Clases en vivo para respirar, sentir y habitarte, sin tener que entender todo lo que estás viviendo. Todos los días, 5:00 a 8:00 pm, 45 minutos.",
-    price: "$25 USD",
-    links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }],
-  },
-  {
-    title: "Casa Interior",
-    summary: "Acompañamiento online · 3 y 6 meses",
-    label: "ONLINE",
-    body: "Un seguimiento para una transformación real. Clases online de 45 minutos de meditación y breathwork, 2 por semana, en tu horario de 5:00 a 8:00 pm. $25 USD por clase. 3 meses: $550 USD. 6 meses: $1,000 USD.",
     price: "$25 USD",
     links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }],
   },
