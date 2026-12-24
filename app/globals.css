@@ -236,3 +236,11 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 .bitacora-entry{padding:26px 4px;border-top:1px solid rgba(94,70,54,.16);border-bottom:1px solid rgba(94,70,54,.16);display:flex;justify-content:space-between;align-items:baseline;gap:18px}
 .bitacora-date{font-size:8px;letter-spacing:.2em;color:var(--pink)}
 .bitacora-hand{font-family:"Snell Roundhand","Segoe Script",cursive;font-size:1.35rem;color:#8a7f76;transform:rotate(-3deg)}
+.photo-collage{padding:20px 24px 80px;background:var(--ivory)}
+.collage-grid{max-width:860px;margin:0 auto;display:grid;grid-template-columns:1.15fr .85fr 1.2fr;gap:14px;align-items:start}
+.collage-grid img,.shell-collage img{width:100%;object-fit:cover;display:block}
+.collage-a{height:420px}.collage-b{height:300px;margin-top:56px}.collage-c{height:360px;margin-top:24px}
+.shell-collage{position:relative;max-width:860px;margin:64px auto 0;display:grid;grid-template-columns:.9fr 1.1fr .95fr 1.05fr;gap:12px;align-items:start}
+.shell-a{height:230px}.shell-b{height:300px;margin-top:34px}.shell-c{height:250px}.shell-d{height:290px;margin-top:22px}
+.shell-hand{position:absolute;right:6%;top:-34px;font-family:"Snell Roundhand","Segoe Script",cursive;font-size:1.5rem;color:#8a7f76;transform:rotate(-5deg)}
+@media(max-width:760px){.collage-a{height:280px}.collage-b{height:210px;margin-top:34px}.collage-c{height:250px}.shell-a{height:150px}.shell-b{height:190px}.shell-c{height:165px}.shell-d{height:185px}}

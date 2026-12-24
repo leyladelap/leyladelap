@@ -148,6 +148,21 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="photo-collage" aria-label="Collage de fotos">
+        <div className="collage-grid">
+          <img className="collage-a" src="https://lh3.googleusercontent.com/d/17KYotlIlBsGbZ68tpzo0twbgf0uda7Uf=w800" alt="Ganesha" loading="lazy" />
+          <img className="collage-b" src="https://lh3.googleusercontent.com/d/1k_PMAUi6HjKZQZDLG95KnSycyIXs9r9l=w800" alt="Figura sobre un nenúfar rosa" loading="lazy" />
+          <img className="collage-c" src="https://lh3.googleusercontent.com/d/1z2r0miHhQASycTdSnInxOyMWG8dt-46k=w800" alt="Arte de yoga" loading="lazy" />
+        </div>
+        <div className="shell-collage" aria-label="Collage de caracoles reales">
+          <img className="shell-a" src="https://i.pinimg.com/originals/d2/03/06/d20306f4fcad6e3be73a012b590efbcb.jpg" alt="Caracoles reales sobre madera" loading="lazy" />
+          <img className="shell-b" src="https://static3.tildacdn.com/tild3561-3530-4533-a465-633137376262/20.JPG" alt="Caracol real en tonos crema" loading="lazy" />
+          <img className="shell-c" src="https://i.etsystatic.com/65169483/r/il/ca1acc/8049514762/il_1588xN.8049514762_sqr9.jpg" alt="Caracol real en espiral" loading="lazy" />
+          <img className="shell-d" src="https://wallpapers.com/images/hd/spiraled-seashellon-sand-zcp8y4jcl9vgfxxg.jpg" alt="Caracol real sobre arena" loading="lazy" />
+          <span className="shell-hand">caracoles</span>
+        </div>
+      </section>
+
       <section className="bitacora" id="bitacora" aria-labelledby="bitacora-title">
         <div className="quiet-heading">
           <p className="section-kicker">BITÁCORA</p>
