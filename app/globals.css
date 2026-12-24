@@ -148,7 +148,7 @@ p{margin:0}
 .final-actions{justify-content:center}
 
 footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35px;border-top:1px solid var(--line)}
-.footer-logo{width:150px;height:auto;aspect-ratio:430/230;object-fit:contain;object-position:left center;display:block}
+.footer-logo{width:150px;height:auto;aspect-ratio:428/196;object-fit:contain;object-position:left center;display:block;mix-blend-mode:multiply}
 .footer-brand p{font-family:Georgia,"Times New Roman",serif;font-style:italic;margin-top:5px;color:var(--cacao)}
 .footer-links{display:flex;gap:22px;align-items:center;font-size:9px;letter-spacing:.14em}
 .legal{grid-column:1/-1;font-size:11px;color:#756d67;margin-top:22px;max-width:760px}
@@ -517,7 +517,7 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 .galeria{max-width:1180px;padding:56px 28px 110px;overflow:hidden;background:radial-gradient(circle at 12% 4%,rgba(169,184,182,.16),transparent 26%),radial-gradient(circle at 88% 38%,rgba(232,160,180,.10),transparent 24%),radial-gradient(circle at 16% 78%,rgba(217,184,74,.10),transparent 22%),var(--ivory)}
 .galeria-head{position:relative;text-align:center;margin:0 auto 120px;max-width:760px;padding-top:10px}
 .galeria-back{margin-bottom:34px}
-.galeria-logo{display:block;width:118px;height:auto;margin:0 auto 8px;opacity:.82}
+.galeria-logo{display:block;width:118px;height:auto;margin:0 auto 8px;opacity:.82;mix-blend-mode:multiply}
 .galeria-title{font-family:"EB Garamond",Georgia,serif;font-size:clamp(3rem,7vw,5.4rem);line-height:.95;transform:rotate(-2deg);margin:10px 0 24px}
 .galeria-intro{font-family:"Nunito",Arial,sans-serif;font-size:1rem;line-height:1.95;max-width:500px;transform:rotate(.4deg)}
 .galeria-doodle{width:170px;margin-top:34px;transform:rotate(-1deg)}
