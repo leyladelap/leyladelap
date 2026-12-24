@@ -230,3 +230,7 @@
 .image{opacity:.52;filter:saturate(.68) brightness(1.09) contrast(.9)}
 .symbol{width:min(118px,11vw);opacity:.82}
 .image{opacity:.78;filter:saturate(.82) brightness(1.04) contrast(.96)}
+.image{opacity:.92;filter:saturate(.92) brightness(1.02) contrast(.98);animation:frameFloat 9s ease-in-out infinite alternate}
+.photo:nth-child(even) .image{animation-duration:11s;animation-delay:-4s}
+@keyframes frameFloat{from{transform:scale(1.02) translateY(-3px)}to{transform:scale(1.06) translateY(4px)}}
+@media (prefers-reduced-motion:reduce){.image{animation:none}}
