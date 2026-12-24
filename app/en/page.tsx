@@ -38,7 +38,7 @@ export default function HomeEn() {
         <a className="nav-cta" href="#experiences">START</a>
       </header>
 
-      <HomeEditorialHero kicker="A PERSONAL UNIVERSE" headline="embodiment, choose yourself, build." exploreLabel="Explore experiences" listenLabel="Listen to meditations" journalLabel="Journal" />
+      <HomeEditorialHero kicker="A PERSONAL UNIVERSE" headline="embodiment, choose yourself, build." exploreLabel="Casa Interior" exploreHref="/en/casa-interior" listenLabel="Listen to meditations" journalLabel="Journal" />
 
       <section className="casa-lead" aria-label="Casa Interior, accompaniment">
         <div className="casa-lead-universe" aria-hidden="true"><UniverseIcons compact /></div>
