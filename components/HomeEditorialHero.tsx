@@ -56,7 +56,7 @@ export default function HomeEditorialHero() {
         <MasterSymbol className={styles.symbol} />
         <h1 className={styles.headline} id="home-hero-title">Habitarte. Elegirte. Construir.</h1>
         <p className={styles.subcopy}>
-          Te acompaño a habitarte y elegirte, también en los días en que no sabes qué sigue. Un espacio para sentir sin tener que entender.
+          Te acompaño en los días en que no sabes qué sigue.
         </p>
         <div className={styles.actions}>
           <a href="#experiences">Explorar experiencias</a>
