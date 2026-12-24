@@ -89,11 +89,7 @@ export default function Home() {
       <HomeEditorialHero />
 
       <section className="casa-lead" aria-label="Casa Interior, acompañamiento">
-        <div className="casa-lead-photos" aria-hidden="true">
-          <img src="https://lh3.googleusercontent.com/d/17KYotlIlBsGbZ68tpzo0twbgf0uda7Uf=w800" alt="" />
-          <img src="https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w800" alt="" />
-          <img src="https://lh3.googleusercontent.com/d/1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP=w800" alt="" />
-        </div>
+        <div className="casa-lead-universe" aria-hidden="true"><UniverseIcons compact /></div>
         <div className="casa-lead-copy">
           <span className="casa-doodle">bajar el ruido, bajar el ritmo 𖦹</span>
           <p className="section-kicker">CASA INTERIOR · ACOMPAÑAMIENTO ONLINE</p>
