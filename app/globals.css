@@ -338,3 +338,5 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 .about-door{position:relative;overflow:hidden;padding:110px 24px}
 .universe-icons{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .about-door .section-kicker,.about-door .about-enter-wrap{position:relative;z-index:1}
+.about-door{padding:64px 24px}
+.universe-icons{width:min(760px,92%);height:78%;left:50%;top:50%;transform:translate(-50%,-50%);opacity:.65}
