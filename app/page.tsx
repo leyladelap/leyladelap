@@ -19,17 +19,9 @@ function SpiralIcon({ className = "" }: { className?: string }) {
 
 const offers = [
   {
-    title: "Casa Interior",
-    summary: "Plan + acompañamiento semanal + WhatsApp · 3 y 6 meses",
-    label: "ONLINE",
-    body: "Para una transformación real, no sesiones sueltas. Incluye tu plan meditativo personalizado, 1 acompañamiento online semanal conmigo de 45 minutos, seguimiento por WhatsApp, preguntas y ejercicios entre sesiones y tracker de tus prácticas. En español o English. 3 meses: $450 USD. 6 meses: $800 USD.",
-    price: "$25 USD",
-    links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }],
-  },
-  {
     title: "Terapia sensorial",
     summary: "Baño de sonido · tecito",
-    label: "",
+    label: "MÉRIDA",
     body: "Sesión presencial 1:1 en Mérida para bajar el ruido y descansar de verdad. Baño de sonido con tambor, cuenco, palo de lluvia y maracas, estiramientos suaves de yoga y tecito. Sales más ligera, con la mente quieta y el cuerpo suelto. Martes y jueves, 5:00 a 7:00 pm. 90 minutos, $55 USD. Paquete de 4 sesiones: $200 USD. También puedes regalar una sesión.",
     price: "$55 USD",
     links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }],
@@ -126,6 +118,21 @@ export default function Home() {
           <p className="studies-line">Con técnicas aprendidas en India, Tailandia y Japón, de yoga, meditación y sonido.</p>
           <h2 id="experiences-title">Cómo puedes empezar <svg className="doodle-heart" viewBox="0 0 50 46" aria-hidden="true"><path d="M25 42 C8 28 4 16 12 8 C19 2 25 8 25 14 C25 8 32 2 39 8 C47 16 42 28 25 42Z" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg></h2>
         </div>
+        <article className="casa-hero">
+          <span className="casa-hero-doodle">el protagonista ♡</span>
+          <p className="section-kicker">CASA INTERIOR · <span className="offer-label">ONLINE</span></p>
+          <h3>Empezar a meditar, acompañada.</h3>
+          <p>Para una transformación real, no sesiones sueltas. Menos ruido mental, más calma y más capacidad de elegirte en tu día a día, con seguimiento pensado para que la práctica se quede en tu vida.</p>
+          <ul>
+            <li>Tu <strong>plan meditativo personalizado</strong>, diseñado para tu momento</li>
+            <li><strong>1 acompañamiento online semanal</strong> conmigo, 45 minutos, en español o English</li>
+            <li><strong>Seguimiento por WhatsApp</strong>, con preguntas y ejercicios entre sesiones</li>
+            <li><strong>Tracker de tus prácticas</strong>, para ver lo que va cambiando en ti</li>
+          </ul>
+          <div className="casa-hero-prices"><span>3 meses <strong>$450 USD</strong></span><span>6 meses <strong>$800 USD</strong></span></div>
+          <a className="casa-lead-cta" href="/casa-interior">quiero empezar →</a>
+        </article>
+        <h3 className="other-services">Otros servicios</h3>
         <div className="offer-list">
           {offers.map((offer) =>
             offer.links.length === 0 ? (

@@ -448,3 +448,17 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
   .casa-page>*,.casa-page section,.casa-page blockquote,.casa-photos img,.casa-doodle{animation:none!important}
   .casa-prices div,.casa-cta{transition:none}
 }
+
+.casa-hero{position:relative;max-width:680px;margin:52px auto 0;text-align:left;background:#f7e8ec;border:1px solid #e8a0b4;padding:38px 36px 34px;animation:casaHeroIn .9s ease both}
+.casa-hero h3{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:400;font-size:clamp(1.7rem,3.4vw,2.4rem);color:var(--cacao);margin:14px 0}
+.casa-hero p{line-height:1.85;color:#6b5a4a}
+.casa-hero ul{margin:20px 0;padding-left:20px;line-height:1.9;color:#554f4b}
+.casa-hero-doodle{position:absolute;top:14px;right:20px;color:#2f5aa8;font-family:"La Belle Aurore",cursive;font-size:1.15rem;transform:rotate(-3deg);animation:casaDoodleSway 5s ease-in-out infinite alternate}
+.casa-hero-prices{display:flex;flex-wrap:wrap;gap:14px 34px;margin:22px 0 6px;padding-top:18px;border-top:1px solid #e8a0b4;font-family:Arial,"Open Sans",sans-serif;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:#8a7a63}
+.casa-hero-prices strong{font-family:Georgia,serif;font-size:1.5rem;letter-spacing:0;text-transform:none;color:var(--cacao);font-weight:400}
+.other-services{max-width:680px;margin:56px auto 0;text-align:left;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:400;font-size:1.5rem;color:var(--cacao)}
+.other-services + .offer-list{margin-top:18px}
+@keyframes casaHeroIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes casaDoodleSway{from{transform:rotate(-4deg) translateY(0)}to{transform:rotate(-2deg) translateY(-4px)}}
+@media (prefers-reduced-motion:reduce){.casa-hero,.casa-hero-doodle{animation:none}}
+@media(max-width:640px){.casa-hero{padding:30px 22px}.casa-hero-doodle{position:static;display:block;margin-bottom:8px}}

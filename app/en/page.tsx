@@ -17,7 +17,6 @@ const collage = [
   ["15Ea273Rk2GFtHTs1ZYSOcKtWkc_EnRHL","collage-i","back-mint","Maybe one day I will explain in words what it feels like to be at peace."],
 ];
 const offers = [
-  { title: "Casa Interior", summary: "Plan + weekly accompaniment + WhatsApp · 3 and 6 months", label: "ONLINE", body: "For a real transformation, not one-off sessions. Includes your personalized meditation plan, one weekly 45-minute online accompaniment with me, WhatsApp follow-up, questions and exercises between sessions, and a tracker for your practices. In English or Spanish. 3 months: $450 USD. 6 months: $800 USD.", price: "$25 USD", links: [{ label: "Start here", href: "/en/casa-interior" }] },
   { title: "Sensory therapy", summary: "Sound bath · tea", label: "MÉRIDA", body: "In-person 1:1 session in Mérida to turn down the noise and truly rest. Sound bath with drum, singing bowl, rain stick and maracas, gentle yoga stretches, and tea. You leave lighter, with a quieter mind and a looser body. Tuesdays and Thursdays, 5:00 to 7:00 pm. 90 minutes, $55 USD. Package of 4 sessions: $200 USD. You can also gift a session.", price: "$55 USD", links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }] },
   { title: "Meditation and breathwork", summary: "Online, live", label: "ONLINE", body: "Live accompaniment to breathe, feel, and inhabit yourself, without having to understand everything you are living. Every day, 5:00 to 8:00 pm (Mérida time), 45 minutes, in English or Spanish.", price: "$25 USD", links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }] },
   { title: "Your free meditation plan", summary: "7 days · at your own pace", label: "ONLINE", body: "Answer a few questions about where you are and build your 7-day plan, with 10 to 15 minute daily practices for beginners and a tracker for your practices. Free.", price: "free", links: [{ label: "Make my free plan", href: "/en/plan" }] },
@@ -68,6 +67,21 @@ export default function HomeEn() {
           <p className="studies-line">With techniques learned in India, Thailand, and Japan, in yoga, meditation, and sound.</p>
           <h2 id="experiences-title-en">How you can start <svg className="doodle-heart" viewBox="0 0 50 46" aria-hidden="true"><path d="M25 42 C8 28 4 16 12 8 C19 2 25 8 25 14 C25 8 32 2 39 8 C47 16 42 28 25 42Z" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg></h2>
         </div>
+        <article className="casa-hero">
+          <span className="casa-hero-doodle">the main one ♡</span>
+          <p className="section-kicker">CASA INTERIOR · <span className="offer-label">ONLINE</span></p>
+          <h3>Starting to meditate, accompanied.</h3>
+          <p>For a real transformation, not one-off sessions. Less mental noise, more calm, and more capacity to choose yourself in your everyday life, with follow-up designed so the practice stays in your life.</p>
+          <ul>
+            <li>Your <strong>personalized meditation plan</strong>, designed for where you are</li>
+            <li><strong>One weekly online accompaniment</strong> with me, 45 minutes, in English or Spanish</li>
+            <li><strong>WhatsApp follow-up</strong>, with questions and exercises between sessions</li>
+            <li><strong>Tracker for your practices</strong>, to see what is changing in you</li>
+          </ul>
+          <div className="casa-hero-prices"><span>3 months <strong>$450 USD</strong></span><span>6 months <strong>$800 USD</strong></span></div>
+          <a className="casa-lead-cta" href="/en/casa-interior">I want to start →</a>
+        </article>
+        <h3 className="other-services">Other services</h3>
         <div className="offer-list">
           {offers.map((offer) => (
             <details className="offer-row" key={offer.title}>
