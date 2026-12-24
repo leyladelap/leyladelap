@@ -331,7 +331,7 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 .collage-grid{grid-template-columns:1fr 1fr;gap:10px;row-gap:12px}
 .collage-a{height:190px}.collage-b{height:160px;margin-top:18px}.collage-c{height:175px;margin-top:8px}
 .collage-d{height:185px;margin-top:6px}.collage-e{height:180px;margin-top:10px}.collage-f{height:165px}
-.collage-g{height:170px;margin-top:8px}.collage-h{height:195px}.collage-i{height:170px;margin-top:12px}
+.collage-g{height:170px;margin-top:8px}.collage-h{height:195px}.collage-i{display:none}
 .flip-back{padding:14px}.flip-back p{font-size:.82rem;line-height:1.45}
 }
 
