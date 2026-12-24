@@ -39,7 +39,7 @@ export default function CasaInterior() {
     <section className="casa-prices"><h2>Elige tu proceso</h2>
       <div><h3>3 meses</h3><p className="casa-price">$450 USD</p><p>Tu plan personalizado + 12 acompañamientos online de 45 minutos + seguimiento por WhatsApp y tracker.</p></div>
       <div><h3>6 meses</h3><p className="casa-price">$800 USD</p><p>Tu plan personalizado + 24 acompañamientos online de 45 minutos + seguimiento por WhatsApp y tracker. La transformación completa.</p></div>
-      <p>$25 USD por acompañamiento. Pago por PayPal, de una vez o mensual.</p>
+      <p>Pago por PayPal, completo o a meses.</p>
       <a className="casa-cta" href="https://www.instagram.com/leyladelap/">quiero empezar →</a>
     </section>
     <section><h2>Lo que dicen quienes ya estuvieron ♡</h2>
