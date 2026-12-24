@@ -164,6 +164,23 @@ export default function Home() {
       </section>
 
       <section className="about-door" aria-labelledby="about-title">
+        <svg className="universe-icons" viewBox="0 0 1000 320" preserveAspectRatio="none" aria-hidden="true">
+          <g fill="none" stroke="#5b7fa6" strokeWidth="2" strokeLinecap="round">
+            <path d="M90 60 l4 14 14 4 -14 4 -4 14 -4 -14 -14 -4 14 -4 Z" fill="#f2d38a" stroke="#d9a94a"/>
+            <path d="M880 50 l3 11 11 3 -11 3 -3 11 -3 -11 -11 -3 11 -3 Z" fill="#f2d38a" stroke="#d9a94a"/>
+            <path d="M760 240 l3 10 10 3 -10 3 -3 10 -3 -10 -10 -3 10 -3 Z" fill="#f2d38a" stroke="#d9a94a"/>
+            <path d="M180 250 a26 26 0 1 0 18 -44 a20 20 0 1 1 -18 44 Z"/>
+            <circle cx="300" cy="70" r="4" fill="#f2d38a" stroke="none"/><circle cx="680" cy="60" r="3" fill="#5b7fa6" stroke="none"/>
+            <circle cx="120" cy="170" r="3" fill="#5b7fa6" stroke="none"/><circle cx="920" cy="180" r="4" fill="#f2d38a" stroke="none"/>
+            <circle cx="420" cy="46" r="2.5" fill="#5b7fa6" stroke="none"/><circle cx="560" cy="270" r="3" fill="#f2d38a" stroke="none"/>
+            <path d="M820 130 m-2 0 a2 2 0 1 1 4 0 a6 6 0 1 1 -12 0 a11 11 0 1 1 22 0"/>
+            <path d="M240 120 q14 -10 28 0 q14 10 28 0"/>
+            <path d="M640 150 q12 -9 24 0 q12 9 24 0"/>
+            <path d="M70 290 C 160 250, 220 300, 300 262 M300 262 l-14 -1 M300 262 l-4 13"/>
+            <circle cx="500" cy="40" r="10"/><ellipse cx="500" cy="42" rx="24" ry="6" transform="rotate(-14 500 42)"/>
+          </g>
+        </svg>
+        
         <p className="section-kicker">BITÁCORA SOBRE MÍ</p>
         <span className="about-enter-wrap"><a className="about-enter" href="/bitacora-sobre-mi">entrar a mi universo →</a><svg className="planet-icon" viewBox="0 0 64 44" aria-hidden="true"><circle cx="32" cy="22" r="13" fill="#d9e6f2" stroke="#5b7fa6" strokeWidth="1.8"/><path d="M20 18 Q32 23 44 18 M20 26 Q32 31 44 26" fill="none" stroke="#5b7fa6" strokeWidth="1.6" strokeLinecap="round"/><ellipse cx="32" cy="24" rx="29" ry="8" fill="none" stroke="#5b7fa6" strokeWidth="1.8" transform="rotate(-14 32 24)"/></svg></span>
       </section>

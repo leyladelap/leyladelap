@@ -334,3 +334,7 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 .collage-g{height:170px;margin-top:8px}.collage-h{height:195px}.collage-i{height:170px;margin-top:12px}
 .flip-back{padding:14px}.flip-back p{font-size:.82rem;line-height:1.45}
 }
+
+.about-door{position:relative;overflow:hidden;padding:110px 24px}
+.universe-icons{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.about-door .section-kicker,.about-door .about-enter-wrap{position:relative;z-index:1}
