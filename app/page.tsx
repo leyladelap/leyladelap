@@ -202,7 +202,7 @@ export default function Home() {
           <a href="https://www.threads.com/@leyladelap" target="_blank" rel="noreferrer">THREADS</a>
           <a href="https://open.spotify.com/show/1IOIyOneCAObBoqus3eaj1" target="_blank" rel="noreferrer">SPOTIFY</a>
           <a href="https://www.youtube.com/channel/UC4pfigR03OvVJLAVjJPQZSw" target="_blank" rel="noreferrer">YOUTUBE</a>
-          <a href="mailto:universe@leyladelap.com">CORREO</a>
+          <a href="mailto:universe@leyladelap.com">universe@leyladelap.com</a>
         </div>
         <p className="legal">Este espacio acompaña procesos de exploración personal y no sustituye atención médica ni psicológica.</p>
       </footer>
