@@ -369,3 +369,9 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 .subscribe form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 .subscribe input{border:1px solid #d6bfab;background:transparent;padding:12px 18px;border-radius:999px;font:inherit;min-width:min(320px,80vw);color:#5E4636}
 .subscribe button{border:1px solid #c98a9b;background:transparent;color:#b06a80;padding:12px 24px;border-radius:999px;font:inherit;letter-spacing:.12em;cursor:pointer}
+
+.casa-lead{padding:90px 24px;text-align:center;background:var(--ivory)}
+.casa-lead h2{font-size:clamp(1.9rem,4vw,3rem);max-width:760px;margin:18px auto}
+.casa-lead p{max-width:640px;margin:0 auto 16px;color:#6b5a4a;line-height:1.8}
+.casa-lead-detail{font-family:Arial,"Open Sans",sans-serif;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:#8a7a63}
+.casa-lead-cta{display:inline-block;margin-top:14px;color:#b06a80;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;border-bottom:1px solid #e8a0b4;padding-bottom:4px}

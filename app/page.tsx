@@ -86,6 +86,14 @@ export default function Home() {
 
       <HomeEditorialHero />
 
+      <section className="casa-lead" aria-label="Casa Interior, acompañamiento">
+        <p className="section-kicker">CASA INTERIOR · ACOMPAÑAMIENTO ONLINE</p>
+        <h2>Empezar a meditar te cambia la forma de habitarte.</h2>
+        <p>Tu mente deja de ir tan rápido. Empiezas a sentir sin tener que entenderlo todo, a respirar antes de reaccionar, a elegirte en lo cotidiano. Esa transformación no pasa en una sesión suelta: pasa con seguimiento.</p>
+        <p className="casa-lead-detail">Clases online de 45 minutos, 2 por semana. 3 meses $550 USD · 6 meses $1,000 USD.</p>
+        <a className="casa-lead-cta" href="#experiences">quiero empezar →</a>
+      </section>
+
       <section className="recognition" aria-labelledby="recognition-title">
         <div className="quiet-heading">
           <p className="section-kicker">PARA QUIÉN ES</p>
