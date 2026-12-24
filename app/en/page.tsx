@@ -56,6 +56,16 @@ export default function HomeEn() {
         </div>
       </section>
 
+      <section className="free-plan-capture" aria-label="Your free meditation plan">
+        <span className="casa-doodle">start free ♡</span>
+        <h2>Your free meditation plan</h2>
+        <p>7 days, 10 to 15 minute practices for beginners, built from your answers. Leave your email and begin.</p>
+        <form action="/en/plan" method="get">
+          <input type="email" name="email" required placeholder="your email" aria-label="Your email" />
+          <button type="submit">I want my free plan →</button>
+        </form>
+      </section>
+
       <section className="recognition" aria-labelledby="recognition-title-en">
         <div className="quiet-heading">
           <p className="section-kicker">WHO IT IS FOR</p>

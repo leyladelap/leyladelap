@@ -104,6 +104,16 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="free-plan-capture" aria-label="Tu plan meditativo gratis">
+        <span className="casa-doodle">empieza gratis ♡</span>
+        <h2>Tu plan meditativo gratis</h2>
+        <p>7 días, prácticas de 10 a 15 minutos para principiantes, armado según tus respuestas. Déjame tu correo y empieza.</p>
+        <form action="/plan" method="get">
+          <input type="email" name="email" required placeholder="tu correo" aria-label="Tu correo" />
+          <button type="submit">quiero mi plan gratis →</button>
+        </form>
+      </section>
+
       <section className="recognition" aria-labelledby="recognition-title">
         <div className="quiet-heading">
           <p className="section-kicker">PARA QUIÉN ES</p>
