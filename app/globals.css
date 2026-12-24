@@ -189,3 +189,45 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
   .about-copy blockquote{margin-top:45px}
   .final-actions{display:grid;width:100%}
 }
+
+/* Quiet sections below the hero — existing palette, pink as the only accent */
+:root{--pink:#D97F9B;--pink-soft:#E8A0B4}
+.recognition,.experiences{padding:110px 24px 90px;background:var(--ivory)}
+.experiences{padding-top:30px}
+.quiet-heading{text-align:center;max-width:640px;margin:0 auto}
+.quiet-heading .section-kicker{font-size:8px;letter-spacing:.27em}
+.quiet-heading h2{font-size:clamp(1.9rem,3.4vw,2.7rem);letter-spacing:-.01em;line-height:1.2;margin-top:16px}
+.quiet-sub{font-size:.82rem;color:var(--muted);margin-top:14px}
+.signal-list,.offer-list{max-width:680px;margin:52px auto 0;text-align:left}
+.signal-row{padding:22px 4px;border-top:1px solid rgba(94,70,54,.16)}
+.signal-row:last-child{border-bottom:1px solid rgba(94,70,54,.16)}
+.signal-row span{font-size:9px;letter-spacing:.2em;color:var(--pink)}
+.signal-row p{font-family:Georgia,"Times New Roman",serif;color:var(--cacao);font-size:1.12rem;line-height:1.5;margin-top:8px}
+.quiet-spiral{width:34px;height:34px;display:block;margin:54px auto 0;color:var(--cacao)}
+.offer-row{border-top:1px solid rgba(94,70,54,.16);padding:24px 4px}
+.offer-row:last-child{border-bottom:1px solid rgba(94,70,54,.16)}
+.offer-row summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:18px}
+.offer-row summary::-webkit-details-marker{display:none}
+.offer-title{display:block;font-family:Georgia,"Times New Roman",serif;color:var(--cacao);font-size:1.28rem;line-height:1.25}
+.offer-summary{display:block;font-size:.78rem;color:var(--muted);margin-top:5px}
+.offer-label{font-size:8px;letter-spacing:.18em;color:var(--pink);white-space:nowrap}
+.offer-arrow{color:var(--pink);font-size:1rem}
+.offer-row-static{display:flex;justify-content:space-between;align-items:center;gap:18px}
+.offer-row-static h3{font-size:1.28rem;letter-spacing:0}
+.offer-spiral{width:28px;height:28px;color:var(--cacao);flex:none}
+.offer-detail-panel{max-width:560px;margin-top:20px;background:#fffaf0;border:1px solid rgba(94,70,54,.14);padding:24px}
+.offer-detail-panel>p{font-size:.86rem;line-height:1.8;color:var(--muted)}
+.offer-price{display:flex;justify-content:space-between;align-items:baseline;margin-top:20px;padding-top:16px;border-top:1px solid rgba(94,70,54,.14)}
+.offer-price span{font-size:9px;letter-spacing:.2em;color:var(--pink)}
+.offer-price strong{font-family:Georgia,"Times New Roman",serif;font-weight:400;color:var(--cacao);font-size:1.35rem}
+.card-links{display:flex;gap:22px;flex-wrap:wrap;margin-top:18px}
+.card-link{font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--cacao);border-bottom:1px solid var(--pink-soft);padding-bottom:3px}
+/* Calmer scale for the rest of the page below the hero */
+.method h2,.editorial-copy h2,.halo-content h2,.about-copy h2,.books h2,.final-cta h2{font-size:clamp(2rem,3.6vw,3.2rem);letter-spacing:-.015em;line-height:1.15}
+.editorial-panel{background:var(--water);min-height:480px}
+.halo{background:var(--sage);min-height:0}
+.halo-word{font-size:clamp(3rem,6vw,5.5rem)}
+.about{background:#f1e7da}
+.final-cta{background:#f6efe7}
+.coming-soon{color:var(--pink)}
+@media(max-width:760px){.recognition,.experiences{padding:80px 22px 64px}.experiences{padding-top:16px}.offer-label{letter-spacing:.12em}}

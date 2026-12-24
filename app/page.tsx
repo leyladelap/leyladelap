@@ -26,54 +26,63 @@ const worlds = [
 ];
 
 const audienceSignals = [
-  "Tu vida puede estar llena de cosas buenas y, aun así, puedes preguntarte si algunas todavía encajan contigo.",
-  "Tal vez estás cambiando de rumbo, de ciudad, de relación o de forma de entenderte.",
-  "Te interesa conocerte, pero también aprender a elegir y construir desde lo que descubres.",
+  "Cuando sientes mucho y tu mente no para.",
+  "Cuando no sabes qué sigue y necesitas descansar de ti.",
+  "Cuando quieres dar un pequeño paso y elegirte.",
 ];
+
+function SpiralIcon({ className = "" }: { className?: string }) {
+  return (
+    <svg className={className} viewBox="0 0 60 60" aria-hidden="true">
+      <path d="M30 30 m0 -3 a3 3 0 0 1 3 3 a6 6 0 0 1 -6 6 a10 10 0 0 1 -10 -10 a15 15 0 0 1 15 -15 a21 21 0 0 1 21 21" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+      <circle cx="55" cy="52" r="2" fill="#E8A0B4" />
+    </svg>
+  );
+}
 
 const offers = [
   {
-    index: "01",
-    status: "SESIÓN PRIVADA",
     title: "Terapia sensorial",
+    summary: "Baño de sonido · tecito",
+    label: "",
     body: "Un espacio para contemplar. Baño de sonido con tambor, cuenco, palo de lluvia y maracas, estiramientos suaves de yoga y un tecito.",
-    detail: "$800 la sesión.",
-    links: [{ label: "Si resuena, escríbeme", href: "https://www.instagram.com/leyladelap/" }],
+    price: "$1,000",
+    links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }],
   },
   {
-    index: "02",
-    status: "PRESENCIAL EN MÉRIDA",
     title: "Yoga 1:1 y grupal",
-    body: "Hatha y Yin, una herramienta que a mí me ha guiado hacia la paz interior que habita en todos nosotros.",
-    detail: "Para ti que estás en tu proceso, para observarte con amor y disfrutar de la presencia.",
-    links: [{ label: "Si resuena, escríbeme", href: "https://www.instagram.com/leyladelap/" }],
+    summary: "Presencial en Mérida",
+    label: "MÉRIDA",
+    body: "Hatha y Yin, una herramienta que a mí me ha guiado hacia la paz interior que habita en todos nosotros. Para ti que estás en tu proceso, para observarte con amor y disfrutar de la presencia.",
+    price: "",
+    links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }],
   },
   {
-    index: "03",
-    status: "CLASES ONLINE",
     title: "Meditación y breathwork",
-    body: "Clases en vivo para respirar, sentir y habitarte, sin tener que entender todo lo que estás viviendo.",
-    detail: "Un espacio para sentir sin tener que entender.",
-    links: [{ label: "Si resuena, escríbeme", href: "https://www.instagram.com/leyladelap/" }],
+    summary: "Online, en vivo",
+    label: "ONLINE",
+    body: "Clases en vivo para respirar, sentir y habitarte, sin tener que entender todo lo que estás viviendo. Un espacio para sentir sin tener que entender.",
+    price: "",
+    links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }],
   },
   {
-    index: "04",
-    status: "PARA ESCUCHAR",
     title: "Meditaciones",
+    summary: "Para escuchar cuando las necesites",
+    label: "SPOTIFY · YOUTUBE",
     body: "Meditaciones y reflexiones para acompañarte en audio, cuando las necesites.",
-    detail: "También puedes escucharlas en YouTube.",
+    price: "",
     links: [
       { label: "Escuchar en Spotify", href: "https://open.spotify.com/show/1IOIyOneCAObBoqus3eaj1" },
       { label: "Ver en YouTube", href: "https://www.youtube.com/channel/UC4pfigR03OvVJLAVjJPQZSw" },
     ],
   },
   {
-    index: "05",
-    status: "EN PREPARACIÓN",
     title: "Entre versiones",
-    body: "Una experiencia grupal online para mujeres que atraviesan cambios y desean explorar quiénes han sido, qué sienten y qué vida quieren construir.",
-    detail: "Sin fechas abiertas todavía.",
-    links: [{ label: "Si resuena, escríbeme", href: "https://www.instagram.com/leyladelap/" }],
+    summary: "En preparación",
+    label: "",
+    body: "",
+    price: "",
+    links: [],
   },
 ];
 
@@ -104,54 +113,65 @@ export default function Home() {
       <HomeEditorialHero />
 
       <section className="recognition" aria-labelledby="recognition-title">
-        <div className="recognition-heading">
+        <div className="quiet-heading">
           <p className="section-kicker">PARA QUIÉN ES</p>
-          <h2 id="recognition-title">Habitarte. Elegirte. Construir.</h2>
+          <h2 id="recognition-title">Para ti, si algo está cambiando.</h2>
+          <p className="quiet-sub">Un espacio para sentir sin tener que entenderlo todo.</p>
         </div>
-        <div className="signal-grid">
+        <div className="signal-list">
           {audienceSignals.map((signal, index) => (
-            <article className="signal-card" key={signal}>
+            <article className="signal-row" key={signal}>
               <span>0{index + 1}</span>
               <p>{signal}</p>
             </article>
           ))}
         </div>
-        <p className="recognition-note">
-          Un universo de autoexploración para mujeres que quieren conocerse más profundamente y construir una vida que se sienta verdaderamente suya.
-        </p>
+        <SpiralIcon className="quiet-spiral" />
       </section>
 
       <section className="experiences" id="experiences" aria-labelledby="experiences-title">
-        <div className="section-heading split-heading">
-          <div>
-            <p className="section-kicker">EXPERIENCES</p>
-            <p className="section-overline">CÓMO PUEDES EMPEZAR</p>
-          </div>
-          <div>
-            <h2 id="experiences-title">Hay distintas formas de explorar lo que estás viviendo.</h2>
-            <p className="section-intro">Terapia sensorial, yoga presencial en Mérida, meditación y breathwork online, meditaciones para escuchar y un programa grupal en preparación. Cada propuesta tiene su propio ritmo y un espacio para tus preguntas.</p>
-          </div>
+        <div className="quiet-heading">
+          <p className="section-kicker">EXPERIENCIAS</p>
+          <h2 id="experiences-title">Cómo puedes empezar</h2>
         </div>
-
-        <div className="offer-grid">
-          {offers.map((offer) => (
-            <article className="offer-card" key={offer.title}>
-              <div className="offer-meta">
-                <span>{offer.index}</span>
-                <span>{offer.status}</span>
-              </div>
-              <h3>{offer.title}</h3>
-              <p className="offer-body">{offer.body}</p>
-              <p className="offer-detail">{offer.detail}</p>
-              <div className="card-links">
-                {offer.links.map((link) => (
-                  <a className="card-link" href={link.href} key={link.label} target="_blank" rel="noreferrer">
-                    {link.label} <span>↘</span>
-                  </a>
-                ))}
-              </div>
-            </article>
-          ))}
+        <div className="offer-list">
+          {offers.map((offer) =>
+            offer.links.length === 0 ? (
+              <article className="offer-row offer-row-static" key={offer.title}>
+                <div>
+                  <h3>{offer.title}</h3>
+                  <p className="offer-summary">{offer.summary}</p>
+                </div>
+                <SpiralIcon className="offer-spiral" />
+              </article>
+            ) : (
+              <details className="offer-row" key={offer.title}>
+                <summary>
+                  <span>
+                    <span className="offer-title">{offer.title}</span>
+                    <span className="offer-summary">{offer.summary}</span>
+                  </span>
+                  {offer.label ? <span className="offer-label">{offer.label}</span> : <span className="offer-arrow" aria-hidden="true">→</span>}
+                </summary>
+                <div className="offer-detail-panel">
+                  <p>{offer.body}</p>
+                  {offer.price ? (
+                    <div className="offer-price">
+                      <span>SESIÓN</span>
+                      <strong>{offer.price}</strong>
+                    </div>
+                  ) : null}
+                  <div className="card-links">
+                    {offer.links.map((link) => (
+                      <a className="card-link" href={link.href} key={link.label} target="_blank" rel="noreferrer">
+                        {link.label} <span>→</span>
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              </details>
+            )
+          )}
         </div>
       </section>
 
