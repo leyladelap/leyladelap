@@ -1,8 +1,6 @@
 "use client";
 import { useEffect, useRef } from "react";
 export default function UniverseIcons({compact=false}:{compact?:boolean}={}){const ref=useRef<SVGSVGElement>(null);useEffect(()=>{let raf=0;const on=()=>{cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{const el=ref.current;if(!el)return;const r=el.parentElement?.getBoundingClientRect();if(!r)return;const p=(window.innerHeight-r.top)/(window.innerHeight+r.height);el.style.transform=`translateY(${(p-.5)*-70}px)`;});};on();window.addEventListener("scroll",on,{passive:true});window.addEventListener("mousemove",on);return()=>{window.removeEventListener("scroll",on);window.removeEventListener("mousemove",on);};},[]);if(compact){return (<svg ref={ref} className="universe-icons casa-universe-icons" viewBox="0 0 1400 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-<ellipse cx="700" cy="260" rx="620" ry="185" fill="none" stroke="#7d9bbd" strokeWidth="1" strokeDasharray="2 9" opacity=".55" transform="rotate(-4 700 260)"/>
-<ellipse cx="700" cy="260" rx="430" ry="125" fill="none" stroke="#d9b96a" strokeWidth="1" strokeDasharray="2 10" opacity=".5" transform="rotate(-4 700 260)"/>
 <g className="uni-float uni-a" fill="none" stroke="#7d9bbd" strokeWidth="1.2" strokeLinecap="round">
 <circle cx="120" cy="105" r="13" stroke="#d9b96a" fill="#f6e3ae" fillOpacity=".45"/>
 <path d="M120 84v-8M120 134v-8M99 105h-8M149 105h-8M105 90l-6-6M141 126l-6-6M135 90l6-6M99 126l6-6" stroke="#d9b96a"/>
