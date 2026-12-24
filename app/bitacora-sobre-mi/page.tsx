@@ -45,7 +45,7 @@ export default function BitacoraSobreMi() {
 
       <footer className="galeria-foot">
         <svg className="galeria-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 C6 15 3.5 11.5 5 7.8 C6.2 4.9 10 4.6 12 7.6 C14 4.6 17.8 4.9 19 7.8 C20.5 11.5 18 15 12 20 Z" fill="none" stroke="#5b7fa6" strokeWidth="1.6" strokeLinecap="round"/></svg>
-        <p>lo demás, poco a poco</p>
+        <p><a href="https://www.instagram.com/leyladelap/" target="_blank" rel="noreferrer">que te cuento más por aquí</a></p>
         <a href="mailto:universe@leyladelap.com">universe@leyladelap.com</a>
       </footer>
     </main>
