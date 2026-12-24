@@ -18,7 +18,7 @@ export default function AppleIcon() {
         }}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={logoLeyla} alt="" width={140} height={57} />
+        <img src={logoLeyla} alt="" width={140} height={41} />
       </div>
     ),
     { ...size }

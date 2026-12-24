@@ -18,7 +18,7 @@ export default function Icon() {
         }}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={logoLeyla} alt="" width={400} height={164} />
+        <img src={logoLeyla} alt="" width={400} height={117} />
       </div>
     ),
     { ...size }

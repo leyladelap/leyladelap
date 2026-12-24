@@ -60,7 +60,7 @@ export default function Home() {
           <Image
             src={logoLeyla}
             width={352}
-            height={145}
+            height={103}
             alt="Leyla de la Peña"
             priority
             className="header-logo"
@@ -210,7 +210,7 @@ export default function Home() {
 
       <footer>
         <div className="footer-brand">
-          <Image src={logoLeyla} width={352} height={145} alt="Leyla de la Peña" className="footer-logo" />
+          <Image src={logoLeyla} width={352} height={103} alt="Leyla de la Peña" className="footer-logo" />
           <p>A personal universe for self-discovery.</p>
         </div>
         <div className="footer-links">
