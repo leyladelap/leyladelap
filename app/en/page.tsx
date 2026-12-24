@@ -2,7 +2,7 @@ import Image from "next/image";
 import HomeEditorialHero from "@/components/HomeEditorialHero";
 import SubscribeForm from "@/components/SubscribeForm";
 import UniverseIcons from "../UniverseIcons";
-export const metadata = { title: "Leyla de la Peña | inhabit yourself, choose yourself, build", description: "Online meditation and breathwork accompaniment, in English or Spanish. Casa Interior, sensory therapy in Mérida, and a free 7-day meditation plan." };
+export const metadata = { title: "Leyla de la Peña | embodiment, choose yourself, build", description: "Online meditation and breathwork accompaniment, in English or Spanish. Casa Interior, sensory therapy in Mérida, and a free 7-day meditation plan." };
 function SpiralIcon({ className = "" }: { className?: string }) {
   return (<svg className={className} viewBox="0 0 60 60" aria-hidden="true"><path d="M30 30 m0 -3 a3 3 0 0 1 3 3 a6 6 0 0 1 -6 6 a10 10 0 0 1 -10 -10 a15 15 0 0 1 15 -15 a21 21 0 0 1 21 21" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /><circle cx="55" cy="52" r="2" fill="#E8A0B4" /></svg>);
 }
@@ -13,7 +13,7 @@ const collage = [
   ["1IxDR2o8WsEniy-DL9yGgAqXMF3-5jp0D","collage-e","back-pink","live slowly and breathe"],
   ["1z2r0miHhQASycTdSnInxOyMWG8dt-46k","collage-c","back-mint","When you want to take a small step and choose yourself."],
   ["1zSrU4Tr_Wvu2TUtwCw1CyhD6cMuM8evp","collage-f","back-blue","You do not have to understand what you are living to deserve company while you go through it"],
-  ["1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP","collage-g","back-cream","inhabit yourself, choose yourself, build."],
+  ["1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP","collage-g","back-cream","embodiment, choose yourself, build."],
   ["1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ","collage-h","back-pink","I am the light of God that never fails"],
   ["15Ea273Rk2GFtHTs1ZYSOcKtWkc_EnRHL","collage-i","back-mint","Maybe one day I will explain in words what it feels like to be at peace."],
 ];
@@ -38,7 +38,7 @@ export default function HomeEn() {
         <a className="nav-cta" href="#experiences">START</a>
       </header>
 
-      <HomeEditorialHero kicker="A PERSONAL UNIVERSE" headline="inhabit yourself, choose yourself, build." exploreLabel="Explore experiences" listenLabel="Listen to meditations" />
+      <HomeEditorialHero kicker="A PERSONAL UNIVERSE" headline="embodiment, choose yourself, build." exploreLabel="Explore experiences" listenLabel="Listen to meditations" />
 
       <section className="casa-lead" aria-label="Casa Interior, accompaniment">
         <div className="casa-lead-universe" aria-hidden="true"><UniverseIcons compact /></div>
