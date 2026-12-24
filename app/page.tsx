@@ -35,23 +35,45 @@ const offers = [
   {
     index: "01",
     status: "SESIÓN PRIVADA",
-    title: "Casa Interior",
-    body: "Una sesión individual para explorar lo que estás viviendo mediante yoga restaurativo, respiración, sonido, presencia y conversación.",
-    detail: "Un espacio íntimo para escuchar tus propias preguntas.",
+    title: "Terapia sensorial",
+    body: "Un espacio para contemplar. Baño de sonido con tambor, cuenco, palo de lluvia y maracas, estiramientos suaves de yoga y un tecito.",
+    detail: "$800 la sesión.",
+    links: [{ label: "Si resuena, escríbeme", href: "https://www.instagram.com/leyladelap/" }],
   },
   {
     index: "02",
-    status: "PRÁCTICA GUIADA",
-    title: "Meditaciones",
-    body: "Encuentros de meditación, respiración y atención al cuerpo para observar lo que sucede dentro de una vida que sigue moviéndose.",
-    detail: "También puedes inscribirte a la meditación de los domingos.",
+    status: "PRESENCIAL EN MÉRIDA",
+    title: "Yoga 1:1 y grupal",
+    body: "Hatha y Yin, una herramienta que a mí me ha guiado hacia la paz interior que habita en todos nosotros.",
+    detail: "Para ti que estás en tu proceso, para observarte con amor y disfrutar de la presencia.",
+    links: [{ label: "Si resuena, escríbeme", href: "https://www.instagram.com/leyladelap/" }],
   },
   {
     index: "03",
+    status: "CLASES ONLINE",
+    title: "Meditación y breathwork",
+    body: "Clases en vivo para respirar, sentir y habitarte, sin tener que entender todo lo que estás viviendo.",
+    detail: "Un espacio para sentir sin tener que entender.",
+    links: [{ label: "Si resuena, escríbeme", href: "https://www.instagram.com/leyladelap/" }],
+  },
+  {
+    index: "04",
+    status: "PARA ESCUCHAR",
+    title: "Meditaciones",
+    body: "Meditaciones y reflexiones para acompañarte en audio, cuando las necesites.",
+    detail: "También puedes escucharlas en YouTube.",
+    links: [
+      { label: "Escuchar en Spotify", href: "https://open.spotify.com/show/1IOIyOneCAObBoqus3eaj1" },
+      { label: "Ver en YouTube", href: "https://www.youtube.com/channel/UC4pfigR03OvVJLAVjJPQZSw" },
+    ],
+  },
+  {
+    index: "05",
     status: "EN PREPARACIÓN",
     title: "Entre versiones",
     body: "Una experiencia grupal online para mujeres que atraviesan cambios y desean explorar quiénes han sido, qué sienten y qué vida quieren construir.",
-    detail: "Propuesta de cuatro semanas, con filosofía del yoga, meditación, movimiento y escritura. Sin fechas abiertas todavía.",
+    detail: "Sin fechas abiertas todavía.",
+    links: [{ label: "Si resuena, escríbeme", href: "https://www.instagram.com/leyladelap/" }],
   },
 ];
 
@@ -84,7 +106,7 @@ export default function Home() {
       <section className="recognition" aria-labelledby="recognition-title">
         <div className="recognition-heading">
           <p className="section-kicker">PARA QUIÉN ES</p>
-          <h2 id="recognition-title">Conocerte. Elegirte. Construir.</h2>
+          <h2 id="recognition-title">Habitarte. Elegirte. Construir.</h2>
         </div>
         <div className="signal-grid">
           {audienceSignals.map((signal, index) => (
@@ -107,7 +129,7 @@ export default function Home() {
           </div>
           <div>
             <h2 id="experiences-title">Hay distintas formas de explorar lo que estás viviendo.</h2>
-            <p className="section-intro">Meditación, experiencias individuales y un programa grupal en preparación. Cada propuesta tiene su propio ritmo y un espacio para tus preguntas.</p>
+            <p className="section-intro">Terapia sensorial, yoga presencial en Mérida, meditación y breathwork online, meditaciones para escuchar y un programa grupal en preparación. Cada propuesta tiene su propio ritmo y un espacio para tus preguntas.</p>
           </div>
         </div>
 
@@ -121,13 +143,13 @@ export default function Home() {
               <h3>{offer.title}</h3>
               <p className="offer-body">{offer.body}</p>
               <p className="offer-detail">{offer.detail}</p>
-              {offer.title === "Entre versiones" ? (
-                <a className="card-link" href="#halo">Conocer Entre versiones <span>↘</span></a>
-              ) : offer.title === "Meditaciones" ? (
-                <a className="card-link" href="/meditacion">Registrarme <span>↘</span></a>
-              ) : (
-                <a className="card-link" href="#about">Conocer el enfoque <span>↘</span></a>
-              )}
+              <div className="card-links">
+                {offer.links.map((link) => (
+                  <a className="card-link" href={link.href} key={link.label} target="_blank" rel="noreferrer">
+                    {link.label} <span>↘</span>
+                  </a>
+                ))}
+              </div>
             </article>
           ))}
         </div>
@@ -247,6 +269,13 @@ export default function Home() {
           <a href="#bitacora">BITÁCORA</a>
           <a href="#halo">HALO</a>
           <a href="#about">ABOUT</a>
+        </div>
+        <div className="footer-links">
+          <a href="https://www.instagram.com/leyladelap/" target="_blank" rel="noreferrer">INSTAGRAM</a>
+          <a href="https://www.threads.com/@leyladelap" target="_blank" rel="noreferrer">THREADS</a>
+          <a href="https://open.spotify.com/show/1IOIyOneCAObBoqus3eaj1" target="_blank" rel="noreferrer">SPOTIFY</a>
+          <a href="https://www.youtube.com/channel/UC4pfigR03OvVJLAVjJPQZSw" target="_blank" rel="noreferrer">YOUTUBE</a>
+          <a href="mailto:universe@leyladelap.com">CORREO</a>
         </div>
         <p className="legal">Este espacio acompaña procesos de exploración personal y no sustituye atención médica ni psicológica.</p>
       </footer>

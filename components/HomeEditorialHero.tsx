@@ -52,11 +52,15 @@ export default function HomeEditorialHero() {
       </div>
 
       <div className={styles.content}>
-        <p className={styles.kicker} id="home-hero-title">A PERSONAL UNIVERSE FOR SELF-DISCOVERY</p>
+        <p className={styles.kicker}>UN UNIVERSO PERSONAL</p>
         <MasterSymbol className={styles.symbol} />
+        <h1 className={styles.headline} id="home-hero-title">Habitarte. Elegirte. Construir.</h1>
+        <p className={styles.subcopy}>
+          Te acompaño a habitarte y elegirte, también en los días en que no sabes qué sigue. Un espacio para sentir sin tener que entender.
+        </p>
         <div className={styles.actions}>
           <a href="#experiences">Explorar experiencias</a>
-          <a href="/meditacion">Meditación de los domingos</a>
+          <a href="https://open.spotify.com/show/1IOIyOneCAObBoqus3eaj1" target="_blank" rel="noreferrer">Escuchar meditaciones</a>
         </div>
       </div>
     </section>

@@ -79,7 +79,8 @@ p{margin:0}
 .offer-card h3{margin-top:62px}
 .offer-body{margin-top:22px;color:#514b47;line-height:1.72}
 .offer-detail{margin-top:25px;padding-top:22px;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
-.card-link{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:30px;font-size:11px;letter-spacing:.08em;color:var(--cacao)}
+.card-links{margin-top:auto;padding-top:30px;display:grid;gap:10px}
+.card-link{display:flex;justify-content:space-between;align-items:center;font-size:11px;letter-spacing:.08em;color:var(--cacao)}
 .card-link span{font-size:16px;transition:transform .2s}
 .card-link:hover span{transform:translate(3px,3px)}
 
