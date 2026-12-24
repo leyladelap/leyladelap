@@ -37,10 +37,9 @@ export default function CasaInterior() {
       <li>Sientes mucho y tu mente no para.</li><li>Quieres empezar a meditar y sola no lo sostienes.</li>
       <li>Estás en un momento de cambio y quieres acompañamiento, no solo información.</li></ul></section>
     <section className="casa-prices"><h2>Elige tu proceso</h2>
-      <div><h3>3 meses</h3><p className="casa-price">$450 USD</p><p>Tu plan personalizado + 12 acompañamientos online de 45 minutos + seguimiento por WhatsApp y tracker.</p></div>
-      <div><h3>6 meses</h3><p className="casa-price">$800 USD</p><p>Tu plan personalizado + 24 acompañamientos online de 45 minutos + seguimiento por WhatsApp y tracker. La transformación completa.</p></div>
+      <div><h3>3 meses</h3><p className="casa-price">$450 USD</p><p>Tu plan personalizado + 12 acompañamientos online de 45 minutos + seguimiento por WhatsApp y tracker.</p><a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior-3-meses" target="_blank" rel="noreferrer">reservar →</a></div>
+      <div><h3>6 meses</h3><p className="casa-price">$800 USD</p><p>Tu plan personalizado + 24 acompañamientos online de 45 minutos + seguimiento por WhatsApp y tracker. La transformación completa.</p><a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior-6-meses" target="_blank" rel="noreferrer">reservar →</a></div>
       <p>Pago por PayPal, transferencia o efectivo, completo o a meses.</p>
-      <a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior" target="_blank" rel="noreferrer">reservar →</a>
     </section>
     <section><h2>Lo que dicen quienes ya estuvieron ♡</h2>
       {reviews.map((r) => <blockquote key={r}>“{r}”</blockquote>)}

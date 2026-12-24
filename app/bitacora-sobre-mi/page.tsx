@@ -61,6 +61,8 @@ export default function BitacoraSobreMi() {
 
       <p className="galeria-formacion">200 hrs Hatha y Ashtanga Vinyasa · 100 hrs Yin Yoga · 300 hrs en Rishikesh Yogkulam · diez meses en India · 3 meses en Tailandia · 1 mes en Nepal · 1 mes en Sri Lanka · Dalai Lama y monjes tibetanos · monjes de Koyasan</p>
 
+      <p className="nenufar-nota">El nenúfar y la tortuga representan la presencia, la respiración, la lentitud y la posibilidad de volver a casa, a ti misma.</p>
+
       <footer className="galeria-foot">
         <img className="galeria-logo galeria-logo-foot" src={logoLeyla} alt="" aria-hidden="true" />
         <svg className="galeria-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 C6 15 3.5 11.5 5 7.8 C6.2 4.9 10 4.6 12 7.6 C14 4.6 17.8 4.9 19 7.8 C20.5 11.5 18 15 12 20 Z" fill="none" stroke="#5b7fa6" strokeWidth="1.6" strokeLinecap="round"/></svg>

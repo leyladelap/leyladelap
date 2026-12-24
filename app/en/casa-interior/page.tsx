@@ -37,10 +37,9 @@ export default function CasaInteriorEn() {
       <li>You feel a lot and your mind will not stop.</li><li>You want to start meditating and cannot sustain it on your own.</li>
       <li>You are in a moment of change and want accompaniment, not only information.</li></ul></section>
     <section className="casa-prices"><h2>Choose your process</h2>
-      <div><h3>3 months</h3><p className="casa-price">$450 USD</p><p>Your personalized plan + 12 online accompaniments of 45 minutes + WhatsApp follow-up and tracker.</p></div>
-      <div><h3>6 months</h3><p className="casa-price">$800 USD</p><p>Your personalized plan + 24 online accompaniments of 45 minutes + WhatsApp follow-up and tracker. The complete transformation.</p></div>
+      <div><h3>3 months</h3><p className="casa-price">$450 USD</p><p>Your personalized plan + 12 online accompaniments of 45 minutes + WhatsApp follow-up and tracker.</p><a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior-3-meses" target="_blank" rel="noreferrer">book →</a></div>
+      <div><h3>6 months</h3><p className="casa-price">$800 USD</p><p>Your personalized plan + 24 online accompaniments of 45 minutes + WhatsApp follow-up and tracker. The complete transformation.</p><a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior-6-meses" target="_blank" rel="noreferrer">book →</a></div>
       <p>Payment by PayPal, bank transfer, or cash, in full or monthly.</p>
-      <a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior" target="_blank" rel="noreferrer">book →</a>
     </section>
     <section><h2>What people who were already here say ♡</h2>
       {reviews.map((r) => <blockquote key={r}>“{r}”</blockquote>)}
