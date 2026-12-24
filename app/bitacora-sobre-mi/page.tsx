@@ -1,3 +1,4 @@
+import Slider from "./Slider";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -39,18 +40,10 @@ export default function BitacoraSobreMi() {
       {momentos.map((m, i) => (
         <article key={m.img} className={`momento${i % 2 ? " momento-alt" : ""}`}>
           <figure className="momento-foto">
-            {m.strip ? (
-              <div className="momento-slider" aria-label={`Fotos de ${m.lugar}, desliza para verlas`}>
-                <div className="slider-track" style={{ width: `${m.slides * 100}%` }}>
-                  <img src={`https://lh3.googleusercontent.com/d/${m.strip}=w2400`} alt={`Leyla en ${m.lugar}`} loading="lazy" />
-                  {Array.from({ length: m.slides }).map((_, k) => (<span key={k} className="slider-snap" style={{ left: `${(k * 100) / m.slides}%`, width: `${100 / m.slides}%` }} />))}
-                </div>
-              </div>
-            ) : (
+            {m.strip ? (<Slider strip={m.strip} slides={m.slides} lugar={m.lugar} />) : (
               <a href={m.post} target="_blank" rel="noreferrer" aria-label={`Ver en Instagram: ${m.lugar}`}><img src={`https://lh3.googleusercontent.com/d/${m.img}=w1000`} alt={`Leyla en ${m.lugar}`} loading="lazy" /></a>
             )}
-            {m.strip && <div className="slider-dots" aria-hidden="true">{Array.from({ length: m.slides }).map((_, k) => (<span key={k} />))}<em>desliza →</em></div>}
-            <figcaption className="momento-nota"><a href={m.post} target="_blank" rel="noreferrer">{m.nota}</a></figcaption>
+                        <figcaption className="momento-nota"><a href={m.post} target="_blank" rel="noreferrer">{m.nota}</a></figcaption>
           </figure>
           <div className="momento-texto">{doodles[i % doodles.length]}
             <p className="momento-lugar">{m.lugar} <span>· {m.fecha}</span></p>
