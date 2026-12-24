@@ -154,6 +154,8 @@ export default function Home() {
           <img className="collage-b" src="https://lh3.googleusercontent.com/d/1k_PMAUi6HjKZQZDLG95KnSycyIXs9r9l=w800" alt="Figura sobre un nenúfar rosa" loading="lazy" />
           <img className="collage-d" src="https://lh3.googleusercontent.com/d/17GsXn-9c-0SYKGJq504DZDKk7hdvOuye=w800" alt="Leyla" loading="lazy" />
           <img className="collage-c" src="https://lh3.googleusercontent.com/d/1z2r0miHhQASycTdSnInxOyMWG8dt-46k=w800" alt="Arte de yoga" loading="lazy" />
+        <img className="collage-e" src="https://lh3.googleusercontent.com/d/1IxDR2o8WsEniy-DL9yGgAqXMF3-5jp0D=w800" alt="Leyla con los brazos abiertos" loading="lazy" />
+          <img className="collage-f" src="https://lh3.googleusercontent.com/d/1zSrU4Tr_Wvu2TUtwCw1CyhD6cMuM8evp=w800" alt="Mano de Leyla en mudra" loading="lazy" />
         </div>
         <div className="shell-collage" aria-label="Collage de caracoles reales">
           <img className="shell-a" src="https://i.pinimg.com/originals/d2/03/06/d20306f4fcad6e3be73a012b590efbcb.jpg" alt="Caracoles reales sobre madera" loading="lazy" />
