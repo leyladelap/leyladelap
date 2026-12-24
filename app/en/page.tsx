@@ -68,7 +68,7 @@ export default function HomeEn() {
           <p className="quiet-sub">A space to feel, without having to understand it all.</p><svg className="doodle-wave" viewBox="0 0 220 18" aria-hidden="true"><path d="M3 10 Q 22 2 42 10 T 82 10 T 122 10 T 162 10 T 217 9" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg>
         </div>
         <div className="signal-list">
-          {["When you feel a lot and your mind will not stop.", "When you do not know what comes next and you need a rest from yourself.", "When you want to take a small step and choose yourself."].map((signal, index) => (
+          {["When you feel a lot and your mind will not stop.", "When you do not know what comes next and you need a rest from yourself.", "When you want to take a small step and choose yourself.", "You want to find your worth within yourself, and stop looking for it outside.", "You are learning to set boundaries and want support to sustain that transformation.", "You want to find your voice and start truly listening to yourself."].map((signal, index) => (
             <article className="signal-row" key={signal}><span>0{index + 1}</span><p>{signal}</p></article>
           ))}
         </div>

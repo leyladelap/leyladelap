@@ -7,6 +7,9 @@ const audienceSignals = [
   "Quieres meditar, pero sola no lo sostienes y tu mente no para.",
   "Estás en un momento de cambio y quieres acompañamiento, no solo información.",
   "Buscas calma y claridad en tu día a día, con un plan hecho para ti y seguimiento real.",
+  "Quieres encontrar tu valor dentro de ti, y dejar de buscarlo afuera.",
+  "Estás aprendiendo a poner límites y quieres sostener esa transformación acompañada.",
+  "Quieres encontrar tu voz y empezar a escucharte de verdad.",
 ];
 
 function SpiralIcon({ className = "" }: { className?: string }) {
