@@ -35,6 +35,14 @@ const offers = [
     links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }],
   },
   {
+    title: "Casa Interior",
+    summary: "Acompañamiento online · 3 y 6 meses",
+    label: "ONLINE",
+    body: "Un seguimiento para una transformación real. Clases online de 45 minutos de meditación y breathwork, 2 por semana, en tu horario de 5:00 a 8:00 pm. $25 USD por clase. 3 meses: $550 USD. 6 meses: $1,000 USD.",
+    price: "$25 USD",
+    links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }],
+  },
+  {
     title: "Meditaciones",
     summary: "Para escuchar cuando las necesites",
     label: "SPOTIFY · YOUTUBE",
