@@ -165,7 +165,6 @@ export default function Home() {
 
       <section className="about-door" aria-labelledby="about-title">
         <p className="section-kicker">BITÁCORA SOBRE MÍ</p>
-        <h2 id="about-title" className="about-door-hand">mi historia, en fotos y pedazos de mi journal</h2>
         <a className="about-enter" href="/bitacora-sobre-mi">entrar a mi universo →</a>
       </section>
 
