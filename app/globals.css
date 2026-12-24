@@ -416,3 +416,35 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 .topbar{grid-template-columns:220px 1fr auto auto}
 @media(max-width:760px){.topbar{grid-template-columns:1fr auto auto;gap:14px}}
 *{border-radius:0 !important}
+
+/* Casa Interior movement — soft, elegant, existing palette + pink accent */
+@keyframes casaFadeUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
+@keyframes casaFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes casaSway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(-1.2deg) translateY(-3px)}}
+@keyframes casaReviewIn{from{opacity:0;transform:translateY(22px) rotate(var(--tilt,0deg))}to{opacity:1;transform:translateY(0) rotate(var(--tilt,0deg))}}
+.casa-page>*{animation:casaFadeUp .9s cubic-bezier(.22,.61,.36,1) both}
+.casa-page>*:nth-child(2){animation-delay:.08s}.casa-page>*:nth-child(3){animation-delay:.16s}
+.casa-page>*:nth-child(4){animation-delay:.24s}.casa-page>*:nth-child(5){animation-delay:.34s}
+.casa-page>*:nth-child(6){animation-delay:.44s}.casa-page>*:nth-child(n+7){animation-delay:.52s}
+.casa-photos img{animation:casaFloat 7s ease-in-out infinite}
+.casa-photos img:nth-child(2){animation-delay:-2.4s;animation-duration:8.5s}
+.casa-photos img:nth-child(3){animation-delay:-4.6s;animation-duration:7.8s}
+.casa-doodle{animation:casaSway 6s ease-in-out infinite}
+.casa-page blockquote{--tilt:-.6deg;animation:casaReviewIn .8s cubic-bezier(.22,.61,.36,1) both}
+.casa-page blockquote:nth-child(even){--tilt:.6deg}
+.casa-page blockquote:nth-of-type(2){animation-delay:.1s}.casa-page blockquote:nth-of-type(3){animation-delay:.2s}
+.casa-page blockquote:nth-of-type(4){animation-delay:.3s}.casa-page blockquote:nth-of-type(5){animation-delay:.4s}
+.casa-page blockquote:nth-of-type(6){animation-delay:.5s}.casa-page blockquote:nth-of-type(7){animation-delay:.6s}
+.casa-prices div{transition:transform .45s ease,box-shadow .45s ease}
+.casa-prices div:hover{transform:translateY(-5px);box-shadow:0 18px 42px rgba(176,106,128,.14)}
+.casa-prices div:nth-child(3):hover{transform:translateY(-5px) rotate(-.5deg)}
+.casa-cta{transition:color .3s ease,border-color .3s ease,transform .3s ease}
+.casa-cta:hover{color:#8f4f66;border-color:#b06a80;transform:translateX(3px)}
+@supports (animation-timeline:view()){
+  .casa-page section{animation:casaFadeUp .9s cubic-bezier(.22,.61,.36,1) both;animation-timeline:view();animation-range:entry 0% entry 55%}
+  .casa-page blockquote{animation-timeline:view();animation-range:entry 0% entry 60%}
+}
+@media (prefers-reduced-motion:reduce){
+  .casa-page>*,.casa-page section,.casa-page blockquote,.casa-photos img,.casa-doodle{animation:none!important}
+  .casa-prices div,.casa-cta{transition:none}
+}

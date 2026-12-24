@@ -41,7 +41,7 @@ function Photo({ src }: { src: string }) {
   );
 }
 
-export default function HomeEditorialHero() {
+export default function HomeEditorialHero({ kicker = "UN UNIVERSO PERSONAL", headline = "habitarte, elegirte, construir.", exploreLabel = "Explorar experiencias", listenLabel = "Escuchar meditaciones" }: { kicker?: string; headline?: string; exploreLabel?: string; listenLabel?: string } = {}) {
   return (
     <section className={styles.hero} aria-labelledby="home-hero-title">
       <div className={styles.frame} aria-hidden="true">
@@ -52,12 +52,12 @@ export default function HomeEditorialHero() {
       </div>
 
       <div className={styles.content}>
-        <p className={styles.kicker}>UN UNIVERSO PERSONAL</p>
+        <p className={styles.kicker}>{kicker}</p>
         <MasterSymbol className={styles.symbol} />
-        <h1 className={styles.headline} id="home-hero-title">habitarte, elegirte, construir.</h1>
+        <h1 className={styles.headline} id="home-hero-title">{headline}</h1>
         <div className={styles.actions}>
-          <a href="#experiences">Explorar experiencias</a>
-          <a href="https://open.spotify.com/show/1IOIyOneCAObBoqus3eaj1" target="_blank" rel="noreferrer">Escuchar meditaciones</a>
+          <a href="#experiences">{exploreLabel}</a>
+          <a href="https://open.spotify.com/show/1IOIyOneCAObBoqus3eaj1" target="_blank" rel="noreferrer">{listenLabel}</a>
         </div>
       </div>
     </section>

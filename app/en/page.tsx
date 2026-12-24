@@ -1,5 +1,21 @@
 import Image from "next/image";
+import HomeEditorialHero from "@/components/HomeEditorialHero";
+import UniverseIcons from "../UniverseIcons";
 export const metadata = { title: "Leyla de la Peña | inhabit yourself, choose yourself, build", description: "Online meditation and breathwork accompaniment, in English or Spanish. Casa Interior, sensory therapy in Mérida, and a free 7-day meditation plan." };
+function SpiralIcon({ className = "" }: { className?: string }) {
+  return (<svg className={className} viewBox="0 0 60 60" aria-hidden="true"><path d="M30 30 m0 -3 a3 3 0 0 1 3 3 a6 6 0 0 1 -6 6 a10 10 0 0 1 -10 -10 a15 15 0 0 1 15 -15 a21 21 0 0 1 21 21" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /><circle cx="55" cy="52" r="2" fill="#E8A0B4" /></svg>);
+}
+const collage = [
+  ["17KYotlIlBsGbZ68tpzo0twbgf0uda7Uf","collage-a","back-mint","Everything is fine, here and now."],
+  ["17GsXn-9c-0SYKGJq504DZDKk7hdvOuye","collage-d","back-blue","Today I feel super at peace."],
+  ["1k_PMAUi6HjKZQZDLG95KnSycyIXs9r9l","collage-b","back-cream","in calm and silence, the answers are found"],
+  ["1IxDR2o8WsEniy-DL9yGgAqXMF3-5jp0D","collage-e","back-pink","live slowly and breathe"],
+  ["1z2r0miHhQASycTdSnInxOyMWG8dt-46k","collage-c","back-mint","When you want to take a small step and choose yourself."],
+  ["1zSrU4Tr_Wvu2TUtwCw1CyhD6cMuM8evp","collage-f","back-blue","You do not have to understand what you are living to deserve company while you go through it"],
+  ["1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP","collage-g","back-cream","inhabit yourself, choose yourself, build."],
+  ["1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ","collage-h","back-pink","I am the light of God that never fails"],
+  ["15Ea273Rk2GFtHTs1ZYSOcKtWkc_EnRHL","collage-i","back-mint","Maybe one day I will explain in words what it feels like to be at peace."],
+];
 const offers = [
   { title: "Casa Interior", summary: "Plan + weekly accompaniment + WhatsApp · 3 and 6 months", label: "ONLINE", body: "For a real transformation, not one-off sessions. Includes your personalized meditation plan, one weekly 45-minute online accompaniment with me, WhatsApp follow-up, questions and exercises between sessions, and a tracker for your practices. In English or Spanish. 3 months: $450 USD. 6 months: $800 USD.", price: "$25 USD", links: [{ label: "Start here", href: "/en/casa-interior" }] },
   { title: "Sensory therapy", summary: "Sound bath · tea", label: "MÉRIDA", body: "In-person 1:1 session in Mérida to turn down the noise and truly rest. Sound bath with drum, singing bowl, rain stick and maracas, gentle yoga stretches, and tea. You leave lighter, with a quieter mind and a looser body. Tuesdays and Thursdays, 5:00 to 7:00 pm. 90 minutes, $55 USD. Package of 4 sessions: $200 USD. You can also gift a session.", price: "$55 USD", links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }] },
@@ -22,12 +38,7 @@ export default function HomeEn() {
         <a className="nav-cta" href="#experiences">START</a>
       </header>
 
-      <section className="casa-lead" style={{ paddingTop: 170 }} aria-label="Introduction">
-        <p className="section-kicker">A PERSONAL UNIVERSE</p>
-        <h2 style={{ fontStyle: "italic", fontWeight: 400 }}>inhabit yourself, choose yourself, build.</h2>
-        <p>A space to feel, without having to understand it all.</p>
-        <p className="casa-lead-detail"><a href="#experiences">Explore experiences</a> · <a href="https://open.spotify.com/show/1IOIyOneCAObBoqus3eaj1" target="_blank" rel="noreferrer">Listen to meditations</a></p>
-      </section>
+      <HomeEditorialHero kicker="A PERSONAL UNIVERSE" headline="inhabit yourself, choose yourself, build." exploreLabel="Explore experiences" listenLabel="Listen to meditations" />
 
       <section className="casa-lead" aria-label="Casa Interior, accompaniment">
         <p className="section-kicker">CASA INTERIOR · ONLINE ACCOMPANIMENT</p>
@@ -40,21 +51,22 @@ export default function HomeEn() {
       <section className="recognition" aria-labelledby="recognition-title-en">
         <div className="quiet-heading">
           <p className="section-kicker">WHO IT IS FOR</p>
-          <h2 id="recognition-title-en">For you, if something is changing.</h2>
-          <p className="quiet-sub">A space to feel, without having to understand it all.</p>
+          <h2 id="recognition-title-en">For you, if something is <span className="doodle-circle">changing<svg viewBox="0 0 160 60" aria-hidden="true"><ellipse cx="80" cy="30" rx="74" ry="24" fill="none" stroke="#2f5aa8" strokeWidth="2" transform="rotate(-3 80 30)"/></svg></span>.</h2>
+          <p className="quiet-sub">A space to feel, without having to understand it all.</p><svg className="doodle-wave" viewBox="0 0 220 18" aria-hidden="true"><path d="M3 10 Q 22 2 42 10 T 82 10 T 122 10 T 162 10 T 217 9" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg>
         </div>
         <div className="signal-list">
           {["When you feel a lot and your mind will not stop.", "When you do not know what comes next and you need a rest from yourself.", "When you want to take a small step and choose yourself."].map((signal, index) => (
             <article className="signal-row" key={signal}><span>0{index + 1}</span><p>{signal}</p></article>
           ))}
         </div>
+        <SpiralIcon className="quiet-spiral" />
       </section>
 
       <section className="experiences" id="experiences" aria-labelledby="experiences-title-en">
         <div className="quiet-heading">
           <p className="section-kicker">EXPERIENCES</p>
           <p className="studies-line">With techniques learned in India, Thailand, and Japan, in yoga, meditation, and sound.</p>
-          <h2 id="experiences-title-en">How you can start</h2>
+          <h2 id="experiences-title-en">How you can start <svg className="doodle-heart" viewBox="0 0 50 46" aria-hidden="true"><path d="M25 42 C8 28 4 16 12 8 C19 2 25 8 25 14 C25 8 32 2 39 8 C47 16 42 28 25 42Z" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg></h2>
         </div>
         <div className="offer-list">
           {offers.map((offer) => (
@@ -74,7 +86,17 @@ export default function HomeEn() {
               </div>
             </details>
           ))}
+          <article className="offer-row offer-row-static"><div><h3>Between versions</h3><p className="offer-summary">In preparation</p></div><SpiralIcon className="offer-spiral" /></article>
         </div>
+      </section>
+
+      <section className="photo-collage" aria-label="Photo collage">
+        <div className="collage-grid">
+          {collage.map(([id, cls, back, phrase]) => (
+            <div className={`flip ${cls}`} tabIndex={0} key={id}><div className="flip-inner"><div className="flip-front"><img src={`https://lh3.googleusercontent.com/d/${id}=w800`} alt="" loading="lazy" /></div><div className={`flip-back ${back}`}><p>{phrase}</p></div></div></div>
+          ))}
+        </div>
+        <svg className="doodle-arrow collage-arrow" viewBox="0 0 220 60" aria-hidden="true"><path d="M4 48 Q 80 8 150 34 T 212 14 M196 10 L213 13 L205 29" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg>
       </section>
 
       <section className="subscribe" aria-label="Email subscription">
@@ -84,6 +106,12 @@ export default function HomeEn() {
           <input type="email" name="email" required placeholder="your email" aria-label="Your email" />
           <button type="submit">subscribe</button>
         </form>
+      </section>
+
+      <section className="about-door" aria-labelledby="about-title-en">
+        <UniverseIcons />
+        <p className="section-kicker" id="about-title-en">JOURNAL ABOUT ME</p>
+        <span className="about-enter-wrap"><a className="about-enter" href="/bitacora-sobre-mi">enter my universe →</a><svg className="planet-icon" viewBox="0 0 64 44" aria-hidden="true"><circle cx="32" cy="22" r="13" fill="#d9e6f2" stroke="#5b7fa6" strokeWidth="1.8"/><path d="M20 18 Q32 23 44 18 M20 26 Q32 31 44 26" fill="none" stroke="#5b7fa6" strokeWidth="1.6" strokeLinecap="round"/><ellipse cx="32" cy="24" rx="29" ry="8" fill="none" stroke="#5b7fa6" strokeWidth="1.8" transform="rotate(-14 32 24)"/></svg></span>
       </section>
 
       <footer>
