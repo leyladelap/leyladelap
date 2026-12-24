@@ -45,7 +45,7 @@ export default function BitacoraSobreMi() {
           <div className="momento-texto">{doodles[i % doodles.length]}
             <p className="momento-lugar">{m.lugar} <span>· {m.fecha}</span></p>
             <h2 className="momento-estudio">{m.estudio}</h2>
-            <blockquote>{m.texto}</blockquote>
+            {m.texto.length > 180 ? (<blockquote><span>{m.texto.slice(0, 170)}…</span><details className="leer-mas"><summary>leer más</summary><span>{m.texto.slice(170)}</span></details></blockquote>) : (<blockquote>{m.texto}</blockquote>)}
             {m.journal && <p className="momento-firma">— de mi journal</p>}
           </div>
         </article>
