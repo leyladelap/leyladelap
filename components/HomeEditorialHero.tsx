@@ -41,7 +41,7 @@ function Photo({ src }: { src: string }) {
   );
 }
 
-export default function HomeEditorialHero({ kicker = "UN UNIVERSO PERSONAL", headline = "habitarte, elegirte, construir.", exploreLabel = "Explorar experiencias", listenLabel = "Escuchar meditaciones" }: { kicker?: string; headline?: string; exploreLabel?: string; listenLabel?: string } = {}) {
+export default function HomeEditorialHero({ kicker = "UN UNIVERSO PERSONAL", headline = "habitarte, elegirte, construir.", exploreLabel = "Explorar experiencias", listenLabel = "Escuchar meditaciones", journalLabel = "Bitácora" }: { kicker?: string; headline?: string; exploreLabel?: string; listenLabel?: string; journalLabel?: string } = {}) {
   return (
     <section className={styles.hero} aria-labelledby="home-hero-title">
       <div className={styles.frame} aria-hidden="true">
@@ -58,6 +58,7 @@ export default function HomeEditorialHero({ kicker = "UN UNIVERSO PERSONAL", hea
         <div className={styles.actions}>
           <a href="#experiences">{exploreLabel}</a>
           <a href="https://open.spotify.com/show/1IOIyOneCAObBoqus3eaj1" target="_blank" rel="noreferrer">{listenLabel}</a>
+          <a href="/bitacora-sobre-mi">{journalLabel}</a>
         </div>
       </div>
     </section>
