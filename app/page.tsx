@@ -165,7 +165,7 @@ export default function Home() {
 
       <section className="about-door" aria-labelledby="about-title">
         <p className="section-kicker">BITÁCORA SOBRE MÍ</p>
-        <a className="about-enter" href="/bitacora-sobre-mi">entrar a mi universo →</a>
+        <span className="about-enter-wrap"><a className="about-enter" href="/bitacora-sobre-mi">entrar a mi universo →</a><svg className="planet-icon" viewBox="0 0 64 44" aria-hidden="true"><circle cx="32" cy="22" r="13" fill="#f3d9d7" stroke="#5b7fa6" strokeWidth="1.8"/><path d="M20 18 Q32 23 44 18 M20 26 Q32 31 44 26" fill="none" stroke="#c98a9b" strokeWidth="1.6" strokeLinecap="round"/><ellipse cx="32" cy="24" rx="29" ry="8" fill="none" stroke="#5b7fa6" strokeWidth="1.8" transform="rotate(-14 32 24)"/></svg></span>
       </section>
 
       <section className="bitacora" id="bitacora" aria-labelledby="bitacora-title">

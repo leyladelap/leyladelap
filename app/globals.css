@@ -315,3 +315,5 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 .doodle-a{width:54px;top:-34px;right:6px;transform:rotate(6deg)}
 .doodle-b{width:44px;bottom:-30px;left:2px;transform:rotate(-8deg)}
 @media(max-width:760px){.momento-foto img{height:300px;width:78%}.momento-alt .momento-foto img{margin-left:auto}}
+.about-enter-wrap{position:relative;display:inline-block}
+.planet-icon{position:absolute;width:52px;right:-58px;bottom:-30px;transform:rotate(10deg);pointer-events:none}
