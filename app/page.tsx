@@ -88,8 +88,8 @@ export default function Home() {
       <section className="recognition" aria-labelledby="recognition-title">
         <div className="quiet-heading">
           <p className="section-kicker">PARA QUIÉN ES</p>
-          <h2 id="recognition-title">Para ti, si algo está cambiando.</h2>
-          <p className="quiet-sub">Un espacio para sentir sin tener que entenderlo todo.</p>
+          <h2 id="recognition-title">Para ti, si algo está <span className="doodle-circle">cambiando<svg viewBox="0 0 160 60" aria-hidden="true"><ellipse cx="80" cy="30" rx="74" ry="24" fill="none" stroke="#2f5aa8" strokeWidth="2" transform="rotate(-3 80 30)"/></svg></span>.</h2>
+          <p className="quiet-sub">Un espacio para sentir sin tener que entenderlo todo.</p><svg className="doodle-wave" viewBox="0 0 220 18" aria-hidden="true"><path d="M3 10 Q 22 2 42 10 T 82 10 T 122 10 T 162 10 T 217 9" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg>
         </div>
         <div className="signal-list">
           {audienceSignals.map((signal, index) => (
@@ -105,7 +105,7 @@ export default function Home() {
       <section className="experiences" id="experiences" aria-labelledby="experiences-title">
         <div className="quiet-heading">
           <p className="section-kicker">EXPERIENCIAS</p>
-          <h2 id="experiences-title">Cómo puedes empezar</h2>
+          <h2 id="experiences-title">Cómo puedes empezar <svg className="doodle-heart" viewBox="0 0 50 46" aria-hidden="true"><path d="M25 42 C8 28 4 16 12 8 C19 2 25 8 25 14 C25 8 32 2 39 8 C47 16 42 28 25 42Z" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg></h2>
         </div>
         <div className="offer-list">
           {offers.map((offer) =>
@@ -152,6 +152,7 @@ export default function Home() {
         <div className="collage-grid">
           <img className="collage-a" src="https://lh3.googleusercontent.com/d/17KYotlIlBsGbZ68tpzo0twbgf0uda7Uf=w800" alt="Ganesha" loading="lazy" />
           <img className="collage-b" src="https://lh3.googleusercontent.com/d/1k_PMAUi6HjKZQZDLG95KnSycyIXs9r9l=w800" alt="Figura sobre un nenúfar rosa" loading="lazy" />
+          <img className="collage-d" src="https://lh3.googleusercontent.com/d/17GsXn-9c-0SYKGJq504DZDKk7hdvOuye=w800" alt="Leyla" loading="lazy" />
           <img className="collage-c" src="https://lh3.googleusercontent.com/d/1z2r0miHhQASycTdSnInxOyMWG8dt-46k=w800" alt="Arte de yoga" loading="lazy" />
         </div>
         <div className="shell-collage" aria-label="Collage de caracoles reales">
@@ -159,7 +160,7 @@ export default function Home() {
           <img className="shell-b" src="https://static3.tildacdn.com/tild3561-3530-4533-a465-633137376262/20.JPG" alt="Caracol real en tonos crema" loading="lazy" />
           <img className="shell-c" src="https://i.etsystatic.com/65169483/r/il/ca1acc/8049514762/il_1588xN.8049514762_sqr9.jpg" alt="Caracol real en espiral" loading="lazy" />
           <img className="shell-d" src="https://wallpapers.com/images/hd/spiraled-seashellon-sand-zcp8y4jcl9vgfxxg.jpg" alt="Caracol real sobre arena" loading="lazy" />
-          <span className="shell-hand">caracoles</span>
+          <span className="shell-hand">caracoles</span><svg className="doodle-arrow" viewBox="0 0 220 60" aria-hidden="true"><path d="M4 48 Q 80 8 150 34 T 212 14 M196 10 L213 13 L205 29" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg>
         </div>
       </section>
 

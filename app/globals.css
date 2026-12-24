@@ -244,3 +244,11 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 .shell-a{height:230px}.shell-b{height:300px;margin-top:34px}.shell-c{height:250px}.shell-d{height:290px;margin-top:22px}
 .shell-hand{position:absolute;right:6%;top:-34px;font-family:"Snell Roundhand","Segoe Script",cursive;font-size:1.5rem;color:#8a7f76;transform:rotate(-5deg)}
 @media(max-width:760px){.collage-a{height:280px}.collage-b{height:210px;margin-top:34px}.collage-c{height:250px}.shell-a{height:150px}.shell-b{height:190px}.shell-c{height:165px}.shell-d{height:185px}}
+.collage-grid{grid-template-columns:1.1fr .8fr .95fr 1.15fr}
+.collage-d{height:340px;margin-top:44px}
+.doodle-circle{position:relative;display:inline-block;padding:0 6px}
+.doodle-circle svg{position:absolute;left:-4%;top:-18%;width:108%;height:140%;pointer-events:none}
+.doodle-wave{width:190px;display:block;margin:12px auto 0}
+.doodle-heart{width:30px;height:28px;vertical-align:top;margin-left:6px;transform:rotate(6deg)}
+.doodle-arrow{position:absolute;right:4%;bottom:-58px;width:190px}
+@media(max-width:760px){.collage-grid{grid-template-columns:1fr 1fr}.collage-d{height:260px;margin-top:18px}.doodle-arrow{width:140px;bottom:-46px}}
