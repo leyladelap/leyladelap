@@ -231,3 +231,8 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 .final-cta{background:#f6efe7}
 .coming-soon{color:var(--pink)}
 @media(max-width:760px){.recognition,.experiences{padding:80px 22px 64px}.experiences{padding-top:16px}.offer-label{letter-spacing:.12em}}
+.bitacora{padding:70px 24px 110px;background:var(--ivory)}
+.bitacora-list{max-width:680px;margin:52px auto 0}
+.bitacora-entry{padding:26px 4px;border-top:1px solid rgba(94,70,54,.16);border-bottom:1px solid rgba(94,70,54,.16);display:flex;justify-content:space-between;align-items:baseline;gap:18px}
+.bitacora-date{font-size:8px;letter-spacing:.2em;color:var(--pink)}
+.bitacora-hand{font-family:"Snell Roundhand","Segoe Script",cursive;font-size:1.35rem;color:#8a7f76;transform:rotate(-3deg)}
