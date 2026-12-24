@@ -187,3 +187,37 @@
   .actions a{font-size:6.5px}
   .leftRail,.rightRail{width:17%}
 }
+
+/* Irregular collage frame, after Karen Truzman's border collages */
+.frame{inset:84px 1.6vw 18px}
+.topRail,.bottomRail{grid-template-columns:1.15fr .95fr .8fr 1.1fr 1fr .9fr;gap:1.1vw;height:21%}
+.topRail{align-items:start}
+.bottomRail{align-items:end}
+.topRail .photo:nth-child(1){height:88%}
+.topRail .photo:nth-child(2){height:70%;margin-top:6%}
+.topRail .photo:nth-child(3){height:62%}
+.topRail .photo:nth-child(4){height:100%}
+.topRail .photo:nth-child(5){height:76%;margin-top:4%}
+.topRail .photo:nth-child(6){height:92%}
+.bottomRail .photo:nth-child(1){height:96%}
+.bottomRail .photo:nth-child(2){height:68%}
+.bottomRail .photo:nth-child(3){height:100%}
+.bottomRail .photo:nth-child(4){height:74%}
+.bottomRail .photo:nth-child(5){height:64%;margin-bottom:5%}
+.bottomRail .photo:nth-child(6){height:90%}
+.leftRail,.rightRail{top:23%;bottom:23%;width:11.5%;gap:2.4vh}
+.leftRail .photo:nth-child(1){width:86%}
+.leftRail .photo:nth-child(2){width:100%;margin-left:8%}
+.leftRail .photo:nth-child(3){width:90%}
+.rightRail .photo:nth-child(1){width:92%;margin-left:auto}
+.rightRail .photo:nth-child(2){width:100%}
+.rightRail .photo:nth-child(3){width:84%;margin-left:auto}
+.content{background:transparent}
+.handnote{font-family:"Snell Roundhand","Segoe Script",cursive;font-size:1.45rem;line-height:1.15;color:#8a7f76;transform:rotate(-6deg);margin:0 0 26px}
+@media(max-width:900px){
+  .frame{inset:76px 10px 14px}
+  .topRail,.bottomRail{grid-template-columns:1.15fr .95fr 1.1fr 1fr;height:17%}
+  .leftRail,.rightRail{top:20%;bottom:20%;width:16.5%}
+  .content{background:transparent;width:min(500px,62vw)}
+  .handnote{font-size:1.2rem;margin-bottom:20px}
+}
