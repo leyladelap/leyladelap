@@ -375,3 +375,5 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 .casa-lead p{max-width:640px;margin:0 auto 16px;color:#6b5a4a;line-height:1.8}
 .casa-lead-detail{font-family:Arial,"Open Sans",sans-serif;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:#8a7a63}
 .casa-lead-cta{display:inline-block;margin-top:14px;color:#b06a80;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;border-bottom:1px solid #e8a0b4;padding-bottom:4px}
+.header-logo{opacity:.85;transform:scale(.88);transform-origin:left center}
+.footer-logo{opacity:.85}

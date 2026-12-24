@@ -227,3 +227,5 @@
 @media(max-width:560px){.headline{font-size:1.35rem}}
 .topRail,.bottomRail{grid-template-rows:minmax(0,1fr)}
 .topRail .photo{align-self:start}.bottomRail .photo{align-self:end}
+.image{opacity:.52;filter:saturate(.68) brightness(1.09) contrast(.9)}
+.symbol{width:min(118px,11vw);opacity:.82}
