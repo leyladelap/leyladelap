@@ -30,8 +30,8 @@ const offers = [
     title: "Yoga 1:1 y grupal",
     summary: "Presencial en Mérida, a domicilio",
     label: "MÉRIDA",
-    body: "A domicilio en Mérida. Escríbeme y lo agendamos. Hatha y Yin, una herramienta que a mí me ha guiado hacia la paz interior que habita en todos nosotros. Para ti que estás en tu proceso, para observarte con amor y disfrutar de la presencia.",
-    price: "",
+    body: "A domicilio en Mérida. 1:1 $1,000; en grupo, según las personas. Escríbeme y lo agendamos. Hatha y Yin, una herramienta que a mí me ha guiado hacia la paz interior que habita en todos nosotros. Para ti que estás en tu proceso, para observarte con amor y disfrutar de la presencia.",
+    price: "$1,000",
     links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }],
   },
   {
