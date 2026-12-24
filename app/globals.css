@@ -246,8 +246,8 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 @media(max-width:760px){.collage-a{height:280px}.collage-b{height:210px;margin-top:34px}.collage-c{height:250px}.shell-a{height:150px}.shell-b{height:190px}.shell-c{height:165px}.shell-d{height:185px}}
 .collage-grid{grid-template-columns:1.1fr .8fr .95fr 1.15fr}
 .collage-d{height:340px;margin-top:44px}
-.doodle-circle{position:relative;display:inline-block;padding:0 6px}
-.doodle-circle svg{position:absolute;left:-4%;top:-18%;width:108%;height:140%;pointer-events:none}
+.doodle-circle{position:relative;display:inline-block;padding:0 .3em;margin:0 .04em}
+.doodle-circle svg{position:absolute;left:-11%;top:-24%;width:122%;height:150%;overflow:visible;pointer-events:none}
 .doodle-wave{width:190px;display:block;margin:12px auto 0}
 .doodle-heart{width:30px;height:28px;vertical-align:top;margin-left:6px;transform:rotate(6deg)}
 .doodle-arrow{position:absolute;right:4%;bottom:-58px;width:190px}
