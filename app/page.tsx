@@ -1,6 +1,7 @@
 import UniverseIcons from "./UniverseIcons";
 import Image from "next/image";
 import HomeEditorialHero from "@/components/HomeEditorialHero";
+import SubscribeForm from "@/components/SubscribeForm";
 
 const audienceSignals = [
   "Quieres meditar, pero sola no lo sostienes y tu mente no para.",
@@ -221,10 +222,7 @@ export default function Home() {
       <section className="subscribe" aria-label="Suscripción a correos">
         <p className="section-kicker">CORREOS</p>
         <h2>Te escribo de vez en cuando, sin ruido.</h2>
-        <form action="mailto:universe@leyladelap.com" method="post" encType="text/plain">
-          <input type="email" name="correo" required placeholder="tu correo" aria-label="Tu correo" />
-          <button type="submit">suscribirme</button>
-        </form>
+        <SubscribeForm lang="es" />
       </section>
 
       <footer>

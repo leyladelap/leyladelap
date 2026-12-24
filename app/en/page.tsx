@@ -1,5 +1,6 @@
 import Image from "next/image";
 import HomeEditorialHero from "@/components/HomeEditorialHero";
+import SubscribeForm from "@/components/SubscribeForm";
 import UniverseIcons from "../UniverseIcons";
 export const metadata = { title: "Leyla de la Peña | inhabit yourself, choose yourself, build", description: "Online meditation and breathwork accompaniment, in English or Spanish. Casa Interior, sensory therapy in Mérida, and a free 7-day meditation plan." };
 function SpiralIcon({ className = "" }: { className?: string }) {
@@ -142,10 +143,7 @@ export default function HomeEn() {
       <section className="subscribe" aria-label="Email subscription">
         <p className="section-kicker">LETTERS</p>
         <h2>I write to you now and then, without noise.</h2>
-        <form action="mailto:universe@leyladelap.com" method="post" encType="text/plain">
-          <input type="email" name="email" required placeholder="your email" aria-label="Your email" />
-          <button type="submit">subscribe</button>
-        </form>
+        <SubscribeForm lang="en" />
       </section>
 
       <footer>

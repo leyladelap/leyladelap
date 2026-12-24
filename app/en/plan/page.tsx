@@ -78,7 +78,7 @@ export default function PlanEn() {
   const [triedSel,setTriedSel]=useState(""); const [didnt,setDidnt]=useState("");
   const [space,setSpace]=useState(""); const [when,setWhen]=useState("");
   const [done,setDone]=useState<number[]>([]);
-  const [email,setEmail]=useState(""); const [saved,setSaved]=useState(false);
+  const [email,setEmail]=useState(""); const [sendState,setSendState]=useState(""); const [sending,setSending]=useState(false);
   useEffect(()=>{ const e=new URLSearchParams(window.location.search).get("email"); if(e)setEmail(e); },[]);
   const ready = intention && moment && areas.every(a=>scores[a]) && triedSel && didnt && space && when;
   const plan = ready ? buildPlan(intention,moment,scores,triedSel,didnt,space) : [];
@@ -106,11 +106,11 @@ export default function PlanEn() {
       {plan.map((t,i)=><label key={t.id} className="plan-day"><input type="checkbox" checked={done.includes(i)} onChange={()=>setDone(done.includes(i)?done.filter(x=>x!==i):[...done,i])}/> <strong>Day {i+1} · {t.mins} min.</strong> {t.text} <em>— {t.why}.</em></label>)}
       <p>Mark each day in your tracker: what you practiced and how you felt. Nothing is right and nothing is wrong, only what you feel in this moment.</p>
       <h3>What email should I send your plan to?</h3>
-      <form className="plan-email" onSubmit={e=>{e.preventDefault(); try{localStorage.setItem("leyla-plan-email",email);}catch{} setSaved(true);}}>
+      <form className="plan-email" onSubmit={async e=>{e.preventDefault(); if(sending)return; setSending(true); setSendState(""); try{localStorage.setItem("leyla-plan-email",email);}catch{} try{ const res=await fetch("/api/send-plan",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email,lang:"en",summary:`${intention} · ${moment}${lows.length?` · ${lows.join(", ")}`:''} · ${didnt}`,days:plan.map(t=>({text:t.text,why:t.why,mins:t.mins}))})}); const data=await res.json().catch(()=>({})); setSendState(data.message||""); }catch{ setSendState(""); } setSending(false); }}>
         <input type="email" required value={email} onChange={e=>setEmail(e.target.value)} placeholder="your email" aria-label="your email" />
-        <button type="submit">register my email</button>
+        <button type="submit" disabled={sending}>{sending?"sending…":"email me my plan"}</button>
       </form>
-      {saved && <p>Done, it is registered. Your plan is right here on screen; save it with the button below or mark it in your tracker.</p>}
+      {sendState && <p role="status">{sendState}</p>}
       {email && <p><a className="casa-cta" href={`mailto:${email}?subject=${encodeURIComponent("Your 7-day meditation plan")}&body=${encodeURIComponent(planText)}`}>send myself a copy by email →</a></p>}
       <p>Want your personalized plan, with weekly accompaniment and WhatsApp follow-up?</p>
       <a className="casa-cta" href="/en/casa-interior">discover Casa Interior →</a>
