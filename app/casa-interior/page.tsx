@@ -10,7 +10,8 @@ const reviews = [
 ];
 export default function CasaInterior() {
   return <main className="casa-page">
-    <a className="casa-back" href="/">← leyladelap.com</a>
+    <a className="casa-back" href="/">← leyladelap.com</a>{" "}
+    <span className="lang-toggle"><strong>ES</strong> | <a href="/en/casa-interior">EN</a></span>
     <p className="section-kicker">CASA INTERIOR · ACOMPAÑAMIENTO ONLINE</p>
     <h1>Empezar a meditar, acompañada.</h1>
     <span className="casa-doodle">habitarte, elegirte, construir. 𖦹</span><div className="casa-photos"><img src="https://lh3.googleusercontent.com/d/17KYotlIlBsGbZ68tpzo0twbgf0uda7Uf=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP=w800" alt="" /></div><p className="casa-intro">Menos ruido mental. Más calma, más claridad y más capacidad de elegirte en tu día a día. En Casa Interior tienes tu plan meditativo personalizado, 1 acompañamiento semanal conmigo en vivo y seguimiento por WhatsApp, pensado para que la práctica se quede en tu vida, no solo en el acompañamiento.</p>

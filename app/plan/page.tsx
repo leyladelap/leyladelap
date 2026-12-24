@@ -9,7 +9,8 @@ const focus: Record<string, string[]> = {
 export default function Plan() {
   const [sel, setSel] = useState(""); const [time, setTime] = useState(""); const [done, setDone] = useState<number[]>([]);
   return <main className="casa-page">
-    <a className="casa-back" href="/">← leyladelap.com</a>
+    <a className="casa-back" href="/">← leyladelap.com</a>{" "}
+    <span className="lang-toggle"><strong>ES</strong> | <a href="/en/plan">EN</a></span>
     <p className="section-kicker">GRATIS · PARA PRINCIPIANTES</p>
     <h1>Tu plan meditativo de 7 días</h1>
     <p className="casa-intro">Prácticas de 10 a 15 minutos al día. Responde y te armo tu plan para empezar, a tu ritmo.</p>

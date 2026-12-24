@@ -89,6 +89,7 @@ export default function Home() {
           <a href="#experiences">EXPERIENCIAS</a>
           <a href="/bitacora-sobre-mi">BITÁCORA</a>
         </nav>
+        <span className="lang-toggle"><strong>ES</strong> | <a href="/en">EN</a></span>
         <a className="nav-cta" href="#experiences">EMPEZAR</a>
       </header>
 
