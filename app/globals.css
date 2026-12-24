@@ -317,3 +317,5 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 @media(max-width:760px){.momento-foto img{height:300px;width:78%}.momento-alt .momento-foto img{margin-left:auto}}
 .about-enter-wrap{position:relative;display:inline-block}
 .planet-icon{position:absolute;width:52px;right:-58px;bottom:-30px;transform:rotate(10deg);pointer-events:none}
+.momento-estudio{font-family:Georgia,serif;font-weight:400;font-size:1.25rem;color:#5E4636;margin:0 0 16px;line-height:1.4}
+.galeria-formacion{max-width:760px;margin:0 auto 70px;text-align:center;font-size:.85rem;line-height:2;color:#6E7151;letter-spacing:.04em;padding:0 24px}
