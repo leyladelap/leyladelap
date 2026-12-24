@@ -36,7 +36,7 @@ export default function BitacoraSobreMi() {
         <img className="galeria-logo" src="/logo-primary.png" alt="" aria-hidden="true" />
         <p className="section-kicker">BITÁCORA SOBRE MÍ</p>
         <h1 className="galeria-title">bitácora sobre mí</h1>
-        <p className="galeria-intro">Mi historia en fotos, y pedazos de mi journal en esos momentos. Habitándome, eligiéndome, construyéndome.</p>
+        <p className="galeria-intro">La historia de mi sadhana y cómo empecé a enamorarme de mí misma a través del tiempo. Habitándome, eligiéndome, construyéndome.</p>
         <svg className="galeria-doodle" viewBox="0 0 120 14" aria-hidden="true"><path d="M3 8 Q 18 2, 33 8 T 63 8 T 93 8 T 117 8" fill="none" stroke="#5b7fa6" strokeWidth="2" strokeLinecap="round"/></svg>
       </header>
 
