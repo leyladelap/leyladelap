@@ -52,7 +52,6 @@ export default function HomeEditorialHero() {
       </div>
 
       <div className={styles.content}>
-        <p className={styles.handnote}>sin tener que entenderlo todo</p>
         <p className={styles.kicker}>UN UNIVERSO PERSONAL</p>
         <MasterSymbol className={styles.symbol} />
         <h1 className={styles.headline} id="home-hero-title">Habitarte. Elegirte. Construir.</h1>

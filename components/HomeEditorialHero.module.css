@@ -221,3 +221,5 @@
   .content{background:transparent;width:min(500px,62vw)}
   .handnote{font-size:1.2rem;margin-bottom:20px}
 }
+.headline{font-family:"Snell Roundhand","Segoe Script",cursive;font-size:clamp(2.2rem,4.2vw,3.4rem);line-height:1.15;transform:rotate(-4deg);color:#5E4636;margin-top:22px}
+@media(max-width:560px){.headline{font-size:2rem}}
