@@ -193,14 +193,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="subscribe" aria-label="Suscripción a correos">
-        <p className="section-kicker">CORREOS</p>
-        <h2>Te escribo de vez en cuando, sin ruido.</h2>
-        <form action="mailto:universe@leyladelap.com" method="post" encType="text/plain">
-          <input type="email" name="correo" required placeholder="tu correo" aria-label="Tu correo" />
-          <button type="submit">suscribirme</button>
-        </form>
-      </section>
 
       <section className="photo-collage" aria-label="Collage de fotos">
         <div className="collage-grid">
@@ -225,6 +217,15 @@ export default function Home() {
       </section>
 
       
+
+      <section className="subscribe" aria-label="Suscripción a correos">
+        <p className="section-kicker">CORREOS</p>
+        <h2>Te escribo de vez en cuando, sin ruido.</h2>
+        <form action="mailto:universe@leyladelap.com" method="post" encType="text/plain">
+          <input type="email" name="correo" required placeholder="tu correo" aria-label="Tu correo" />
+          <button type="submit">suscribirme</button>
+        </form>
+      </section>
 
       <footer>
         <div className="footer-brand">

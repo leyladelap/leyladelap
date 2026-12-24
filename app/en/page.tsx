@@ -132,6 +132,13 @@ export default function HomeEn() {
         <svg className="doodle-arrow collage-arrow" viewBox="0 0 220 60" aria-hidden="true"><path d="M4 48 Q 80 8 150 34 T 212 14 M196 10 L213 13 L205 29" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg>
       </section>
 
+
+      <section className="about-door" aria-labelledby="about-title-en">
+        <UniverseIcons />
+        <p className="section-kicker" id="about-title-en">JOURNAL ABOUT ME</p>
+        <span className="about-enter-wrap"><a className="about-enter" href="/bitacora-sobre-mi">enter my universe →</a><svg className="planet-icon" viewBox="0 0 64 44" aria-hidden="true"><circle cx="32" cy="22" r="13" fill="#d9e6f2" stroke="#5b7fa6" strokeWidth="1.8"/><path d="M20 18 Q32 23 44 18 M20 26 Q32 31 44 26" fill="none" stroke="#5b7fa6" strokeWidth="1.6" strokeLinecap="round"/><ellipse cx="32" cy="24" rx="29" ry="8" fill="none" stroke="#5b7fa6" strokeWidth="1.8" transform="rotate(-14 32 24)"/></svg></span>
+      </section>
+
       <section className="subscribe" aria-label="Email subscription">
         <p className="section-kicker">LETTERS</p>
         <h2>I write to you now and then, without noise.</h2>
@@ -139,12 +146,6 @@ export default function HomeEn() {
           <input type="email" name="email" required placeholder="your email" aria-label="Your email" />
           <button type="submit">subscribe</button>
         </form>
-      </section>
-
-      <section className="about-door" aria-labelledby="about-title-en">
-        <UniverseIcons />
-        <p className="section-kicker" id="about-title-en">JOURNAL ABOUT ME</p>
-        <span className="about-enter-wrap"><a className="about-enter" href="/bitacora-sobre-mi">enter my universe →</a><svg className="planet-icon" viewBox="0 0 64 44" aria-hidden="true"><circle cx="32" cy="22" r="13" fill="#d9e6f2" stroke="#5b7fa6" strokeWidth="1.8"/><path d="M20 18 Q32 23 44 18 M20 26 Q32 31 44 26" fill="none" stroke="#5b7fa6" strokeWidth="1.6" strokeLinecap="round"/><ellipse cx="32" cy="24" rx="29" ry="8" fill="none" stroke="#5b7fa6" strokeWidth="1.8" transform="rotate(-14 32 24)"/></svg></span>
       </section>
 
       <footer>
