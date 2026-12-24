@@ -170,6 +170,7 @@ export default function Home() {
           <h2 id="about-title">Soy Leyla.</h2>
           <p>Profesora de yoga y meditación. Acompaño con el cuerpo, la respiración y el sonido.</p>
           <p className="about-hand">lo demás, poco a poco</p>
+          <a className="about-enter" href="/bitacora-sobre-mi">entrar a mi universo →</a>
         </div>
       </section>
 
