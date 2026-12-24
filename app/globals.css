@@ -415,3 +415,4 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 
 .topbar{grid-template-columns:220px 1fr auto auto}
 @media(max-width:760px){.topbar{grid-template-columns:1fr auto auto;gap:14px}}
+*{border-radius:0 !important}
