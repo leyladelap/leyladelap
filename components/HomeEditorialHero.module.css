@@ -223,3 +223,5 @@
 }
 .headline{font-family:"Snell Roundhand","Segoe Script",cursive;font-size:clamp(2.2rem,4.2vw,3.4rem);line-height:1.15;transform:rotate(-4deg);color:#5E4636;margin-top:22px}
 @media(max-width:560px){.headline{font-size:2rem}}
+.headline{font-size:clamp(1.45rem,2.6vw,2.1rem);white-space:nowrap}
+@media(max-width:560px){.headline{font-size:1.35rem}}
