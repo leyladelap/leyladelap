@@ -18,6 +18,15 @@ const momentos = [
   { lugar: "Mérida", fecha: "ago 2025", nota: "hábitos", img: "1yopMwFLX1ct8RRzXaohk7Clov88kB_zs", texto: "Hoy es un buen día, por el simple hecho de haber despertado saludable y aunque no tuviera muchas ganas de salir a correr, salí a correr 15 min. Gracias a mi libro de habitos atomicos estoy empezando a crear mis nuevos habitos. Gracias a mi cuerpo que me permite ejercitarme para mantenerlo saludable… Me estoy creando el nuevo hábito, muchos nuevos habitos positivos." },
 ];
 
+
+const doodles = [
+  <svg key="d0" className="momento-doodle doodle-a" viewBox="0 0 60 30" aria-hidden="true"><ellipse cx="16" cy="15" rx="11" ry="7" fill="none" stroke="#5b7fa6" strokeWidth="2"/><circle cx="16" cy="15" r="2.6" fill="#5b7fa6"/><ellipse cx="44" cy="15" rx="11" ry="7" fill="none" stroke="#5b7fa6" strokeWidth="2"/><circle cx="44" cy="15" r="2.6" fill="#5b7fa6"/></svg>,
+  <svg key="d1" className="momento-doodle doodle-b" viewBox="0 0 50 50" aria-hidden="true"><path d="M25 25 m-3 0 a3 3 0 1 1 6 0 a7 7 0 1 1 -14 0 a12 12 0 1 1 24 0 a17 17 0 1 1 -34 0" fill="none" stroke="#5b7fa6" strokeWidth="2" strokeLinecap="round"/></svg>,
+  <svg key="d2" className="momento-doodle doodle-a" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 C6 15 3.5 11.5 5 7.8 C6.2 4.9 10 4.6 12 7.6 C14 4.6 17.8 4.9 19 7.8 C20.5 11.5 18 15 12 20 Z" fill="none" stroke="#5b7fa6" strokeWidth="1.8" strokeLinecap="round"/></svg>,
+  <svg key="d3" className="momento-doodle doodle-b" viewBox="0 0 120 16" aria-hidden="true"><path d="M3 9 Q 18 3, 33 9 T 63 9 T 93 9 T 117 9" fill="none" stroke="#5b7fa6" strokeWidth="2.2" strokeLinecap="round"/></svg>,
+  <svg key="d4" className="momento-doodle doodle-a" viewBox="0 0 70 40" aria-hidden="true"><path d="M6 6 C 30 34, 48 34, 62 12 M62 12 l-11 1 M62 12 l-2 11" fill="none" stroke="#5b7fa6" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"/></svg>,
+];
+
 export default function BitacoraSobreMi() {
   return (
     <main className="galeria">
@@ -35,7 +44,7 @@ export default function BitacoraSobreMi() {
             <img src={`https://lh3.googleusercontent.com/d/${m.img}=w1000`} alt={`Leyla en ${m.lugar}`} loading="lazy" />
             <figcaption className="momento-nota">{m.nota}</figcaption>
           </figure>
-          <div className="momento-texto">
+          <div className="momento-texto">{doodles[i % doodles.length]}
             <p className="momento-lugar">{m.lugar} <span>· {m.fecha}</span></p>
             <blockquote>{m.texto}</blockquote>
             <p className="momento-firma">— de mi journal</p>

@@ -308,3 +308,10 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 @media(max-width:760px){.galeria{padding-top:44px}.galeria-head{margin-bottom:64px}.momento{grid-template-columns:1fr;gap:26px;margin-bottom:80px}.momento-alt .momento-foto{order:0}.momento-foto img{height:420px}}
 .about-door{padding:70px 24px;text-align:center}
 .about-door-hand{font-family:"Snell Roundhand","Segoe Script",cursive;font-weight:400;font-size:1.9rem;color:#5E4636;transform:rotate(-3deg);margin:14px 0 22px}
+.momento{grid-template-columns:minmax(0,32%) minmax(0,1fr);gap:56px;margin-bottom:90px}
+.momento-foto img{height:360px}
+.momento-texto{position:relative}
+.momento-doodle{position:absolute;pointer-events:none;opacity:.9}
+.doodle-a{width:54px;top:-34px;right:6px;transform:rotate(6deg)}
+.doodle-b{width:44px;bottom:-30px;left:2px;transform:rotate(-8deg)}
+@media(max-width:760px){.momento-foto img{height:300px;width:78%}.momento-alt .momento-foto img{margin-left:auto}}
