@@ -166,6 +166,16 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="about-simple" aria-labelledby="about-title">
+        <img className="about-photo" src="https://lh3.googleusercontent.com/d/1Nz0aNuma3D7yeEx1QLBSV6HYe37jqAle=w900" alt="Leyla" loading="lazy" />
+        <div className="about-simple-copy">
+          <p className="section-kicker">UN POCO SOBRE MÍ</p>
+          <h2 id="about-title">Soy Leyla.</h2>
+          <p>Profesora de yoga y meditación. Acompaño con el cuerpo, la respiración y el sonido.</p>
+          <p className="about-hand">lo demás, poco a poco</p>
+        </div>
+      </section>
+
       <section className="bitacora" id="bitacora" aria-labelledby="bitacora-title">
         <div className="quiet-heading">
           <p className="section-kicker">BITÁCORA</p>
