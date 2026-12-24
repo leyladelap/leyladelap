@@ -358,3 +358,7 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 .click-slider{overflow:hidden;cursor:pointer}
 .click-slider .slider-track{transition:transform .7s cubic-bezier(.4,.1,.2,1)}
 .slider-dots .dot-on{background:#c98a9b}
+
+.universe-icons{height:112%;top:-6%;will-change:transform;transition:transform .25s ease-out}
+@keyframes floaty{0%,100%{margin-top:0}50%{margin-top:-8px}}
+.universe-icons g{animation:floaty 7s ease-in-out infinite}
