@@ -504,3 +504,11 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 .casa-lead-copy{position:relative;z-index:1;max-width:680px;margin:0 auto;text-align:center}
 .casa-lead h2{transform-origin:center}
 @media(max-width:760px){.casa-lead-universe{min-height:0}.casa-lead-copy{max-width:100%}}
+
+/* Casa Interior lead con aire tipo Bitácora: mucho espacio en blanco */
+.casa-lead{min-height:92vh;align-items:center;padding:clamp(150px,18vh,230px) clamp(24px,7vw,96px)}
+.casa-lead-universe .casa-universe-icons{opacity:.78}
+.casa-lead-copy{max-width:640px}
+.casa-lead h2{margin:22px 0 18px}
+.casa-lead p{line-height:1.95;margin-bottom:22px}
+@media(max-width:760px){.casa-lead{min-height:86vh;padding:120px 24px}}
