@@ -225,3 +225,5 @@
 @media(max-width:560px){.headline{font-size:2rem}}
 .headline{font-size:clamp(1.45rem,2.6vw,2.1rem);white-space:nowrap}
 @media(max-width:560px){.headline{font-size:1.35rem}}
+.topRail,.bottomRail{grid-template-rows:minmax(0,1fr)}
+.topRail .photo{align-self:start}.bottomRail .photo{align-self:end}
