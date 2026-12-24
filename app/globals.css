@@ -148,7 +148,7 @@ p{margin:0}
 .final-actions{justify-content:center}
 
 footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35px;border-top:1px solid var(--line)}
-.footer-logo{width:145px;height:55px;object-fit:contain;object-position:left center;mix-blend-mode:multiply}
+.footer-logo{width:150px;height:auto;aspect-ratio:430/230;object-fit:contain;object-position:left center;display:block}
 .footer-brand p{font-family:Georgia,"Times New Roman",serif;font-style:italic;margin-top:5px;color:var(--cacao)}
 .footer-links{display:flex;gap:22px;align-items:center;font-size:9px;letter-spacing:.14em}
 .legal{grid-column:1/-1;font-size:11px;color:#756d67;margin-top:22px;max-width:760px}
