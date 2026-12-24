@@ -27,7 +27,7 @@ export default function HomeEn() {
     <main id="top">
       <header className="topbar">
         <a className="brand" href="/en" aria-label="Leyla de la Peña, home">
-          <Image src={logoLeyla} width={352} height={105} alt="Leyla de la Peña" priority className="header-logo" />
+          <Image src={logoLeyla} width={352} height={145} alt="Leyla de la Peña" priority className="header-logo" />
         </a>
         <nav className="nav" aria-label="Main navigation">
           <a href="#experiences">EXPERIENCES</a>
@@ -142,7 +142,7 @@ export default function HomeEn() {
 
       <footer>
         <div className="footer-brand">
-          <Image src={logoLeyla} width={352} height={105} alt="Leyla de la Peña" className="footer-logo" />
+          <Image src={logoLeyla} width={352} height={145} alt="Leyla de la Peña" className="footer-logo" />
           <p>A personal universe for self-discovery.</p>
         </div>
         <div className="footer-links">

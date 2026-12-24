@@ -23,7 +23,7 @@ p{margin:0}
 
 .topbar{position:fixed;z-index:30;top:0;left:0;width:100%;display:grid;grid-template-columns:220px 1fr auto;align-items:center;gap:32px;padding:15px 4.5vw;border-bottom:1px solid rgba(94,70,54,.12);background:rgba(251,246,240,.90);backdrop-filter:blur(16px)}
 .brand{display:flex;align-items:center;width:max-content}
-.header-logo{width:126px;height:38px;object-fit:contain;object-position:left center;mix-blend-mode:multiply}
+.header-logo{width:126px;height:52px;object-fit:contain;object-position:left center;mix-blend-mode:multiply}
 .nav{display:flex;justify-content:center;gap:27px;align-items:center;font-size:10px;letter-spacing:.16em}
 .nav a{position:relative;padding:7px 0}
 .nav a:after{content:"";position:absolute;left:0;right:100%;bottom:2px;height:1px;background:var(--cacao);transition:right .25s ease}
@@ -148,7 +148,7 @@ p{margin:0}
 .final-actions{justify-content:center}
 
 footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35px;border-top:1px solid var(--line)}
-.footer-logo{width:150px;height:auto;aspect-ratio:352/105;object-fit:contain;object-position:left center;display:block;mix-blend-mode:multiply}
+.footer-logo{width:150px;height:auto;aspect-ratio:1208/496;object-fit:contain;object-position:left center;display:block;mix-blend-mode:multiply}
 .footer-brand p{font-family:Georgia,"Times New Roman",serif;font-style:italic;margin-top:5px;color:var(--cacao)}
 .footer-links{display:flex;gap:22px;align-items:center;font-size:9px;letter-spacing:.14em}
 .legal{grid-column:1/-1;font-size:11px;color:#756d67;margin-top:22px;max-width:760px}
