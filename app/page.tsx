@@ -22,15 +22,15 @@ const offers = [
     title: "Terapia sensorial",
     summary: "Baño de sonido · tecito",
     label: "",
-    body: "Un espacio para contemplar. Baño de sonido con tambor, cuenco, palo de lluvia y maracas, estiramientos suaves de yoga y un tecito.",
+    body: "Un espacio para contemplar. Baño de sonido con tambor, cuenco, palo de lluvia y maracas, estiramientos suaves de yoga y un tecito. Martes y jueves, 5:00 a 7:00 pm, 90 minutos. Paquete de 4 sesiones: $3,600. También puedes regalar una sesión.",
     price: "$1,000",
     links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }],
   },
   {
     title: "Yoga 1:1 y grupal",
-    summary: "Presencial en Mérida",
+    summary: "Presencial en Mérida, a domicilio",
     label: "MÉRIDA",
-    body: "Hatha y Yin, una herramienta que a mí me ha guiado hacia la paz interior que habita en todos nosotros. Para ti que estás en tu proceso, para observarte con amor y disfrutar de la presencia.",
+    body: "A domicilio en Mérida. Escríbeme y lo agendamos. Hatha y Yin, una herramienta que a mí me ha guiado hacia la paz interior que habita en todos nosotros. Para ti que estás en tu proceso, para observarte con amor y disfrutar de la presencia.",
     price: "",
     links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }],
   },
@@ -38,8 +38,8 @@ const offers = [
     title: "Meditación y breathwork",
     summary: "Online, en vivo",
     label: "ONLINE",
-    body: "Clases en vivo para respirar, sentir y habitarte, sin tener que entender todo lo que estás viviendo. Un espacio para sentir sin tener que entender.",
-    price: "",
+    body: "Clases en vivo para respirar, sentir y habitarte, sin tener que entender todo lo que estás viviendo. Todos los días, 5:00 a 8:00 pm, 45 minutos.",
+    price: "$400",
     links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }],
   },
   {
@@ -106,6 +106,7 @@ export default function Home() {
       <section className="experiences" id="experiences" aria-labelledby="experiences-title">
         <div className="quiet-heading">
           <p className="section-kicker">EXPERIENCIAS</p>
+          <p className="studies-line">Formada en India, Tailandia y Japón. Yoga, meditación y sonido.</p>
           <h2 id="experiences-title">Cómo puedes empezar <svg className="doodle-heart" viewBox="0 0 50 46" aria-hidden="true"><path d="M25 42 C8 28 4 16 12 8 C19 2 25 8 25 14 C25 8 32 2 39 8 C47 16 42 28 25 42Z" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg></h2>
         </div>
         <div className="offer-list">
@@ -147,6 +148,15 @@ export default function Home() {
             )
           )}
         </div>
+      </section>
+
+      <section className="subscribe" aria-label="Suscripción a correos">
+        <p className="section-kicker">CORREOS</p>
+        <h2>Te escribo de vez en cuando, sin ruido.</h2>
+        <form action="mailto:universe@leyladelap.com" method="post" encType="text/plain">
+          <input type="email" name="correo" required placeholder="tu correo" aria-label="Tu correo" />
+          <button type="submit">suscribirme</button>
+        </form>
       </section>
 
       <section className="photo-collage" aria-label="Collage de fotos">

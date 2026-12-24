@@ -362,3 +362,10 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 .universe-icons{height:112%;top:-6%;will-change:transform;transition:transform .25s ease-out}
 @keyframes floaty{0%,100%{margin-top:0}50%{margin-top:-8px}}
 .universe-icons g{animation:floaty 7s ease-in-out infinite}
+
+.studies-line{font-family:Arial,"Open Sans",sans-serif;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#8a7a63;margin-bottom:18px}
+.subscribe{padding:70px 24px;text-align:center;background:var(--ivory)}
+.subscribe h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:14px 0 28px}
+.subscribe form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.subscribe input{border:1px solid #d6bfab;background:transparent;padding:12px 18px;border-radius:999px;font:inherit;min-width:min(320px,80vw);color:#5E4636}
+.subscribe button{border:1px solid #c98a9b;background:transparent;color:#b06a80;padding:12px 24px;border-radius:999px;font:inherit;letter-spacing:.12em;cursor:pointer}
