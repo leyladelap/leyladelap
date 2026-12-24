@@ -30,7 +30,10 @@ export default function BitacoraSobreMi() {
   return (
     <main className="galeria">
       <header className="galeria-head">
+        <svg className="galeria-star galeria-star-a" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 L23 15 L36 13 L26 21 L31 34 L20 26 L9 35 L13 22 L3 15 L16 15 Z" fill="none" stroke="#d9b84a" strokeWidth="1.7" strokeLinejoin="round"/></svg>
+        <svg className="galeria-star galeria-star-b" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4 L22 16 L35 14 L25 22 L30 34 L20 27 L10 34 L14 22 L5 15 L17 15 Z" fill="none" stroke="#5b7fa6" strokeWidth="1.7" strokeLinejoin="round"/></svg>
         <a className="galeria-back" href="/">← volver</a>
+        <img className="galeria-logo" src="/logo-primary.png" alt="" aria-hidden="true" />
         <p className="section-kicker">BITÁCORA SOBRE MÍ</p>
         <h1 className="galeria-title">bitácora sobre mí</h1>
         <p className="galeria-intro">Mi historia en fotos, y pedazos de mi journal en esos momentos. Habitándome, eligiéndome, construyéndome.</p>
@@ -38,25 +41,27 @@ export default function BitacoraSobreMi() {
       </header>
 
       {momentos.map((m, i) => (
-        <article key={m.img} className={`momento${i % 2 ? " momento-alt" : ""}`}>
+        <article key={m.img} className={`momento momento-${i}${i % 2 ? " momento-alt" : ""}`}>
           <figure className="momento-foto">
             {m.strip ? (<Slider strip={m.strip} slides={m.slides} lugar={m.lugar} />) : (
               <a href={m.post} target="_blank" rel="noreferrer" aria-label={`Ver en Instagram: ${m.lugar}`}><img src={`https://lh3.googleusercontent.com/d/${m.img}=w1000`} alt={`Leyla en ${m.lugar}`} loading="lazy" /></a>
             )}
                         <figcaption className="momento-nota"><a href={m.post} target="_blank" rel="noreferrer">{m.nota}</a></figcaption>
           </figure>
-          <div className="momento-texto">{doodles[i % doodles.length]}
+          <div className="momento-texto">{doodles[i % doodles.length]}<span className="momento-numero" aria-hidden="true">({i + 1})</span>
             <p className="momento-lugar">{m.lugar} <span>· {m.fecha}</span></p>
             <h2 className="momento-estudio">{m.estudio}</h2>
             {m.texto.length > 180 ? (<blockquote><span>{m.texto.slice(0, 170)}…</span><details className="leer-mas"><summary>leer más</summary><span>{m.texto.slice(170)}</span></details></blockquote>) : (<blockquote>{m.texto}</blockquote>)}
             {m.journal && <p className="momento-firma">— de mi journal</p>}
           </div>
+          {i < momentos.length - 1 && <svg className="momento-conector" viewBox="0 0 220 70" aria-hidden="true"><path d="M8 10 C 70 62, 150 62, 208 18 M208 18 l-16 -1 M208 18 l-4 15" fill="none" stroke="#5b7fa6" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/></svg>}
         </article>
       ))}
 
       <p className="galeria-formacion">200 hrs Hatha y Ashtanga Vinyasa · 100 hrs Yin Yoga · 300 hrs en Rishikesh Yogkulam · diez meses en India · 3 meses en Tailandia · 1 mes en Nepal · 1 mes en Sri Lanka · Dalai Lama y monjes tibetanos · monjes de Koyasan</p>
 
       <footer className="galeria-foot">
+        <img className="galeria-logo galeria-logo-foot" src="/logo-primary.png" alt="" aria-hidden="true" />
         <svg className="galeria-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 C6 15 3.5 11.5 5 7.8 C6.2 4.9 10 4.6 12 7.6 C14 4.6 17.8 4.9 19 7.8 C20.5 11.5 18 15 12 20 Z" fill="none" stroke="#5b7fa6" strokeWidth="1.6" strokeLinecap="round"/></svg>
         <p><a href="https://www.instagram.com/leyladelap/" target="_blank" rel="noreferrer">que te cuento más por aquí</a></p>
         <a href="mailto:universe@leyladelap.com">universe@leyladelap.com</a>

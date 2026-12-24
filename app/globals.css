@@ -512,3 +512,80 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 .casa-lead h2{margin:22px 0 18px}
 .casa-lead p{line-height:1.95;margin-bottom:22px}
 @media(max-width:760px){.casa-lead{min-height:86vh;padding:120px 24px}}
+
+/* Bitácora sobre mí — collage vivo, foto izquierda/derecha (24 dic 2026) */
+.galeria{max-width:1180px;padding:56px 28px 110px;overflow:hidden;background:radial-gradient(circle at 12% 4%,rgba(169,184,182,.16),transparent 26%),radial-gradient(circle at 88% 38%,rgba(232,160,180,.10),transparent 24%),radial-gradient(circle at 16% 78%,rgba(217,184,74,.10),transparent 22%),var(--ivory)}
+.galeria-head{position:relative;text-align:center;margin:0 auto 120px;max-width:760px;padding-top:10px}
+.galeria-back{margin-bottom:34px}
+.galeria-logo{display:block;width:118px;height:auto;margin:0 auto 8px;opacity:.82}
+.galeria-title{font-family:"EB Garamond",Georgia,serif;font-size:clamp(3rem,7vw,5.4rem);line-height:.95;transform:rotate(-2deg);margin:10px 0 24px}
+.galeria-intro{font-family:"Nunito",Arial,sans-serif;font-size:1rem;line-height:1.95;max-width:500px;transform:rotate(.4deg)}
+.galeria-doodle{width:170px;margin-top:34px;transform:rotate(-1deg)}
+.galeria-star{position:absolute;width:34px;pointer-events:none;animation:galeriaFloat 7s ease-in-out infinite alternate}
+.galeria-star-a{left:2%;top:22%}
+.galeria-star-b{right:3%;top:58%;width:27px;animation-duration:9s;animation-delay:-3s}
+.momento{position:relative;grid-template-columns:minmax(0,43%) minmax(0,47%);gap:clamp(44px,7vw,96px);align-items:center;margin-bottom:150px}
+.momento-alt{grid-template-columns:minmax(0,47%) minmax(0,43%)}
+.momento-foto{position:relative;z-index:1;animation:galeriaFloat 9s ease-in-out infinite alternate}
+.momento-1 .momento-foto,.momento-4 .momento-foto,.momento-7 .momento-foto{animation-duration:11s;animation-delay:-4s}
+.momento-foto img{height:470px;box-shadow:14px 18px 0 rgba(214,191,171,.38);transform:rotate(-1.4deg);transition:transform .5s ease}
+.momento-alt .momento-foto img{box-shadow:-14px 18px 0 rgba(169,184,182,.42);transform:rotate(1.3deg)}
+.momento-foto:hover img{transform:rotate(0) scale(1.012)}
+.momento-0 .momento-foto{width:88%;margin-left:4%}
+.momento-0 .momento-foto img{height:430px}
+.momento-1 .momento-foto img{height:390px}
+.momento-2 .momento-foto{width:92%}
+.momento-2 .momento-foto img{height:520px}
+.momento-3 .momento-foto img{height:410px}
+.momento-4 .momento-foto{width:90%;margin-left:auto}
+.momento-4 .momento-foto img{height:500px}
+.momento-5 .momento-foto img{height:380px}
+.momento-6 .momento-foto{width:94%}
+.momento-6 .momento-foto img{height:530px}
+.momento-7 .momento-foto img{height:420px}
+.momento-8 .momento-foto{width:88%;margin-left:6%}
+.momento-8 .momento-foto img{height:460px}
+.momento-slider{box-shadow:14px 18px 0 rgba(214,191,171,.38);transform:rotate(-1.4deg)}
+.momento-nota{position:absolute;z-index:2;right:-18px;bottom:-24px;margin:0;background:rgba(251,246,240,.88);padding:2px 10px;font-family:"La Belle Aurore","Snell Roundhand",cursive;font-size:1.55rem;color:#2f5aa8;transform:rotate(-5deg)}
+.momento-alt .momento-nota{right:auto;left:-18px;transform:rotate(4deg);text-align:left}
+.momento-texto{position:relative;padding:42px 40px 38px;background:rgba(255,255,255,.34);border:1px solid rgba(214,191,171,.55);transform:rotate(.7deg)}
+.momento-alt .momento-texto{transform:rotate(-.7deg);background:rgba(169,184,182,.13);border-color:rgba(169,184,182,.5)}
+.momento-2 .momento-texto,.momento-6 .momento-texto{background:rgba(232,160,180,.10);border-color:rgba(232,160,180,.38)}
+.momento-4 .momento-texto{background:rgba(217,184,74,.09);border-color:rgba(217,184,74,.34)}
+.momento-numero{position:absolute;top:-30px;left:-8px;font-family:"La Belle Aurore","Snell Roundhand",cursive;font-size:1.7rem;color:#c98a9b;transform:rotate(-7deg)}
+.momento-alt .momento-numero{left:auto;right:-8px;transform:rotate(6deg)}
+.momento-lugar{font-family:"Nunito",Arial,sans-serif;margin-bottom:14px}
+.momento-estudio{font-family:"EB Garamond",Georgia,serif;font-style:italic;font-size:clamp(1.45rem,2.4vw,2rem);line-height:1.25;margin-bottom:20px}
+.momento-texto blockquote{font-family:"Nunito",Arial,sans-serif}
+.momento-doodle{z-index:2}
+.doodle-a{top:-38px;right:18px}
+.doodle-b{bottom:-34px;left:18px}
+.momento-conector{position:absolute;left:50%;bottom:-118px;width:220px;transform:translateX(-50%) rotate(-2deg);pointer-events:none;opacity:.85}
+.momento-alt .momento-conector{transform:translateX(-50%) scaleX(-1) rotate(-2deg)}
+.galeria-formacion{position:relative;max-width:820px;margin:20px auto 90px;padding:34px 42px;background:rgba(169,184,182,.14);border:1px solid rgba(169,184,182,.45);font-family:"Nunito",Arial,sans-serif;transform:rotate(-.6deg)}
+.galeria-foot{position:relative;margin-top:30px}
+.galeria-logo-foot{width:132px;margin-bottom:18px}
+.galeria-foot p{font-family:"La Belle Aurore","Snell Roundhand",cursive;font-size:1.8rem;color:#2f5aa8}
+@keyframes galeriaFloat{from{translate:0 -4px}to{translate:0 6px}}
+@media(max-width:760px){
+  .galeria{padding:42px 18px 90px}
+  .galeria-head{margin-bottom:86px}
+  .galeria-logo{width:96px}
+  .galeria-star-a{left:0;top:18%}
+  .galeria-star-b{right:0;top:64%}
+  .momento,.momento-alt{grid-template-columns:1fr;gap:34px;margin-bottom:118px}
+  .momento-alt .momento-foto{order:0}
+  .momento-foto,.momento-0 .momento-foto,.momento-2 .momento-foto,.momento-6 .momento-foto,.momento-8 .momento-foto{width:82%;margin-left:0}
+  .momento-alt .momento-foto,.momento-4 .momento-foto{width:82%;margin-left:auto}
+  .momento-foto img,.momento-0 .momento-foto img,.momento-1 .momento-foto img,.momento-2 .momento-foto img,.momento-3 .momento-foto img,.momento-4 .momento-foto img,.momento-5 .momento-foto img,.momento-6 .momento-foto img,.momento-7 .momento-foto img,.momento-8 .momento-foto img{height:340px;width:100%}
+  .momento-2 .momento-foto img,.momento-6 .momento-foto img{height:390px}
+  .momento-1 .momento-foto img,.momento-5 .momento-foto img{height:300px}
+  .momento-slider{width:100%}
+  .momento-texto{width:94%;margin-left:auto;padding:34px 26px 30px}
+  .momento-alt .momento-texto{margin-left:0;margin-right:auto}
+  .momento-nota{right:-8px;font-size:1.35rem}
+  .momento-alt .momento-nota{left:-8px}
+  .momento-conector{width:170px;bottom:-92px}
+  .galeria-formacion{padding:28px 24px}
+}
+@media(prefers-reduced-motion:reduce){.galeria-star,.momento-foto{animation:none}.momento-foto img{transition:none}}
