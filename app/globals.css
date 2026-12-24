@@ -403,3 +403,8 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 .casa-photos img:nth-child(2){margin-top:22px;filter:grayscale(1)}
 .casa-photos img:nth-child(3){margin-top:8px}
 @media(max-width:640px){.casa-photos img{height:110px}.casa-page blockquote:nth-child(even){margin-left:10px}}
+
+.plan-opts{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 8px}
+.plan-opts button{padding:10px 18px;border:1px solid #d8c9b8;background:#fff8;border-radius:999px;color:#5E4636;cursor:pointer;font-size:.95rem}
+.plan-opts button.on{background:#f7e8ec;border-color:#e8a0b4;color:#b06a80}
+.plan-day{display:block;padding:14px 18px;margin:10px 0;background:#fff8;border-left:2px solid #a1a57c;color:#554f4b}

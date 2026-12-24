@@ -43,12 +43,12 @@ const offers = [
     links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }],
   },
   {
-    title: "Tu plan meditativo personalizado",
+    title: "Tu plan meditativo gratis",
     summary: "Diseñado para ti · a tu ritmo",
     label: "ONLINE",
-    body: "Respondes unas preguntas sobre tu momento y yo diseño tu plan meditativo: qué meditar, qué ejercicios hacer y en qué orden. Tú lo sigues a tu ritmo, desde donde estés, con tracker de tus prácticas. $99 USD.",
-    price: "$99 USD",
-    links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }],
+    body: "Respondes unas preguntas sobre tu momento y yo diseño tu plan meditativo: qué meditar, qué ejercicios hacer y en qué orden. Tú lo sigues a tu ritmo, desde donde estés, con tracker de tus prácticas. gratis.",
+    price: "gratis",
+    links: [{ label: "Instagram", href: "/plan" }],
   },
   {
     title: "Meditaciones",

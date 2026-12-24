@@ -15,7 +15,7 @@ export default function CasaInterior() {
     <h1>Empezar a meditar, acompañada.</h1>
     <span className="casa-doodle">habitarte, elegirte, construir. 𖦹</span><div className="casa-photos"><img src="https://lh3.googleusercontent.com/d/17KYotlIlBsGbZ68tpzo0twbgf0uda7Uf=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP=w800" alt="" /></div><p className="casa-intro">Menos ruido mental. Más calma, más claridad y más capacidad de elegirte en tu día a día. En Casa Interior tienes tu plan meditativo personalizado, 1 acompañamiento semanal conmigo en vivo y seguimiento por WhatsApp, pensado para que la práctica se quede en tu vida, no solo en el acompañamiento.</p>
     <section><h2>Cómo funciona</h2><ol>
-      <li><strong>Tu plan meditativo personalizado</strong>, diseñado para tu momento, con preguntas y ejercicios.</li><li><strong>1 acompañamiento online 1:1 de 45 minutos por semana</strong>, meditación y breathwork, en español o English.</li><li><strong>Seguimiento por WhatsApp</strong> entre sesiones, para que no lo camines sola.</li>
+      <li><strong>Tu plan meditativo gratis</strong>, diseñado para tu momento, con preguntas y ejercicios.</li><li><strong>1 acompañamiento online 1:1 de 45 minutos por semana</strong>, meditación y breathwork, en español o English.</li><li><strong>Seguimiento por WhatsApp</strong> entre sesiones, para que no lo camines sola.</li>
       <li><strong>Seguimiento real:</strong> preguntas y ejercicios entre sesiones para que lo vivas, no solo lo escuches.</li>
       <li><strong>Tracker de tus prácticas:</strong> llevas registro de lo que practicas, cómo te sientes y lo que va cambiando en ti.</li>
       <li><strong>Herramientas tuyas:</strong> respiración, escritura y prácticas que puedes usar por tu cuenta, para siempre.</li>
@@ -34,8 +34,8 @@ export default function CasaInterior() {
       <p><a href="https://www.instagram.com/p/Dc9NnGEiVHc/">Ver las reviews en mi Instagram →</a></p>
     </section>
     <section className="casa-plan"><h2>¿Prefieres ir a tu ritmo?</h2>
-      <p><strong>Tu plan meditativo personalizado — $99 USD.</strong> Respondes unas preguntas sobre tu momento y yo diseño tu plan: qué meditar, qué ejercicios hacer y en qué orden. Tú lo sigues a tu ritmo, desde donde estés, con tracker para registrar tus prácticas y cómo te vas sintiendo.</p>
-      <a className="casa-cta" href="https://www.instagram.com/leyladelap/">quiero mi plan →</a>
+      <p><strong>Tu plan meditativo gratis — gratis.</strong> Respondes unas preguntas y te armas tu plan de 7 días, con prácticas de 10 a 15 minutos al día para principiantes y tracker para registrar cómo te vas sintiendo.</p>
+      <a className="casa-cta" href="/plan">hacer mi plan gratis →</a>
     </section>
     <p className="casa-doodle">also in English, if that feels like home ♡</p><footer><a href="mailto:universe@leyladelap.com">universe@leyladelap.com</a></footer>
   </main>;
