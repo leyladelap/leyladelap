@@ -58,6 +58,7 @@ export default function HomeEditorialHero() {
         <div className={styles.actions}>
           <a href="#experiences">Explorar experiencias</a>
           <a href="https://open.spotify.com/show/1IOIyOneCAObBoqus3eaj1" target="_blank" rel="noreferrer">Escuchar meditaciones</a>
+          <a href="#bitacora">Bitácora</a>
         </div>
       </div>
     </section>
