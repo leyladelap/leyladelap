@@ -84,7 +84,6 @@ export default function HomeEn() {
       <section className="experiences" id="experiences" aria-labelledby="experiences-title-en">
         <div className="quiet-heading">
           <p className="section-kicker">EXPERIENCES</p>
-          <p className="studies-line">With techniques learned in India, Thailand, and Japan, in yoga, meditation, and sound.</p>
           <h2 id="experiences-title-en">How you can start <svg className="doodle-heart" viewBox="0 0 50 46" aria-hidden="true"><path d="M25 42 C8 28 4 16 12 8 C19 2 25 8 25 14 C25 8 32 2 39 8 C47 16 42 28 25 42Z" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg></h2>
         </div>
         <article className="casa-hero">

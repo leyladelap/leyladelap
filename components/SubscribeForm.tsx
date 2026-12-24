@@ -13,7 +13,7 @@ export default function SubscribeForm({ lang = "es" }: { lang?: "es" | "en" }) {
     try {
       const res = await fetch("/api/subscribe", {
         method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, lang }),
+        body: JSON.stringify({ email, lang, source: "suscripcion-correos" }),
       });
       const data = await res.json().catch(() => ({}));
       setMessage(data.message || (es ? "Algo no salió. Inténtalo de nuevo." : "Something went wrong. Try again."));
