@@ -88,9 +88,9 @@ export default function Home() {
 
       <section className="casa-lead" aria-label="Casa Interior, acompañamiento">
         <p className="section-kicker">CASA INTERIOR · ACOMPAÑAMIENTO ONLINE</p>
-        <h2>Empezar a meditar te cambia la forma de habitarte.</h2>
-        <p>Tu mente deja de ir tan rápido. Empiezas a sentir sin tener que entenderlo todo, a respirar antes de reaccionar, a elegirte en lo cotidiano. Esa transformación no pasa en una sesión suelta: pasa con seguimiento.</p>
-        <p className="casa-lead-detail">Clases online de 45 minutos, 2 por semana. 3 meses $550 USD · 6 meses $1,000 USD.</p>
+        <h2>Meditar cambia tu vida. Hacerlo acompañada, la transforma.</h2>
+        <p>Menos ruido mental. Más calma, más claridad y más capacidad de elegirte en tu día a día. En Casa Interior meditas conmigo en vivo, 2 veces por semana, con un seguimiento pensado para que la práctica se quede en tu vida, no solo en la clase.</p>
+        <p className="casa-lead-detail">Clases online 1:1 de 45 minutos · $25 USD por clase · 3 meses $550 USD · 6 meses $1,000 USD</p>
         <a className="casa-lead-cta" href="#experiences">quiero empezar →</a>
       </section>
 
