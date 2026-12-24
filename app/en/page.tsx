@@ -2,6 +2,7 @@ import Image from "next/image";
 import HomeEditorialHero from "@/components/HomeEditorialHero";
 import SubscribeForm from "@/components/SubscribeForm";
 import UniverseIcons from "../UniverseIcons";
+import { logoLeyla } from "../logo-leyla";
 export const metadata = { title: "Leyla de la Peña | embodiment, choose yourself, build", description: "Online meditation and breathwork accompaniment, in English or Spanish. Casa Interior, sensory therapy in Mérida, and a free 7-day meditation plan." };
 function SpiralIcon({ className = "" }: { className?: string }) {
   return (<svg className={className} viewBox="0 0 60 60" aria-hidden="true"><path d="M30 30 m0 -3 a3 3 0 0 1 3 3 a6 6 0 0 1 -6 6 a10 10 0 0 1 -10 -10 a15 15 0 0 1 15 -15 a21 21 0 0 1 21 21" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /><circle cx="55" cy="52" r="2" fill="#E8A0B4" /></svg>);
@@ -26,7 +27,7 @@ export default function HomeEn() {
     <main id="top">
       <header className="topbar">
         <a className="brand" href="/en" aria-label="Leyla de la Peña, home">
-          <Image src="/logo-primary.png" width={180} height={110} alt="Leyla de la Peña" priority className="header-logo" />
+          <Image src={logoLeyla} width={428} height={196} alt="Leyla de la Peña" priority className="header-logo" />
         </a>
         <nav className="nav" aria-label="Main navigation">
           <a href="#experiences">EXPERIENCES</a>
@@ -141,7 +142,7 @@ export default function HomeEn() {
 
       <footer>
         <div className="footer-brand">
-          <Image src="/logo-primary.png" width={190} height={115} alt="Leyla de la Peña" className="footer-logo" />
+          <Image src={logoLeyla} width={428} height={196} alt="Leyla de la Peña" className="footer-logo" />
           <p>A personal universe for self-discovery.</p>
         </div>
         <div className="footer-links">

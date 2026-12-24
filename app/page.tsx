@@ -2,6 +2,7 @@ import UniverseIcons from "./UniverseIcons";
 import Image from "next/image";
 import HomeEditorialHero from "@/components/HomeEditorialHero";
 import SubscribeForm from "@/components/SubscribeForm";
+import { logoLeyla } from "./logo-leyla";
 
 const audienceSignals = [
   "Quieres meditar, pero sola no lo sostienes y tu mente no para.",
@@ -57,9 +58,9 @@ export default function Home() {
       <header className="topbar">
         <a className="brand" href="#top" aria-label="Leyla de la Peña, inicio">
           <Image
-            src="/logo-primary.png"
-            width={180}
-            height={110}
+            src={logoLeyla}
+            width={428}
+            height={196}
             alt="Leyla de la Peña"
             priority
             className="header-logo"
@@ -209,7 +210,7 @@ export default function Home() {
 
       <footer>
         <div className="footer-brand">
-          <Image src="/logo-primary.png" width={190} height={115} alt="Leyla de la Peña" className="footer-logo" />
+          <Image src={logoLeyla} width={428} height={196} alt="Leyla de la Peña" className="footer-logo" />
           <p>A personal universe for self-discovery.</p>
         </div>
         <div className="footer-links">
