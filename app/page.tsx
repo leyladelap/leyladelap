@@ -106,7 +106,7 @@ export default function Home() {
       <section className="experiences" id="experiences" aria-labelledby="experiences-title">
         <div className="quiet-heading">
           <p className="section-kicker">EXPERIENCIAS</p>
-          <p className="studies-line">Formada en India, Tailandia y Japón. Yoga, meditación y sonido.</p>
+          <p className="studies-line">Con técnicas aprendidas en India, Tailandia y Japón, de yoga, meditación y sonido.</p>
           <h2 id="experiences-title">Cómo puedes empezar <svg className="doodle-heart" viewBox="0 0 50 46" aria-hidden="true"><path d="M25 42 C8 28 4 16 12 8 C19 2 25 8 25 14 C25 8 32 2 39 8 C47 16 42 28 25 42Z" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg></h2>
         </div>
         <div className="offer-list">
