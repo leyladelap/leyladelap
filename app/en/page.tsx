@@ -40,11 +40,20 @@ export default function HomeEn() {
       <HomeEditorialHero kicker="A PERSONAL UNIVERSE" headline="inhabit yourself, choose yourself, build." exploreLabel="Explore experiences" listenLabel="Listen to meditations" />
 
       <section className="casa-lead" aria-label="Casa Interior, accompaniment">
-        <p className="section-kicker">CASA INTERIOR · ONLINE ACCOMPANIMENT</p>
-        <h2>Starting to meditate, accompanied.</h2>
-        <p>A series of tools and techniques to find the present moment and reconnect with yourself: breathing, free drawing, journaling with honest questions, silence, body scan, watching the moon or a candle, dancing with no steps. Every plan is different, made for where you are, to lower the noise and slow the pace. It includes your personalized plan, one weekly live accompaniment with me, and WhatsApp follow-up.</p>
-        <p className="casa-lead-detail">1:1 online accompaniment, 45 minutes, in English or Spanish · $25 USD per accompaniment · 3 months $450 USD · 6 months $800 USD</p>
-        <a className="casa-lead-cta" href="/en/casa-interior">I want to start →</a>
+        <div className="casa-lead-photos" aria-hidden="true">
+          <img src="https://lh3.googleusercontent.com/d/17KYotlIlBsGbZ68tpzo0twbgf0uda7Uf=w800" alt="" />
+          <img src="https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w800" alt="" />
+          <img src="https://lh3.googleusercontent.com/d/1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP=w800" alt="" />
+        </div>
+        <div className="casa-lead-copy">
+          <span className="casa-doodle">lower the noise, slow the pace 𖦹</span>
+          <p className="section-kicker">CASA INTERIOR · ONLINE ACCOMPANIMENT</p>
+          <h2>Starting to meditate, <em>accompanied.</em></h2>
+          <svg className="doodle-wave" viewBox="0 0 220 18" aria-hidden="true"><path d="M3 10 Q 22 2 42 10 T 82 10 T 122 10 T 162 10 T 217 9" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg>
+          <p>Tools and techniques to find the present moment and reconnect with yourself. Every plan is different, made for you.</p>
+          <p className="casa-lead-detail">Personalized plan + weekly accompaniment 45 min + WhatsApp · EN/ES<br/>3 months $450 USD · 6 months $800 USD</p>
+          <a className="casa-lead-cta" href="/en/casa-interior">I want to start →</a>
+        </div>
       </section>
 
       <section className="recognition" aria-labelledby="recognition-title-en">

@@ -88,11 +88,20 @@ export default function Home() {
       <HomeEditorialHero />
 
       <section className="casa-lead" aria-label="Casa Interior, acompañamiento">
-        <p className="section-kicker">CASA INTERIOR · ACOMPAÑAMIENTO ONLINE</p>
-        <h2>Empezar a meditar, acompañada.</h2>
-        <p>Una serie de herramientas y técnicas para encontrar el momento presente y reconectar contigo: respiración, dibujo libre, journaling con preguntas honestas, silencio, escaneo corporal, observar la luna o una vela, bailar sin pasos. Cada plan es distinto, según tu momento, para bajar el ruido y bajar el ritmo. Incluye tu plan personalizado, 1 acompañamiento semanal conmigo en vivo y seguimiento por WhatsApp.</p>
-        <p className="casa-lead-detail">Acompañamiento online 1:1 de 45 minutos, en español o English · $25 USD por acompañamiento · 3 meses $450 USD · 6 meses $800 USD</p>
-        <a className="casa-lead-cta" href="/casa-interior">quiero empezar →</a>
+        <div className="casa-lead-photos" aria-hidden="true">
+          <img src="https://lh3.googleusercontent.com/d/17KYotlIlBsGbZ68tpzo0twbgf0uda7Uf=w800" alt="" />
+          <img src="https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w800" alt="" />
+          <img src="https://lh3.googleusercontent.com/d/1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP=w800" alt="" />
+        </div>
+        <div className="casa-lead-copy">
+          <span className="casa-doodle">bajar el ruido, bajar el ritmo 𖦹</span>
+          <p className="section-kicker">CASA INTERIOR · ACOMPAÑAMIENTO ONLINE</p>
+          <h2>Empezar a meditar, <em>acompañada.</em></h2>
+          <svg className="doodle-wave" viewBox="0 0 220 18" aria-hidden="true"><path d="M3 10 Q 22 2 42 10 T 82 10 T 122 10 T 162 10 T 217 9" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg>
+          <p>Herramientas y técnicas para encontrar el momento presente y reconectar contigo. Cada plan es distinto, hecho para ti.</p>
+          <p className="casa-lead-detail">Plan personalizado + acompañamiento semanal 45 min + WhatsApp · ES/EN<br/>3 meses $450 USD · 6 meses $800 USD</p>
+          <a className="casa-lead-cta" href="/casa-interior">quiero empezar →</a>
+        </div>
       </section>
 
       <section className="recognition" aria-labelledby="recognition-title">
