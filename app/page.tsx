@@ -27,7 +27,7 @@ const offers = [
     title: "Terapia sensorial",
     summary: "Baño de sonido · tecito",
     label: "MÉRIDA",
-    body: "Sesión presencial 1:1 en Mérida para bajar el ruido y descansar de verdad. Baño de sonido con tambor, cuenco, palo de lluvia y maracas, estiramientos suaves de yoga y tecito. Sales más ligera, con la mente quieta y el cuerpo suelto. Martes y jueves, 5:00 a 7:00 pm. 90 minutos, $55 USD. Paquete de 4 sesiones: $200 USD. También puedes regalar una sesión.",
+    body: "Sesión presencial 1:1 en Mérida. Baño de sonido, estiramientos suaves y tecito para descansar de verdad. Martes y jueves, 5:00 a 7:00 pm. 90 minutos. Paquete de 4: $200 USD. También puedes regalar una sesión.",
     price: "$55 USD",
     links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }],
   },
