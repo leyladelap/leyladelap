@@ -98,7 +98,7 @@ export default function Home() {
         <p className="section-kicker">CASA INTERIOR · ACOMPAÑAMIENTO ONLINE</p>
         <h2>Empezar a meditar, acompañada.</h2>
         <p>Menos ruido mental. Más calma, más claridad y más capacidad de elegirte en tu día a día. En Casa Interior meditas conmigo en vivo, 2 veces por semana, con un seguimiento pensado para que la práctica se quede en tu vida, no solo en la clase.</p>
-        <p className="casa-lead-detail">Clases online 1:1 de 45 minutos · $25 USD por clase · 3 meses $550 USD · 6 meses $1,000 USD</p>
+        <p className="casa-lead-detail">Clases online 1:1 de 45 minutos, en español o English · $25 USD por clase · 3 meses $550 USD · 6 meses $1,000 USD</p>
         <a className="casa-lead-cta" href="/casa-interior">quiero empezar →</a>
       </section>
 

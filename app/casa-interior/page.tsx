@@ -37,6 +37,6 @@ export default function CasaInterior() {
       <p><strong>Tu plan meditativo personalizado — $99 USD.</strong> Respondes unas preguntas sobre tu momento y yo diseño tu plan: qué meditar, qué ejercicios hacer y en qué orden. Tú lo sigues a tu ritmo, desde donde estés, con tracker para registrar tus prácticas y cómo te vas sintiendo.</p>
       <a className="casa-cta" href="https://www.instagram.com/leyladelap/">quiero mi plan →</a>
     </section>
-    <footer><a href="mailto:universe@leyladelap.com">universe@leyladelap.com</a></footer>
+    <p className="casa-doodle">also in English, if that feels like home ♡</p><footer><a href="mailto:universe@leyladelap.com">universe@leyladelap.com</a></footer>
   </main>;
 }
