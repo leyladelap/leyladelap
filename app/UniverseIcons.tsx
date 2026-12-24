@@ -7,9 +7,9 @@ export default function UniverseIcons({compact=false}:{compact?:boolean}={}){con
 <circle cx="120" cy="105" r="13" stroke="#d9b96a" fill="#f6e3ae" fillOpacity=".45"/>
 <path d="M120 84v-8M120 134v-8M99 105h-8M149 105h-8M105 90l-6-6M141 126l-6-6M135 90l6-6M99 126l6-6" stroke="#d9b96a"/>
 <path d="M1265 105 a20 20 0 1 0 14 -34 a16 16 0 1 1 -14 34 Z"/>
-<path d="M300 70 l2.5 11 11 2.5 -11 2.5 -2.5 11 -2.5 -11 -11 -2.5 11 -2.5 Z" fill="#f6e3ae" stroke="#d9b96a"/>
-<path d="M1080 430 l2 9 9 2 -9 2 -2 9 -2 -9 -9 -2 9 -2 Z" fill="#f6e3ae" stroke="#d9b96a"/>
-<path d="M650 55 l2 8 8 2 -8 2 -2 8 -2 -8 -8 -2 8 -2 Z" fill="#f6e3ae" stroke="#d9b96a"/>
+<path d="M300 58 q2 7 4 11 q7 -3 12 -2 q-6 4 -9 8 q4 6 5 11 q-6 -5 -11 -7 q-5 4 -11 7 q2 -7 3 -12 q-6 -3 -10 -8 q7 0 12 -2 q2 -5 5 -6 Z" stroke="#d9b96a"/>
+<path d="M1080 420 q1 6 3 9 q6 -2 10 -1 q-5 3 -7 6 q3 5 4 9 q-5 -4 -9 -5 q-4 3 -9 5 q2 -6 2 -10 q-5 -2 -8 -6 q6 0 10 -2 q2 -4 4 -5 Z" stroke="#7d9bbd"/>
+<path d="M650 46 q1 5 3 8 q5 -2 9 -1 q-4 3 -6 6 q3 4 3 8 q-4 -4 -8 -5 q-4 3 -8 4 q1 -5 2 -8 q-4 -2 -7 -5 q5 0 9 -1 q1 -4 3 -6 Z" stroke="#d9b96a"/>
 <circle cx="470" cy="120" r="2.2" fill="#e8cf8f" stroke="none"/><circle cx="900" cy="80" r="1.8" fill="#7d9bbd" stroke="none"/><circle cx="1330" cy="300" r="2.2" fill="#e8cf8f" stroke="none"/><circle cx="70" cy="360" r="1.8" fill="#7d9bbd" stroke="none"/><circle cx="520" cy="470" r="1.8" fill="#7d9bbd" stroke="none"/><circle cx="1240" cy="470" r="1.6" fill="#7d9bbd" stroke="none"/>
 </g>
 <g className="uni-float uni-b" fill="none" stroke="#7d9bbd" strokeWidth="1.2" strokeLinecap="round">
@@ -25,9 +25,9 @@ export default function UniverseIcons({compact=false}:{compact?:boolean}={}){con
 </svg>);}
 return (<svg ref={ref} className="universe-icons" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
           <g fill="none" stroke="#7d9bbd" strokeWidth="1" strokeLinecap="round">
-            <path d="M140 130 l2 9 9 2 -9 2 -2 9 -2 -9 -9 -2 9 -2 Z" fill="#f6e3ae" stroke="#d9b96a"/>
-            <path d="M1040 110 l2 8 8 2 -8 2 -2 8 -2 -8 -8 -2 8 -2 Z" fill="#f6e3ae" stroke="#d9b96a"/>
-            <path d="M920 540 l2 7 7 2 -7 2 -2 7 -2 -7 -7 -2 7 -2 Z" fill="#f6e3ae" stroke="#d9b96a"/>
+            <path d="M140 119 q2 6 3 10 q6 -2 11 -1 q-5 4 -8 7 q3 5 4 10 q-5 -4 -10 -6 q-4 4 -10 6 q2 -6 3 -11 q-5 -3 -9 -7 q6 0 11 -2 q2 -4 5 -6 Z" stroke="#d9b96a"/>
+            <path d="M1040 100 q1 5 3 9 q6 -2 10 -1 q-5 3 -7 6 q3 5 4 9 q-5 -4 -9 -5 q-4 3 -9 5 q2 -6 2 -10 q-5 -2 -8 -6 q6 0 10 -2 q2 -3 4 -5 Z" stroke="#7d9bbd"/>
+            <path d="M920 531 q1 5 2 8 q5 -2 9 -1 q-4 3 -6 5 q3 4 3 8 q-4 -3 -8 -4 q-3 3 -8 4 q1 -5 2 -8 q-4 -2 -7 -5 q5 0 9 -1 q1 -3 4 -6 Z" stroke="#d9b96a"/>
             <path d="M250 520 a20 20 0 1 0 14 -34 a16 16 0 1 1 -14 34 Z"/>
             <circle cx="380" cy="150" r="2" fill="#e8cf8f" stroke="none"/><circle cx="820" cy="180" r="1.6" fill="#7d9bbd" stroke="none"/>
             <circle cx="170" cy="340" r="1.6" fill="#7d9bbd" stroke="none"/><circle cx="1080" cy="380" r="2" fill="#e8cf8f" stroke="none"/>
