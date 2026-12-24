@@ -20,9 +20,9 @@ function SpiralIcon({ className = "" }: { className?: string }) {
 const offers = [
   {
     title: "Casa Interior",
-    summary: "Acompañamiento online · 3 y 6 meses",
+    summary: "Plan + clase semanal + WhatsApp · 3 y 6 meses",
     label: "ONLINE",
-    body: "Para una transformación real, no sesiones sueltas. Un seguimiento online Clases online de 45 minutos de meditación y breathwork, 2 por semana, en tu horario de 5:00 a 8:00 pm. $25 USD por clase. 3 meses: $550 USD. 6 meses: $1,000 USD.",
+    body: "Para una transformación real, no sesiones sueltas. Incluye tu plan meditativo personalizado, 1 clase online semanal conmigo de 45 minutos, seguimiento por WhatsApp, preguntas y ejercicios entre sesiones y tracker de tus prácticas. En español o English. 3 meses: $450 USD. 6 meses: $800 USD.",
     price: "$25 USD",
     links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }],
   },
@@ -97,8 +97,8 @@ export default function Home() {
       <section className="casa-lead" aria-label="Casa Interior, acompañamiento">
         <p className="section-kicker">CASA INTERIOR · ACOMPAÑAMIENTO ONLINE</p>
         <h2>Empezar a meditar, acompañada.</h2>
-        <p>Menos ruido mental. Más calma, más claridad y más capacidad de elegirte en tu día a día. En Casa Interior meditas conmigo en vivo, 2 veces por semana, con un seguimiento pensado para que la práctica se quede en tu vida, no solo en la clase.</p>
-        <p className="casa-lead-detail">Clases online 1:1 de 45 minutos, en español o English · $25 USD por clase · 3 meses $550 USD · 6 meses $1,000 USD</p>
+        <p>Menos ruido mental. Más calma, más claridad y más capacidad de elegirte en tu día a día. En Casa Interior tienes tu plan meditativo personalizado, 1 clase semanal conmigo en vivo y seguimiento por WhatsApp, pensado para que la práctica se quede en tu vida, no solo en la clase.</p>
+        <p className="casa-lead-detail">Clases online 1:1 de 45 minutos, en español o English · $25 USD por clase · 3 meses $450 USD · 6 meses $800 USD</p>
         <a className="casa-lead-cta" href="/casa-interior">quiero empezar →</a>
       </section>
 
