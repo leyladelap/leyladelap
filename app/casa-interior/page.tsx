@@ -12,11 +12,12 @@ export default function CasaInterior() {
   return <main className="casa-page">
     <a className="casa-back" href="/">← leyladelap.com</a>
     <p className="section-kicker">CASA INTERIOR · ACOMPAÑAMIENTO ONLINE</p>
-    <h1>Meditar cambia tu vida. Hacerlo acompañada, la transforma.</h1>
+    <h1>Empezar a meditar, acompañada.</h1>
     <p className="casa-intro">Menos ruido mental. Más calma, más claridad y más capacidad de elegirte en tu día a día. En Casa Interior meditas conmigo en vivo, 2 veces por semana, con un seguimiento pensado para que la práctica se quede en tu vida, no solo en la clase.</p>
     <section><h2>Cómo funciona</h2><ol>
       <li><strong>Clases online 1:1 de 45 minutos</strong>, meditación y breathwork, 2 por semana en tu horario.</li>
       <li><strong>Seguimiento real:</strong> preguntas y ejercicios entre sesiones para que lo vivas, no solo lo escuches.</li>
+      <li><strong>Tracker de tus prácticas:</strong> llevas registro de lo que practicas, cómo te sientes y lo que va cambiando en ti.</li>
       <li><strong>Herramientas tuyas:</strong> respiración, escritura y prácticas que puedes usar por tu cuenta, para siempre.</li>
     </ol></section>
     <section><h2>Para ti si…</h2><ul>
@@ -33,7 +34,7 @@ export default function CasaInterior() {
       <p><a href="https://www.instagram.com/p/Dc9NnGEiVHc/">Ver las reviews en mi Instagram →</a></p>
     </section>
     <section className="casa-plan"><h2>¿Prefieres ir a tu ritmo?</h2>
-      <p><strong>Tu plan meditativo personalizado — $99 USD.</strong> Respondes unas preguntas sobre tu momento y yo diseño tu plan: qué meditar, qué ejercicios hacer y en qué orden. Tú lo sigues a tu ritmo, desde donde estés.</p>
+      <p><strong>Tu plan meditativo personalizado — $99 USD.</strong> Respondes unas preguntas sobre tu momento y yo diseño tu plan: qué meditar, qué ejercicios hacer y en qué orden. Tú lo sigues a tu ritmo, desde donde estés, con tracker para registrar tus prácticas y cómo te vas sintiendo.</p>
       <a className="casa-cta" href="https://www.instagram.com/leyladelap/">quiero mi plan →</a>
     </section>
     <footer><a href="mailto:universe@leyladelap.com">universe@leyladelap.com</a></footer>
