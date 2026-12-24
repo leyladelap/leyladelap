@@ -13,9 +13,9 @@ export default function CasaInterior() {
     <a className="casa-back" href="/">← leyladelap.com</a>
     <p className="section-kicker">CASA INTERIOR · ACOMPAÑAMIENTO ONLINE</p>
     <h1>Empezar a meditar, acompañada.</h1>
-    <span className="casa-doodle">habitarte, elegirte, construir. 𖦹</span><div className="casa-photos"><img src="https://lh3.googleusercontent.com/d/17KYotlIlBsGbZ68tpzo0twbgf0uda7Uf=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP=w800" alt="" /></div><p className="casa-intro">Menos ruido mental. Más calma, más claridad y más capacidad de elegirte en tu día a día. En Casa Interior tienes tu plan meditativo personalizado, 1 clase semanal conmigo en vivo y seguimiento por WhatsApp, pensado para que la práctica se quede en tu vida, no solo en la clase.</p>
+    <span className="casa-doodle">habitarte, elegirte, construir. 𖦹</span><div className="casa-photos"><img src="https://lh3.googleusercontent.com/d/17KYotlIlBsGbZ68tpzo0twbgf0uda7Uf=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP=w800" alt="" /></div><p className="casa-intro">Menos ruido mental. Más calma, más claridad y más capacidad de elegirte en tu día a día. En Casa Interior tienes tu plan meditativo personalizado, 1 acompañamiento semanal conmigo en vivo y seguimiento por WhatsApp, pensado para que la práctica se quede en tu vida, no solo en el acompañamiento.</p>
     <section><h2>Cómo funciona</h2><ol>
-      <li><strong>Tu plan meditativo personalizado</strong>, diseñado para tu momento, con preguntas y ejercicios.</li><li><strong>1 clase online 1:1 de 45 minutos por semana</strong>, meditación y breathwork, en español o English.</li><li><strong>Seguimiento por WhatsApp</strong> entre sesiones, para que no lo camines sola.</li>
+      <li><strong>Tu plan meditativo personalizado</strong>, diseñado para tu momento, con preguntas y ejercicios.</li><li><strong>1 acompañamiento online 1:1 de 45 minutos por semana</strong>, meditación y breathwork, en español o English.</li><li><strong>Seguimiento por WhatsApp</strong> entre sesiones, para que no lo camines sola.</li>
       <li><strong>Seguimiento real:</strong> preguntas y ejercicios entre sesiones para que lo vivas, no solo lo escuches.</li>
       <li><strong>Tracker de tus prácticas:</strong> llevas registro de lo que practicas, cómo te sientes y lo que va cambiando en ti.</li>
       <li><strong>Herramientas tuyas:</strong> respiración, escritura y prácticas que puedes usar por tu cuenta, para siempre.</li>
@@ -24,9 +24,9 @@ export default function CasaInterior() {
       <li>Sientes mucho y tu mente no para.</li><li>Quieres empezar a meditar y sola no lo sostienes.</li>
       <li>Estás en un momento de cambio y quieres acompañamiento, no solo información.</li></ul></section>
     <section className="casa-prices"><h2>Elige tu proceso</h2>
-      <div><h3>3 meses</h3><p className="casa-price">$450 USD</p><p>Tu plan personalizado + 12 clases online de 45 minutos + seguimiento por WhatsApp y tracker.</p></div>
-      <div><h3>6 meses</h3><p className="casa-price">$800 USD</p><p>Tu plan personalizado + 24 clases online de 45 minutos + seguimiento por WhatsApp y tracker. La transformación completa.</p></div>
-      <p>$25 USD por clase. Pago por PayPal, de una vez o mensual.</p>
+      <div><h3>3 meses</h3><p className="casa-price">$450 USD</p><p>Tu plan personalizado + 12 acompañamientos online de 45 minutos + seguimiento por WhatsApp y tracker.</p></div>
+      <div><h3>6 meses</h3><p className="casa-price">$800 USD</p><p>Tu plan personalizado + 24 acompañamientos online de 45 minutos + seguimiento por WhatsApp y tracker. La transformación completa.</p></div>
+      <p>$25 USD por acompañamiento. Pago por PayPal, de una vez o mensual.</p>
       <a className="casa-cta" href="https://www.instagram.com/leyladelap/">quiero empezar →</a>
     </section>
     <section><h2>Lo que dicen quienes ya estuvieron ♡</h2>
