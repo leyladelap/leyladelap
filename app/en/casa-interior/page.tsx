@@ -1,12 +1,12 @@
 export const metadata = { title: "Casa Interior | Leyla de la Peña", description: "Tools and techniques to find the present moment and reconnect with yourself. Online accompaniment, 3 and 6 months, in English or Spanish." };
 const reviews = [
-  "Al terminar me sentí muy tranquilo, estaba sorprendido de hecho hasta mi confianza subió por momentos y me reí y estuve muy bien.",
-  "Me encanta el acompañamiento porque das las herramientas para yo poderlas utilizar por mi propia cuenta.",
-  "Es un espacio para soltar toda preocupación externa, no sabes cuánto lo disfruto.",
-  "Me siento muy ligero y he sido más consciente de mis respiraciones estos últimos días.",
-  "Es algo que quiero seguir implementando en mi vida diaria, pero acompañada también porque las veces que he ido contigo, me enseñas muchísimo.",
-  "Está muy dinámico el que me pongas actividades, el dibujar, escribir, dejarme expresarme. Siento que es un espacio donde puedo abrirme por completo, me siento en la confianza.",
-  "Los mejores minutos de mi día. Y la voz mega hermosa y dulce.",
+  "When it ended I felt very calm, I was surprised, actually even my confidence went up at times and I laughed and I felt really good.",
+  "I love the accompaniment because you give the tools so I can use them on my own.",
+  "It is a space to let go of every outside worry, you don't know how much I enjoy it.",
+  "I feel very light and I have been more aware of my breathing these past few days.",
+  "It is something I want to keep implementing in my daily life, but accompanied too because the times I have gone with you, you teach me so much.",
+  "It's very dynamic that you give me activities, drawing, writing, letting me express myself. I feel it is a space where I can open up completely, I feel in trust.",
+  "The best minutes of my day. And the voice mega beautiful and sweet.",
 ];
 export default function CasaInteriorEn() {
   return <main className="casa-page">
@@ -43,7 +43,6 @@ export default function CasaInteriorEn() {
       <a className="casa-cta" href="https://www.instagram.com/leyladelap/">I want to start →</a>
     </section>
     <section><h2>What people who were already here say ♡</h2>
-      <p><em>Reviews shared in Spanish, in their own words.</em></p>
       {reviews.map((r) => <blockquote key={r}>“{r}”</blockquote>)}
       <p><a href="https://www.instagram.com/p/Dc9NnGEiVHc/">See the reviews on my Instagram →</a></p>
     </section>
