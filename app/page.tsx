@@ -32,7 +32,7 @@ const offers = [
     links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }],
   },
   {
-    title: "Meditaciones",
+    title: "Meditaciones guiadas",
     summary: "Para escuchar cuando las necesites",
     label: "SPOTIFY · YOUTUBE",
     body: "Meditaciones y reflexiones para acompañarte en audio, cuando las necesites.",
