@@ -150,20 +150,15 @@ export default function Home() {
 
       <section className="photo-collage" aria-label="Collage de fotos">
         <div className="collage-grid">
-          <img className="collage-a" src="https://lh3.googleusercontent.com/d/17KYotlIlBsGbZ68tpzo0twbgf0uda7Uf=w800" alt="Ganesha" loading="lazy" />
-          <img className="collage-b" src="https://lh3.googleusercontent.com/d/1k_PMAUi6HjKZQZDLG95KnSycyIXs9r9l=w800" alt="Figura sobre un nenúfar rosa" loading="lazy" />
-          <img className="collage-d" src="https://lh3.googleusercontent.com/d/17GsXn-9c-0SYKGJq504DZDKk7hdvOuye=w800" alt="Leyla" loading="lazy" />
-          <img className="collage-c" src="https://lh3.googleusercontent.com/d/1z2r0miHhQASycTdSnInxOyMWG8dt-46k=w800" alt="Arte de yoga" loading="lazy" />
-        <img className="collage-e" src="https://lh3.googleusercontent.com/d/1IxDR2o8WsEniy-DL9yGgAqXMF3-5jp0D=w800" alt="Leyla con los brazos abiertos" loading="lazy" />
-          <img className="collage-f" src="https://lh3.googleusercontent.com/d/1zSrU4Tr_Wvu2TUtwCw1CyhD6cMuM8evp=w800" alt="Mano de Leyla en mudra" loading="lazy" />
+          <div className="flip collage-a" tabIndex={0}><div className="flip-inner"><div className="flip-front"><img src="https://lh3.googleusercontent.com/d/17KYotlIlBsGbZ68tpzo0twbgf0uda7Uf=w800" alt="Ganesha" loading="lazy" /></div><div className="flip-back back-mint"><p>Todo esta bien, aquí y ahora.</p></div></div></div>
+          <div className="flip collage-d" tabIndex={0}><div className="flip-inner"><div className="flip-front"><img src="https://lh3.googleusercontent.com/d/17GsXn-9c-0SYKGJq504DZDKk7hdvOuye=w800" alt="Leyla" loading="lazy" /></div><div className="flip-back back-blue"><p>Hoy me siento super en paz.</p></div></div></div>
+          <div className="flip collage-b" tabIndex={0}><div className="flip-inner"><div className="flip-front"><img src="https://lh3.googleusercontent.com/d/1k_PMAUi6HjKZQZDLG95KnSycyIXs9r9l=w800" alt="Figura sobre un nenúfar rosa" loading="lazy" /></div><div className="flip-back back-cream"><p>en la calma y el silencio se encuentran las respuestas</p></div></div></div>
+          <div className="flip collage-e" tabIndex={0}><div className="flip-inner"><div className="flip-front"><img src="https://lh3.googleusercontent.com/d/1IxDR2o8WsEniy-DL9yGgAqXMF3-5jp0D=w800" alt="Leyla con los brazos abiertos" loading="lazy" /></div><div className="flip-back back-pink"><p>vivir despacio y respirar</p></div></div></div>
+          <div className="flip collage-c" tabIndex={0}><div className="flip-inner"><div className="flip-front"><img src="https://lh3.googleusercontent.com/d/1z2r0miHhQASycTdSnInxOyMWG8dt-46k=w800" alt="Arte de yoga" loading="lazy" /></div><div className="flip-back back-mint"><p>Cuando quieres dar un pequeño paso y elegirte.</p></div></div></div>
+          <div className="flip collage-f" tabIndex={0}><div className="flip-inner"><div className="flip-front"><img src="https://lh3.googleusercontent.com/d/1zSrU4Tr_Wvu2TUtwCw1CyhD6cMuM8evp=w800" alt="Mano de Leyla en mudra" loading="lazy" /></div><div className="flip-back back-blue"><p>No tienes que entender lo que estás viviendo para merecer compañía mientras lo atraviesas</p></div></div></div>
+          <div className="flip collage-g" tabIndex={0}><div className="flip-inner"><div className="flip-front"><img src="https://lh3.googleusercontent.com/d/1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP=w800" alt="Nenúfar en el agua" loading="lazy" /></div><div className="flip-back back-cream"><p>habitarte, elegirte, construir.</p></div></div></div>
         </div>
-        <div className="shell-collage" aria-label="Collage de caracoles reales">
-          <img className="shell-a" src="https://i.pinimg.com/originals/d2/03/06/d20306f4fcad6e3be73a012b590efbcb.jpg" alt="Caracoles reales sobre madera" loading="lazy" />
-          <img className="shell-b" src="https://static3.tildacdn.com/tild3561-3530-4533-a465-633137376262/20.JPG" alt="Caracol real en tonos crema" loading="lazy" />
-          <img className="shell-c" src="https://i.etsystatic.com/65169483/r/il/ca1acc/8049514762/il_1588xN.8049514762_sqr9.jpg" alt="Caracol real en espiral" loading="lazy" />
-          <img className="shell-d" src="https://wallpapers.com/images/hd/spiraled-seashellon-sand-zcp8y4jcl9vgfxxg.jpg" alt="Caracol real sobre arena" loading="lazy" />
-          <span className="shell-hand">caracoles</span><svg className="doodle-arrow" viewBox="0 0 220 60" aria-hidden="true"><path d="M4 48 Q 80 8 150 34 T 212 14 M196 10 L213 13 L205 29" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg>
-        </div>
+        <svg className="doodle-arrow collage-arrow" viewBox="0 0 220 60" aria-hidden="true"><path d="M4 48 Q 80 8 150 34 T 212 14 M196 10 L213 13 L205 29" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg>
       </section>
 
       <section className="about-simple" aria-labelledby="about-title">
