@@ -13,7 +13,7 @@ export default function CasaInterior() {
     <a className="casa-back" href="/">← leyladelap.com</a>
     <p className="section-kicker">CASA INTERIOR · ACOMPAÑAMIENTO ONLINE</p>
     <h1>Empezar a meditar, acompañada.</h1>
-    <p className="casa-intro">Menos ruido mental. Más calma, más claridad y más capacidad de elegirte en tu día a día. En Casa Interior meditas conmigo en vivo, 2 veces por semana, con un seguimiento pensado para que la práctica se quede en tu vida, no solo en la clase.</p>
+    <span className="casa-doodle">habitarte, elegirte, construir. 𖦹</span><div className="casa-photos"><img src="https://lh3.googleusercontent.com/d/17KYotlIlBsGbZ68tpzo0twbgf0uda7Uf=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP=w800" alt="" /></div><p className="casa-intro">Menos ruido mental. Más calma, más claridad y más capacidad de elegirte en tu día a día. En Casa Interior meditas conmigo en vivo, 2 veces por semana, con un seguimiento pensado para que la práctica se quede en tu vida, no solo en la clase.</p>
     <section><h2>Cómo funciona</h2><ol>
       <li><strong>Clases online 1:1 de 45 minutos</strong>, meditación y breathwork, 2 por semana en tu horario.</li>
       <li><strong>Seguimiento real:</strong> preguntas y ejercicios entre sesiones para que lo vivas, no solo lo escuches.</li>
@@ -29,7 +29,7 @@ export default function CasaInterior() {
       <p>$25 USD por clase. Pago por PayPal, de una vez o mensual.</p>
       <a className="casa-cta" href="https://www.instagram.com/leyladelap/">quiero empezar →</a>
     </section>
-    <section><h2>Lo que dicen quienes ya estuvieron</h2>
+    <section><h2>Lo que dicen quienes ya estuvieron ♡</h2>
       {reviews.map((r) => <blockquote key={r}>“{r}”</blockquote>)}
       <p><a href="https://www.instagram.com/p/Dc9NnGEiVHc/">Ver las reviews en mi Instagram →</a></p>
     </section>
