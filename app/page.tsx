@@ -185,20 +185,7 @@ export default function Home() {
         <span className="about-enter-wrap"><a className="about-enter" href="/bitacora-sobre-mi">entrar a mi universo →</a><svg className="planet-icon" viewBox="0 0 64 44" aria-hidden="true"><circle cx="32" cy="22" r="13" fill="#d9e6f2" stroke="#5b7fa6" strokeWidth="1.8"/><path d="M20 18 Q32 23 44 18 M20 26 Q32 31 44 26" fill="none" stroke="#5b7fa6" strokeWidth="1.6" strokeLinecap="round"/><ellipse cx="32" cy="24" rx="29" ry="8" fill="none" stroke="#5b7fa6" strokeWidth="1.8" transform="rotate(-14 32 24)"/></svg></span>
       </section>
 
-      <section className="bitacora" id="bitacora" aria-labelledby="bitacora-title">
-        <div className="quiet-heading">
-          <p className="section-kicker">BITÁCORA</p>
-          <h2 id="bitacora-title">Escribo para observar lo que voy viviendo.</h2>
-          <p className="quiet-sub">Pensamientos, preguntas y escenas cotidianas, sin tener que entenderlo todo.</p>
-        </div>
-        <div className="bitacora-list">
-          <article className="bitacora-entry">
-            <span className="bitacora-date">PRIMERA ENTRADA</span>
-            <p className="bitacora-hand">pronto, en mis palabras</p>
-          </article>
-        </div>
-        <SpiralIcon className="quiet-spiral" />
-      </section>
+      
 
       <footer>
         <div className="footer-brand">
