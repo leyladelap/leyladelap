@@ -29,7 +29,7 @@ const offers = [
     label: "MÉRIDA",
     body: "Sesión presencial 1:1 en Mérida. Baño de sonido, estiramientos suaves y tecito para descansar de verdad. 90 minutos. Paquete de 4: $200 USD.",
     price: "$55 USD",
-    links: [{ label: "Instagram", href: "https://www.instagram.com/leyladelap/" }],
+    links: [{ label: "reservar", href: "https://cal.com/leyladelap" }],
   },
   {
     title: "Meditaciones guiadas",
@@ -165,7 +165,7 @@ export default function Home() {
                   ) : null}
                   <div className="card-links">
                     {offer.links.map((link) => (
-                      <a className="card-link" href={link.href} key={link.label} target="_blank" rel="noreferrer">
+                      <a className={link.href.includes("cal.com") ? "card-link reserve-btn" : "card-link"} href={link.href} key={link.label} target="_blank" rel="noreferrer">
                         {link.label} <span>→</span>
                       </a>
                     ))}
