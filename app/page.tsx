@@ -59,8 +59,8 @@ export default function Home() {
         <a className="brand" href="#top" aria-label="Leyla de la Peña, inicio">
           <Image
             src={logoLeyla}
-            width={314}
-            height={92}
+            width={352}
+            height={105}
             alt="Leyla de la Peña"
             priority
             className="header-logo"
@@ -210,7 +210,7 @@ export default function Home() {
 
       <footer>
         <div className="footer-brand">
-          <Image src={logoLeyla} width={314} height={92} alt="Leyla de la Peña" className="footer-logo" />
+          <Image src={logoLeyla} width={352} height={105} alt="Leyla de la Peña" className="footer-logo" />
           <p>A personal universe for self-discovery.</p>
         </div>
         <div className="footer-links">
