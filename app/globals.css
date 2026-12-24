@@ -497,8 +497,8 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 @media(max-width:760px){.casa-lead-universe{min-height:260px}}
 @media(prefers-reduced-motion:reduce){.uni-float{animation:none}.casa-lead-universe .casa-universe-icons{transition:none}}
 
-/* Galaxia completa a todo lo ancho del lead Casa Interior */
-.casa-lead{position:relative;grid-template-columns:1fr}
+/* Galaxia completa a todo lo ancho del lead Casa Interior, sin fondo rosa */
+.casa-lead{position:relative;grid-template-columns:1fr;width:100%;margin:0;background:var(--ivory)}
 .casa-lead-universe{position:absolute;inset:0;min-height:0;pointer-events:none}
 .casa-lead-universe .casa-universe-icons{inset:-3% 0;width:100%;height:106%;opacity:.85}
 .casa-lead-copy{position:relative;z-index:1;max-width:680px;margin:0 auto;text-align:center}
