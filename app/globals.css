@@ -596,3 +596,9 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 
 .nenufar-nota{font-family:"La Belle Aurore","Snell Roundhand",cursive;color:#2f5aa8;font-size:1.35rem;line-height:1.5;transform:rotate(-2deg);max-width:34rem;margin:4rem auto 1rem;text-align:center;padding:0 1.5rem}
 .nenufar-footer{font-size:1.05rem;max-width:20rem;margin:.8rem 0 0;text-align:left;padding:0}
+
+.simbolos-papelito{max-width:42rem;margin:4.5rem auto 1rem;padding:1.6rem 1.8rem;background:#fffaf0;border:1px solid #e7dcc8;box-shadow:10px 12px 0 rgba(169,184,182,.22);transform:rotate(-1.2deg);display:grid;grid-template-columns:1.25fr 1fr;gap:2rem;text-align:left}
+.simbolos-papelito h3{font-family:"La Belle Aurore","Snell Roundhand",cursive;color:#2f5aa8;font-size:1.45rem;font-weight:400;margin:0 0 .35rem}
+.simbolos-papelito p{font-size:.92rem;line-height:1.75;color:#5e4636;margin:0}
+.simbolos-papelito .simbolos-cierre{font-family:"La Belle Aurore","Snell Roundhand",cursive;color:#2f5aa8;font-size:1.12rem;margin-top:.7rem}
+@media(max-width:640px){.simbolos-papelito{grid-template-columns:1fr;gap:1.3rem;margin:3.5rem 1.2rem 1rem;padding:1.4rem}}

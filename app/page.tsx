@@ -212,7 +212,7 @@ export default function Home() {
         <div className="footer-brand">
           <Image src={logoLeyla} width={352} height={103} alt="Leyla de la Peña" className="footer-logo" />
           <p>A personal universe for self-discovery.</p>
-          <p className="nenufar-nota nenufar-footer">El nenúfar y la tortuga representan la presencia, la respiración, la lentitud y la posibilidad de volver a casa, a ti misma.</p>
+          <p className="nenufar-nota nenufar-footer">la tortuga: movimiento lento, presencia, ritmo propio, regreso a casa. el nenúfar: quietud, agua, contemplación.</p>
         </div>
         <div className="footer-links">
           <a href="#experiences">EXPERIENCIAS</a>
