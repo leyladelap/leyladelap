@@ -79,7 +79,7 @@ export default function Home() {
         </a>
         <nav className="nav" aria-label="Navegación principal">
           <a href="#experiences">EXPERIENCIAS</a>
-          <a href="#bitacora">BITÁCORA</a>
+          <a href="/bitacora-sobre-mi">BITÁCORA</a>
         </nav>
         <a className="nav-cta" href="#experiences">EMPEZAR</a>
       </header>
@@ -180,7 +180,7 @@ export default function Home() {
         </div>
         <div className="footer-links">
           <a href="#experiences">EXPERIENCIAS</a>
-          <a href="#bitacora">BITÁCORA</a>
+          <a href="/bitacora-sobre-mi">BITÁCORA</a>
         </div>
         <div className="footer-links">
           <a href="https://www.instagram.com/leyladelap/" target="_blank" rel="noreferrer">INSTAGRAM</a>
