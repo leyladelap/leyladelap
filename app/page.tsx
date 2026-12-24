@@ -203,7 +203,7 @@ export default function Home() {
 
       <section className="subscribe" aria-label="Suscripción a correos">
         <p className="section-kicker">CORREOS</p>
-        <h2>Te escribo de vez en cuando, sin ruido.</h2>
+        <h2>Te escribo de vez en cuando.</h2>
         <SubscribeForm lang="es" />
       </section>
 

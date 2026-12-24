@@ -135,7 +135,7 @@ export default function HomeEn() {
 
       <section className="subscribe" aria-label="Email subscription">
         <p className="section-kicker">LETTERS</p>
-        <h2>I write to you now and then, without noise.</h2>
+        <h2>I write to you now and then.</h2>
         <SubscribeForm lang="en" />
       </section>
 
