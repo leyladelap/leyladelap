@@ -71,12 +71,12 @@ export default function HomeEn() {
           <span className="casa-hero-doodle">the main one ♡</span>
           <p className="section-kicker">CASA INTERIOR · <span className="offer-label">ONLINE</span></p>
           <h3>Starting to meditate, accompanied.</h3>
-          <p>For a real transformation, not one-off sessions. A series of tools and techniques to find the present moment and reconnect with yourself, to lower the noise and slow the pace. Every plan is different for every person: it may include gentle Nadi Shodhana breathing and other pranayamas, free drawing on a blank page, journaling with honest questions with no right or wrong, sitting in silence and noticing, a slow body scan, watching the moon, nature, or a candle, writing what you cannot say, a letter to your inner child, or dancing with no steps.</p>
+          <p>Tools and techniques to find the present moment and reconnect with yourself. Lower the noise, slow the pace. Every plan is different, made for you.</p>
           <ul>
-            <li>Your <strong>personalized meditation plan</strong>, designed for where you are</li>
-            <li><strong>One weekly online accompaniment</strong> with me, 45 minutes, in English or Spanish</li>
-            <li><strong>WhatsApp follow-up</strong>, with questions and exercises between sessions</li>
-            <li><strong>Tracker for your practices</strong>, to see what is changing in you</li>
+            <li>Your <strong>personalized plan</strong></li>
+            <li><strong>One weekly accompaniment</strong> online, 45 min · EN/ES</li>
+            <li><strong>WhatsApp follow-up</strong></li>
+            <li><strong>Tracker for your practices</strong></li>
           </ul>
           <div className="casa-hero-prices"><span>3 months <strong>$450 USD</strong></span><span>6 months <strong>$800 USD</strong></span></div>
           <a className="casa-lead-cta" href="/en/casa-interior">I want to start →</a>

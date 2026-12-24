@@ -122,12 +122,12 @@ export default function Home() {
           <span className="casa-hero-doodle">el protagonista ♡</span>
           <p className="section-kicker">CASA INTERIOR · <span className="offer-label">ONLINE</span></p>
           <h3>Empezar a meditar, acompañada.</h3>
-          <p>Para una transformación real, no sesiones sueltas. Una serie de herramientas y técnicas para encontrar el momento presente y reconectar contigo, para bajar el ruido y bajar el ritmo. Cada plan es distinto según la persona: puede incluir respiración suave Nadi Shodhana y otros pranayamas, dibujo libre en hoja en blanco, journaling con preguntas honestas sin bien ni mal, sentarte en silencio y notar, escaneo corporal lento, observar la luna, la naturaleza o una vela, escribir lo que no puedes decir, una carta a tu niña o bailar sin pasos.</p>
+          <p>Herramientas y técnicas para encontrar el momento presente y reconectar contigo. Bajar el ruido, bajar el ritmo. Cada plan es distinto, hecho para ti.</p>
           <ul>
-            <li>Tu <strong>plan meditativo personalizado</strong>, diseñado para tu momento</li>
-            <li><strong>1 acompañamiento online semanal</strong> conmigo, 45 minutos, en español o English</li>
-            <li><strong>Seguimiento por WhatsApp</strong>, con preguntas y ejercicios entre sesiones</li>
-            <li><strong>Tracker de tus prácticas</strong>, para ver lo que va cambiando en ti</li>
+            <li>Tu <strong>plan personalizado</strong></li>
+            <li><strong>1 acompañamiento semanal</strong> online, 45 min · ES/EN</li>
+            <li><strong>Seguimiento por WhatsApp</strong></li>
+            <li><strong>Tracker de tus prácticas</strong></li>
           </ul>
           <div className="casa-hero-prices"><span>3 meses <strong>$450 USD</strong></span><span>6 meses <strong>$800 USD</strong></span></div>
           <a className="casa-lead-cta" href="/casa-interior">quiero empezar →</a>
