@@ -163,15 +163,10 @@ export default function Home() {
         <svg className="doodle-arrow collage-arrow" viewBox="0 0 220 60" aria-hidden="true"><path d="M4 48 Q 80 8 150 34 T 212 14 M196 10 L213 13 L205 29" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg>
       </section>
 
-      <section className="about-simple" aria-labelledby="about-title">
-        <img className="about-photo" src="https://lh3.googleusercontent.com/d/1Nz0aNuma3D7yeEx1QLBSV6HYe37jqAle=w900" alt="Leyla" loading="lazy" />
-        <div className="about-simple-copy">
-          <p className="section-kicker">BITÁCORA SOBRE MÍ</p>
-          <h2 id="about-title">Soy Leyla.</h2>
-          <p>Profesora de yoga y meditación. Acompaño con el cuerpo, la respiración y el sonido.</p>
-          <p className="about-hand">lo demás, poco a poco</p>
-          <a className="about-enter" href="/bitacora-sobre-mi">entrar a mi universo →</a>
-        </div>
+      <section className="about-door" aria-labelledby="about-title">
+        <p className="section-kicker">BITÁCORA SOBRE MÍ</p>
+        <h2 id="about-title" className="about-door-hand">mi historia, en fotos y pedazos de mi journal</h2>
+        <a className="about-enter" href="/bitacora-sobre-mi">entrar a mi universo →</a>
       </section>
 
       <section className="bitacora" id="bitacora" aria-labelledby="bitacora-title">
