@@ -19,7 +19,7 @@ const collage = [
   ["15Ea273Rk2GFtHTs1ZYSOcKtWkc_EnRHL","collage-i","back-mint","Maybe one day I will explain in words what it feels like to be at peace."],
 ];
 const offers = [
-  { title: "Sensory therapy", summary: "Sound bath · tea", label: "MÉRIDA", body: "In-person 1:1 session in Mérida. Sound bath, gentle stretches, and tea to truly rest. 90 minutes. Package of 4: $200 USD. Pay by PayPal, bank transfer, or cash.", price: "$55 USD", links: [{ label: "book", href: "https://cal.com/leyladelap" }] },
+  { title: "Sensory therapy", summary: "Sound bath · tea", label: "MÉRIDA", body: "In-person 1:1 session in Mérida. Sound bath, gentle stretches, and tea to truly rest. 90 minutes. Package of 4: $200 USD. Pay by PayPal, bank transfer, or cash.", price: "$55 USD", links: [{ label: "book", href: "https://cal.com/leyladelap/terapia-sensorial" }] },
   { title: "Guided meditations", summary: "To listen whenever you need them", label: "SPOTIFY · YOUTUBE", body: "Meditations and reflections to accompany you in audio, whenever you need them.", price: "", links: [{ label: "Listen on Spotify", href: "https://open.spotify.com/show/1IOIyOneCAObBoqus3eaj1" }, { label: "Watch on YouTube", href: "https://www.youtube.com/channel/UC4pfigR03OvVJLAVjJPQZSw" }] },
 ];
 export default function HomeEn() {

@@ -40,7 +40,7 @@ export default function CasaInteriorEn() {
       <div><h3>3 months</h3><p className="casa-price">$450 USD</p><p>Your personalized plan + 12 online accompaniments of 45 minutes + WhatsApp follow-up and tracker.</p></div>
       <div><h3>6 months</h3><p className="casa-price">$800 USD</p><p>Your personalized plan + 24 online accompaniments of 45 minutes + WhatsApp follow-up and tracker. The complete transformation.</p></div>
       <p>Payment by PayPal, bank transfer, or cash, in full or monthly.</p>
-      <a className="casa-cta reserve-btn" href="https://cal.com/leyladelap" target="_blank" rel="noreferrer">book →</a>
+      <a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior" target="_blank" rel="noreferrer">book →</a>
     </section>
     <section><h2>What people who were already here say ♡</h2>
       {reviews.map((r) => <blockquote key={r}>“{r}”</blockquote>)}
