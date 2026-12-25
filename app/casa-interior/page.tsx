@@ -14,33 +14,20 @@ export default function CasaInterior() {
     <span className="lang-toggle"><strong>ES</strong> | <a href="/en/casa-interior">EN</a></span>
     <p className="section-kicker">CASA INTERIOR · ACOMPAÑAMIENTO ONLINE</p>
     <h1>Empezar a meditar, con acompañamiento.</h1>
-    <span className="casa-doodle">habitarte, elegirte, construir. 𖦹</span><div className="casa-photos"><img src="https://lh3.googleusercontent.com/d/17KYotlIlBsGbZ68tpzo0twbgf0uda7Uf=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP=w800" alt="" /></div><p className="casa-intro">Un acompañamiento para ansiedad, estrés laboral, frustración, mente que no para y noches en que no duermes bien. Herramientas simples para relajarte y bajar el ritmo: respiración, dibujo libre, journaling con preguntas honestas, silencio, escaneo corporal, observar la luna o una vela, bailar sin pasos. Cada plan es distinto, según tu momento, para bajar el ruido y bajar el ritmo. Incluye tu plan personalizado, 1 acompañamiento semanal conmigo en vivo y seguimiento por WhatsApp.</p>
+    <span className="casa-doodle">habitarte, elegirte, construir. 𖦹</span><div className="casa-photos"><img src="https://lh3.googleusercontent.com/d/17KYotlIlBsGbZ68tpzo0twbgf0uda7Uf=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP=w800" alt="" /></div><p className="casa-intro">Un acompañamiento para ansiedad, estrés laboral, frustración, mente que no para y noches en que no duermes bien. Cada plan es distinto, según tu momento, para relajarte y bajar el ritmo. Incluye tu plan personalizado, 1 acompañamiento semanal conmigo en vivo y seguimiento por WhatsApp.</p>
     <section><h2>¿Qué puede ayudarte a atravesar?</h2>
       <p>Ansiedad, estrés laboral y mente que no para. Frustración cuando las cosas no salen como esperabas. No dormir bien, sentir mucho y no saber qué sigue. Buscar tu valor afuera, no saber poner límites, no escucharte.</p>
       <p>La meditación te da un espacio para respirar, observarte sin juicio y volver a ti, poco a poco.</p>
     </section>
-    <section><h2>Las herramientas</h2>
-      <p>Casa Interior usa respiración, meditación y ejercicios simples para relajarte, dormir mejor y bajar el ritmo. Cada plan es distinto según la persona y su momento. Algunas de las actividades que pueden tocarte:</p>
-      <ul>
-      <li><strong>Respiración:</strong> Nadi Shodhana suave y otros pranayamas, como Bhastrika, Bhramari (bee breathing) y Shanmukhi mudra.</li>
-      <li><strong>Dibujo libre</strong> en hoja en blanco, sin que quede bonito.</li>
-      <li><strong>Journaling con preguntas honestas</strong>, sin bien ni mal: ¿en qué momentos me distraigo de mí?, ¿cómo me hablo cuando nadie me escucha?</li>
-      <li><strong>Silencio:</strong> sentarte sin técnica y notar lo que aparece.</li>
-      <li><strong>Escaneo corporal lento</strong>, buscando la tensión que normalmente ignoras.</li>
-      <li><strong>Observar</strong> la luna, la naturaleza o una vela, con música de fondo elegida para ti.</li>
-      <li><strong>Escribir lo que no puedes decir</strong>, o una carta a tu niña.</li>
-      <li><strong>Bailar sin pasos</strong>, dejar que el cuerpo hable.</li>
-      </ul></section>
-    <section><h2>Tu plan mensual personalizado, explicado claro</h2>
-<p>Cada mes, Leyla arma tu plan según tus respuestas y tu momento: estrés laboral, ansiedad, frustración, duelo, dormir mal, límites o voz. Sale de un banco de 62 técnicas: respiración, yoga suave, escaneo corporal, journaling, dibujo, naturaleza, sonido y autocompasión.</p>
-<p><strong>Cada actividad viene explicada paso a paso:</strong> qué es, cómo hacerlo, cuántos minutos, qué puedes sentir y qué hacer si incomoda. Nada de quedarte sin entender.</p>
-<p>Lo sigues con tu <strong>tracker</strong>: marcas qué practicaste y cómo te sentiste. Y cada semana tienes <strong>1 acompañamiento online de 45 minutos con Leyla</strong> para revisar, ajustar tu plan y no caminarlo sin acompañamiento. Entre sesiones, seguimiento por WhatsApp.</p>
+    <section><h2>Tu plan mensual, escogido para ti</h2>
+<p>No recibes una lista igual para todas las personas. De un <strong>banco amplio de herramientas</strong>, Leyla escoge las que mejor encajan contigo según <strong>tus respuestas, tu momento, el tiempo real que tienes y lo que ya probaste</strong>.</p>
+<p>En tu plan mensual, cada actividad viene <strong>explicada paso a paso</strong>: qué hacer, cuántos minutos y qué hacer si incomoda. La sigues con tu <strong>tracker</strong>, marcas cómo te sentiste y en tu <strong>acompañamiento online semanal</strong> Leyla revisa contigo y ajusta el plan. Entre sesiones, seguimiento por WhatsApp.</p>
 <p>Esto acompaña tu proceso. No promete curar ansiedad, duelo o insomnio, y no sustituye terapia psicológica o médica.</p></section>
     <section><h2>Cómo funciona</h2><ol>
       <li><strong>Tu plan personalizado</strong>, distinto según tu momento, con las herramientas y técnicas que te toquen.</li><li><strong>1 acompañamiento online 1:1 de 45 minutos por semana</strong>, meditación y breathwork, en español o English.</li><li><strong>Seguimiento por WhatsApp</strong> entre sesiones, para que no lo camines sin acompañamiento.</li>
       <li><strong>Seguimiento real:</strong> preguntas y ejercicios entre sesiones para que lo vivas, no solo lo escuches.</li>
       <li><strong>Tracker de tus prácticas:</strong> llevas registro de lo que practicas, cómo te sientes y lo que va cambiando en ti.</li>
-      <li><strong>Herramientas tuyas:</strong> respiración, escritura y prácticas que puedes usar por tu cuenta, para siempre.</li>
+      <li><strong>Herramientas tuyas:</strong> prácticas escogidas para ti que puedes seguir usando por tu cuenta.</li>
     </ol></section>
     <section><h2>Para ti si…</h2><ul>
       <li>Sientes ansiedad, estrés laboral o frustración, y tu mente no para.</li><li>No duermes bien y quieres relajarte y bajar el ritmo.</li><li>Quieres empezar a meditar y sin acompañamiento no lo sostienes.</li>
