@@ -37,7 +37,7 @@ export default function Plan(){
  return <main className="casa-page">
   <a className="casa-back" href="/">← leyladelap.com</a>{" "}<span className="lang-toggle"><strong>ES</strong> | <a href="/en/plan">EN</a></span>
   <p className="section-kicker">GRATIS · PARA PRINCIPIANTES</p><h1>Tu plan meditativo de 7 días</h1>
-  <p className="casa-intro">Este es un primer espacio para ti. Para pausar… y que mires con honestidad dónde estás hoy.</p><p>Tu plan se arma según tus respuestas, de un banco de 62 técnicas. Cada actividad viene explicada paso a paso. No promete curar ansiedad, duelo o insomnio.</p>
+  <p className="casa-intro">Responde unas preguntas y te armo un plan de 7 días según cómo te sientes: estrés laboral, ansiedad, frustración, duelo o no dormir bien. Cada día viene explicado paso a paso, en 10 a 15 minutos.</p>
   <h2>¿Cuál es tu intención?</h2><Opts items={intentions} value={intention} set={setIntention}/>
   <h2>¿Qué momento estás viviendo?</h2><Opts items={moments} value={moment} set={setMoment}/>
   <h2>Obsérvate sin juicio</h2><p>Hoy, ¿cómo sientes cada una?</p>{areas.map(a=><div key={a}><p><strong>{a}</strong></p><Opts items={levels} value={scores[a]||""} set={v=>setScores({...scores,[a]:v})}/></div>)}

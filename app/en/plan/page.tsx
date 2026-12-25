@@ -37,7 +37,7 @@ export default function Plan(){
  return <main className="casa-page">
   <a className="casa-back" href="/en">← leyladelap.com</a>{" "}<span className="lang-toggle"><a href="/plan">ES</a> | <strong>EN</strong></span>
   <p className="section-kicker">FREE · FOR BEGINNERS</p><h1>Your 7-day meditation plan</h1>
-  <p className="casa-intro">This is a first space for you. To pause… and honestly see where you are today.</p><p>Your plan is built from your answers, from a bank of 62 techniques. Each activity is explained step by step. It does not promise to cure anxiety, grief, or insomnia.</p>
+  <p className="casa-intro">Answer a few questions and I will build you a 7-day plan based on how you feel: work stress, anxiety, frustration, grief, or not sleeping well. Each day is explained step by step, in 10 to 15 minutes.</p>
   <h2>What is your intention?</h2><Opts items={intentions} value={intention} set={setIntention}/>
   <h2>What are you living right now?</h2><Opts items={moments} value={moment} set={setMoment}/>
   <h2>Observe yourself without judgment</h2><p>Today, how does each feel?</p>{areas.map(a=><div key={a}><p><strong>{a}</strong></p><Opts items={levels} value={scores[a]||""} set={v=>setScores({...scores,[a]:v})}/></div>)}
