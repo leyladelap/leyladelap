@@ -44,9 +44,9 @@ export default function HomeEn() {
         <div className="casa-lead-copy">
           <span className="casa-doodle">lower the noise, slow the pace 𖦹</span>
           <p className="section-kicker">CASA INTERIOR · ONLINE ACCOMPANIMENT</p>
-          <h2>Starting to meditate, <em>accompanied.</em></h2>
+          <h2>Starting to meditate, <em>with accompaniment.</em></h2>
           <svg className="doodle-wave" viewBox="0 0 220 18" aria-hidden="true"><path d="M3 10 Q 22 2 42 10 T 82 10 T 122 10 T 162 10 T 217 9" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg>
-          <p>For women who feel anxiety, frustration, or a lot of noise inside, and want to learn to meditate accompanied, at their own pace.</p>
+          <p>For people with a lot of work, anxiety or frustration, who want to relax, slow down, and learn to meditate with accompaniment, at their own pace.</p>
           <p>Tools and techniques to find the present moment and reconnect with yourself. Every plan is different, made for you.</p>
           <p className="casa-lead-detail">Personalized plan + weekly accompaniment 45 min + WhatsApp · EN/ES<br/>3 months $450 USD · 6 months $800 USD</p>
           <a className="casa-lead-cta" href="/en/casa-interior">I want to start →</a>
@@ -85,7 +85,7 @@ export default function HomeEn() {
         <article className="casa-hero">
           <span className="casa-hero-doodle">the main one ♡</span>
           <p className="section-kicker">CASA INTERIOR · <span className="offer-label">ONLINE</span></p>
-          <h3>Starting to meditate, accompanied.</h3>
+          <h3>Starting to meditate, with accompaniment.</h3>
           <p>Tools and techniques to find the present moment and reconnect with yourself. Lower the noise, slow the pace. Every plan is different, made for you.</p>
           <ul>
             <li>Your <strong>personalized plan</strong></li>

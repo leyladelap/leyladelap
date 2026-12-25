@@ -13,7 +13,7 @@ export default function CasaInteriorEn() {
     <a className="casa-back" href="/en">← leyladelap.com</a>{" "}
     <span className="lang-toggle"><a href="/casa-interior">ES</a> | <strong>EN</strong></span>
     <p className="section-kicker">CASA INTERIOR · ONLINE ACCOMPANIMENT</p>
-    <h1>Starting to meditate, accompanied.</h1>
+    <h1>Starting to meditate, with accompaniment.</h1>
     <span className="casa-doodle">embodiment, choose yourself, build. 𖦹</span><div className="casa-photos"><img src="https://lh3.googleusercontent.com/d/17KYotlIlBsGbZ68tpzo0twbgf0uda7Uf=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP=w800" alt="" /></div><p className="casa-intro">A series of tools and techniques to find the present moment and reconnect with yourself: breathing, free drawing, journaling with honest questions, silence, body scan, watching the moon or a candle, dancing with no steps. Every plan is different, made for where you are, to lower the noise and slow the pace. It includes your personalized plan, one weekly live accompaniment with me, and WhatsApp follow-up.</p>
     <section><h2>What can it help you move through?</h2>
       <p>Anxiety and a mind that won't stop. Frustration when things don't turn out as you expected. Days of change, of feeling a lot and not knowing what comes next. Looking for your worth outside yourself, not knowing how to set boundaries, not listening to yourself.</p>

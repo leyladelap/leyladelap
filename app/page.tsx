@@ -5,11 +5,11 @@ import SubscribeForm from "@/components/SubscribeForm";
 import { logoLeyla } from "./logo-leyla";
 
 const audienceSignals = [
-  "Sientes ansiedad, tu mente no para y quieres meditar, pero sola no lo sostienes.",
+  "Sientes ansiedad, tu mente no para y quieres meditar, pero sin acompañamiento no lo sostienes.",
   "Te frustras cuando las cosas no salen como esperabas.",
   "Estás en un momento de cambio, sientes mucho y no sabes qué sigue.",
   "Quieres encontrar tu valor dentro de ti, y dejar de buscarlo afuera.",
-  "Estás aprendiendo a poner límites y quieres sostener esa transformación acompañada.",
+  "Estás aprendiendo a poner límites y quieres sostener esa transformación con acompañamiento.",
   "Quieres encontrar tu voz y empezar a escucharte de verdad.",
 ];
 
@@ -81,9 +81,9 @@ export default function Home() {
         <div className="casa-lead-copy">
           <span className="casa-doodle">bajar el ruido, bajar el ritmo 𖦹</span>
           <p className="section-kicker">CASA INTERIOR · ACOMPAÑAMIENTO ONLINE</p>
-          <h2>Empezar a meditar, <em>acompañada.</em></h2>
+          <h2>Empezar a meditar, <em>con acompañamiento.</em></h2>
           <svg className="doodle-wave" viewBox="0 0 220 18" aria-hidden="true"><path d="M3 10 Q 22 2 42 10 T 82 10 T 122 10 T 162 10 T 217 9" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg>
-          <p>Para mujeres que sienten ansiedad, frustración o mucho ruido por dentro, y quieren aprender a meditar acompañadas, a su ritmo.</p>
+          <p>Para personas con mucho trabajo, ansiedad o frustración, que quieren relajarse, bajar el ritmo y aprender a meditar con acompañamiento, a su ritmo.</p>
           <p>Herramientas y técnicas para encontrar el momento presente y reconectar contigo. Cada plan es distinto, hecho para ti.</p>
           <p className="casa-lead-detail">Plan personalizado + acompañamiento semanal 45 min + WhatsApp · ES/EN<br/>3 meses $450 USD · 6 meses $800 USD</p>
           <a className="casa-lead-cta" href="/casa-interior">quiero empezar →</a>
@@ -125,7 +125,7 @@ export default function Home() {
         <article className="casa-hero">
           <span className="casa-hero-doodle">el protagonista ♡</span>
           <p className="section-kicker">CASA INTERIOR · <span className="offer-label">ONLINE</span></p>
-          <h3>Empezar a meditar, acompañada.</h3>
+          <h3>Empezar a meditar, con acompañamiento.</h3>
           <p>Herramientas y técnicas para encontrar el momento presente y reconectar contigo. Bajar el ruido, bajar el ritmo. Cada plan es distinto, hecho para ti.</p>
           <ul>
             <li>Tu <strong>plan personalizado</strong></li>

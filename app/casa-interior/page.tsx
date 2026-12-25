@@ -13,7 +13,7 @@ export default function CasaInterior() {
     <a className="casa-back" href="/">← leyladelap.com</a>{" "}
     <span className="lang-toggle"><strong>ES</strong> | <a href="/en/casa-interior">EN</a></span>
     <p className="section-kicker">CASA INTERIOR · ACOMPAÑAMIENTO ONLINE</p>
-    <h1>Empezar a meditar, acompañada.</h1>
+    <h1>Empezar a meditar, con acompañamiento.</h1>
     <span className="casa-doodle">habitarte, elegirte, construir. 𖦹</span><div className="casa-photos"><img src="https://lh3.googleusercontent.com/d/17KYotlIlBsGbZ68tpzo0twbgf0uda7Uf=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP=w800" alt="" /></div><p className="casa-intro">Una serie de herramientas y técnicas para encontrar el momento presente y reconectar contigo: respiración, dibujo libre, journaling con preguntas honestas, silencio, escaneo corporal, observar la luna o una vela, bailar sin pasos. Cada plan es distinto, según tu momento, para bajar el ruido y bajar el ritmo. Incluye tu plan personalizado, 1 acompañamiento semanal conmigo en vivo y seguimiento por WhatsApp.</p>
     <section><h2>¿Qué puede ayudarte a atravesar?</h2>
       <p>Ansiedad y mente que no para. Frustración cuando las cosas no salen como esperabas. Días de cambio, de sentir mucho y no saber qué sigue. Buscar tu valor afuera, no saber poner límites, no escucharte.</p>
@@ -38,7 +38,7 @@ export default function CasaInterior() {
       <li><strong>Herramientas tuyas:</strong> respiración, escritura y prácticas que puedes usar por tu cuenta, para siempre.</li>
     </ol></section>
     <section><h2>Para ti si…</h2><ul>
-      <li>Sientes mucho y tu mente no para.</li><li>Quieres empezar a meditar y sola no lo sostienes.</li>
+      <li>Sientes mucho y tu mente no para.</li><li>Quieres empezar a meditar y sin acompañamiento no lo sostienes.</li>
       <li>Estás en un momento de cambio y quieres acompañamiento, no solo información.</li></ul></section>
     <section className="casa-prices"><h2>Elige tu proceso</h2>
       <div><h3>3 meses</h3><p className="casa-price">$450 USD</p><p>Tu plan personalizado + 12 acompañamientos online de 45 minutos + seguimiento por WhatsApp y tracker.</p><a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior-3-meses" target="_blank" rel="noreferrer">reservar →</a></div>
