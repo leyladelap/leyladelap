@@ -31,6 +31,11 @@ export default function CasaInterior() {
       <li><strong>Escribir lo que no puedes decir</strong>, o una carta a tu niña.</li>
       <li><strong>Bailar sin pasos</strong>, dejar que el cuerpo hable.</li>
       </ul></section>
+    <section><h2>Tu plan mensual personalizado, explicado claro</h2>
+<p>Cada mes, Leyla arma tu plan según tus respuestas y tu momento: estrés laboral, ansiedad, frustración, duelo, dormir mal, límites o voz. Sale de un banco de 62 técnicas: respiración, yoga suave, escaneo corporal, journaling, dibujo, naturaleza, sonido y autocompasión.</p>
+<p><strong>Cada actividad viene explicada paso a paso:</strong> qué es, cómo hacerlo, cuántos minutos, qué puedes sentir y qué hacer si incomoda. Nada de quedarte sin entender.</p>
+<p>Lo sigues con tu <strong>tracker</strong>: marcas qué practicaste y cómo te sentiste. Y cada semana tienes <strong>1 acompañamiento online de 45 minutos con Leyla</strong> para revisar, ajustar tu plan y no caminarlo sin acompañamiento. Entre sesiones, seguimiento por WhatsApp.</p>
+<p>Esto acompaña tu proceso. No promete curar ansiedad, duelo o insomnio, y no sustituye terapia psicológica o médica.</p></section>
     <section><h2>Cómo funciona</h2><ol>
       <li><strong>Tu plan personalizado</strong>, distinto según tu momento, con las herramientas y técnicas que te toquen.</li><li><strong>1 acompañamiento online 1:1 de 45 minutos por semana</strong>, meditación y breathwork, en español o English.</li><li><strong>Seguimiento por WhatsApp</strong> entre sesiones, para que no lo camines sin acompañamiento.</li>
       <li><strong>Seguimiento real:</strong> preguntas y ejercicios entre sesiones para que lo vivas, no solo lo escuches.</li>

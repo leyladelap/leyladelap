@@ -31,6 +31,11 @@ export default function CasaInteriorEn() {
       <li><strong>Writing what you cannot say</strong>, or a letter to your inner child.</li>
       <li><strong>Dancing with no steps</strong>, letting your body speak.</li>
       </ul></section>
+    <section><h2>Your personalized monthly plan, explained clearly</h2>
+<p>Each month, Leyla builds your plan from your answers and your moment: work stress, anxiety, frustration, grief, poor sleep, boundaries, or voice. It comes from a bank of 62 techniques: breathing, gentle yoga, body scan, journaling, drawing, nature, sound, and self-compassion.</p>
+<p><strong>Each activity is explained step by step:</strong> what it is, how to do it, how many minutes, what you may feel, and what to do if it feels uncomfortable. You will not be left not understanding.</p>
+<p>You follow it with your <strong>tracker</strong>: mark what you practiced and how you felt. Each week you have <strong>1 online accompaniment of 45 minutes with Leyla</strong> to review, adjust your plan, and not walk it alone. Between sessions, WhatsApp follow-up.</p>
+<p>This accompanies your process. It does not promise to cure anxiety, grief, or insomnia, and does not replace psychological or medical therapy.</p></section>
     <section><h2>How it works</h2><ol>
       <li><strong>Your personalized meditation plan</strong>, designed for where you are, with questions and exercises.</li><li><strong>One 45-minute 1:1 online accompaniment per week</strong>, meditation and breathwork, in English or Spanish.</li><li><strong>WhatsApp follow-up</strong> between sessions, so you do not walk it alone.</li>
       <li><strong>Real follow-up:</strong> questions and exercises between sessions, so you live it, not only listen to it.</li>
