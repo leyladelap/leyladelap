@@ -5,11 +5,11 @@ import SubscribeForm from "@/components/SubscribeForm";
 import { logoLeyla } from "./logo-leyla";
 
 const audienceSignals = [
-  "Sientes ansiedad, tu mente no para y quieres meditar, pero sin acompañamiento no lo sostienes.",
+  "Sientes ansiedad o estrés laboral, tu mente no para y quieres meditar, pero sin acompañamiento no lo sostienes.",
   "Te frustras cuando las cosas no salen como esperabas.",
-  "Estás en un momento de cambio, sientes mucho y no sabes qué sigue.",
+  "No duermes bien, sientes mucho y quieres relajarte y bajar el ritmo.",
   "Quieres encontrar tu valor dentro de ti, y dejar de buscarlo afuera.",
-  "Estás aprendiendo a poner límites y quieres sostener esa transformación con acompañamiento.",
+  "Quieres aprender a poner límites sin sentir culpa, con acompañamiento.",
   "Quieres encontrar tu voz y empezar a escucharte de verdad.",
 ];
 
@@ -27,7 +27,7 @@ const offers = [
     title: "Terapia sensorial",
     summary: "Baño de sonido · tecito",
     label: "MÉRIDA",
-    body: "Sesión presencial 1:1 en Mérida. Baño de sonido, estiramientos suaves y tecito para descansar de verdad. 90 minutos. Paquete de 4: $200 USD. Pago por PayPal, transferencia o efectivo.",
+    body: "Sesión presencial 1:1 en Mérida para estrés laboral, ansiedad y mente que no para. Baño de sonido, estiramientos suaves y tecito para relajarte y descansar de verdad. 90 minutos. Paquete de 4: $200 USD. Pago por PayPal, transferencia o efectivo.",
     price: "$55 USD",
     links: [{ label: "reservar", href: "https://cal.com/leyladelap/terapia-sensorial" }],
   },
@@ -84,7 +84,7 @@ export default function Home() {
           <h2>Empezar a meditar, <em>con acompañamiento.</em></h2>
           <svg className="doodle-wave" viewBox="0 0 220 18" aria-hidden="true"><path d="M3 10 Q 22 2 42 10 T 82 10 T 122 10 T 162 10 T 217 9" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg>
           <p>Para personas con estrés laboral, ansiedad o frustración, que quieren relajarse, bajar el ritmo y aprender a meditar con acompañamiento, a su ritmo.</p>
-          <p>Herramientas y técnicas para encontrar el momento presente y reconectar contigo. Cada plan es distinto, hecho para ti.</p>
+          <p>Respiración, meditación y ejercicios simples para bajar la ansiedad, dormir mejor y relajarte. Cada plan es distinto, hecho para ti.</p>
           <p className="casa-lead-detail">Plan personalizado + acompañamiento semanal 45 min + WhatsApp · ES/EN<br/>3 meses $450 USD · 6 meses $800 USD</p>
           <a className="casa-lead-cta" href="/casa-interior">quiero empezar →</a>
         </div>
@@ -126,7 +126,7 @@ export default function Home() {
           <span className="casa-hero-doodle">el protagonista ♡</span>
           <p className="section-kicker">CASA INTERIOR · <span className="offer-label">ONLINE</span></p>
           <h3>Empezar a meditar, con acompañamiento.</h3>
-          <p>Herramientas y técnicas para encontrar el momento presente y reconectar contigo. Bajar el ruido, bajar el ritmo. Cada plan es distinto, hecho para ti.</p>
+          <p>Para estrés laboral, ansiedad, frustración y noches en que no duermes bien. Bajar el ruido, bajar el ritmo. Cada plan es distinto, hecho para ti.</p>
           <ul>
             <li>Tu <strong>plan personalizado</strong></li>
             <li><strong>1 acompañamiento semanal</strong> online, 45 min · ES/EN</li>

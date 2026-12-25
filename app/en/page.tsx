@@ -19,7 +19,7 @@ const collage = [
   ["15Ea273Rk2GFtHTs1ZYSOcKtWkc_EnRHL","collage-i","back-mint","Maybe one day I will explain in words what it feels like to be at peace."],
 ];
 const offers = [
-  { title: "Sensory therapy", summary: "Sound bath · tea", label: "MÉRIDA", body: "In-person 1:1 session in Mérida. Sound bath, gentle stretches, and tea to truly rest. 90 minutes. Package of 4: $200 USD. Pay by PayPal, bank transfer, or cash.", price: "$55 USD", links: [{ label: "book", href: "https://cal.com/leyladelap/terapia-sensorial" }] },
+  { title: "Sensory therapy", summary: "Sound bath · tea", label: "MÉRIDA", body: "In-person 1:1 session in Mérida for work stress, anxiety, and a mind that won't stop. Sound bath, gentle stretches, and tea to relax and truly rest. 90 minutes. Package of 4: $200 USD. Pay by PayPal, bank transfer, or cash.", price: "$55 USD", links: [{ label: "book", href: "https://cal.com/leyladelap/terapia-sensorial" }] },
   { title: "Guided meditations", summary: "To listen whenever you need them", label: "SPOTIFY · YOUTUBE", body: "Meditations and reflections to accompany you in audio, whenever you need them.", price: "", links: [{ label: "Listen on Spotify", href: "https://open.spotify.com/show/1IOIyOneCAObBoqus3eaj1" }, { label: "Watch on YouTube", href: "https://www.youtube.com/channel/UC4pfigR03OvVJLAVjJPQZSw" }] },
 ];
 export default function HomeEn() {
@@ -47,7 +47,7 @@ export default function HomeEn() {
           <h2>Starting to meditate, <em>with accompaniment.</em></h2>
           <svg className="doodle-wave" viewBox="0 0 220 18" aria-hidden="true"><path d="M3 10 Q 22 2 42 10 T 82 10 T 122 10 T 162 10 T 217 9" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg>
           <p>For people with work stress, anxiety or frustration, who want to relax, slow down, and learn to meditate with accompaniment, at their own pace.</p>
-          <p>Tools and techniques to find the present moment and reconnect with yourself. Every plan is different, made for you.</p>
+          <p>Breathing, meditation, and simple exercises to lower anxiety, sleep better, and relax. Every plan is different, made for you.</p>
           <p className="casa-lead-detail">Personalized plan + weekly accompaniment 45 min + WhatsApp · EN/ES<br/>3 months $450 USD · 6 months $800 USD</p>
           <a className="casa-lead-cta" href="/en/casa-interior">I want to start →</a>
         </div>
@@ -70,7 +70,7 @@ export default function HomeEn() {
           <p className="quiet-sub">A space to feel, without having to understand it all.</p><svg className="doodle-wave" viewBox="0 0 220 18" aria-hidden="true"><path d="M3 10 Q 22 2 42 10 T 82 10 T 122 10 T 162 10 T 217 9" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg>
         </div>
         <div className="signal-list">
-          {["You feel anxiety, your mind won't stop, and you want to meditate, but on your own you don't keep it up.", "You get frustrated when things don't turn out as you expected.", "You are in a moment of change, you feel a lot, and you don't know what comes next.", "You want to find your worth within yourself, and stop looking for it outside.", "You are learning to set boundaries and want support to sustain that transformation.", "You want to find your voice and start truly listening to yourself."].map((signal, index) => (
+          {["You feel anxiety or work stress, your mind won't stop, and you want to meditate, but on your own you don't keep it up.", "You get frustrated when things don't turn out as you expected.", "You do not sleep well, you feel a lot, and you want to relax and slow down.", "You want to find your worth within yourself, and stop looking for it outside.", "You want to learn to set boundaries without guilt, with accompaniment.", "You want to find your voice and start truly listening to yourself."].map((signal, index) => (
             <article className="signal-row" key={signal}><span>0{index + 1}</span><p>{signal}</p></article>
           ))}
         </div>
@@ -86,7 +86,7 @@ export default function HomeEn() {
           <span className="casa-hero-doodle">the main one ♡</span>
           <p className="section-kicker">CASA INTERIOR · <span className="offer-label">ONLINE</span></p>
           <h3>Starting to meditate, with accompaniment.</h3>
-          <p>Tools and techniques to find the present moment and reconnect with yourself. Lower the noise, slow the pace. Every plan is different, made for you.</p>
+          <p>For work stress, anxiety, frustration, and nights when you do not sleep well. Lower the noise, slow the pace. Every plan is different, made for you.</p>
           <ul>
             <li>Your <strong>personalized plan</strong></li>
             <li><strong>One weekly accompaniment</strong> online, 45 min · EN/ES</li>
