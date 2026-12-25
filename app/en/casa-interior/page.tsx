@@ -32,14 +32,14 @@ export default function CasaInteriorEn() {
     <section><h2>For you if…</h2><ul>
       <li>You feel anxiety, work stress, or frustration, and your mind will not stop.</li><li>You do not sleep well and want to relax and slow down.</li><li>You want to start meditating and cannot sustain it on your own.</li>
       <li>You are in a moment of change and want accompaniment, not only information.</li></ul></section>
-    <section className="casa-prices"><h2>Choose your process</h2>
-      <div><h3>3 months</h3><p className="casa-price">$450 USD</p><p>Your personalized plan + 12 online accompaniments of 45 minutes + WhatsApp follow-up and tracker.</p><a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior-3-meses" target="_blank" rel="noreferrer">book →</a></div>
-      <div><h3>6 months</h3><p className="casa-price">$800 USD</p><p>Your personalized plan + 24 online accompaniments of 45 minutes + WhatsApp follow-up and tracker. The complete process, with time to sustain it.</p><a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior-6-meses" target="_blank" rel="noreferrer">book →</a></div>
-      <p>Payment by PayPal, bank transfer, or cash, in full or monthly.</p>
-    </section>
     <section><h2>What people who were already here say ♡</h2>
       {reviews.map((r) => <blockquote key={r}>“{r}”</blockquote>)}
       <p><a href="https://www.instagram.com/p/Dc9NnGEiVHc/">See the reviews on my Instagram →</a></p>
+    </section>
+    <section className="casa-prices"><h2>Choose your process</h2>
+      <div><h3>3 months</h3><p className="casa-price">$450 USD</p><p>Your personalized plan + 12 online accompaniments of 45 minutes + WhatsApp follow-up and tracker. <strong>$450 USD in full or monthly.</strong></p><a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior-3-meses" target="_blank" rel="noreferrer">book →</a></div>
+      <div><h3>6 months</h3><p className="casa-price">$800 USD</p><p>Your personalized plan + 24 online accompaniments of 45 minutes + WhatsApp follow-up and tracker. The complete process, with time to sustain it.</p><a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior-6-meses" target="_blank" rel="noreferrer">book →</a></div>
+      <p><strong>Payment by PayPal, bank transfer or cash, in full or monthly.</strong></p><p><a className="casa-cta" href="mailto:universe@leyladelap.com?subject=I%20want%20Casa%20Interior&body=Hi%20Leyla%2C%20I%20want%20Casa%20Interior.">message me: I want Casa Interior →</a></p>
     </section>
     <section className="casa-plan"><h2>Prefer to go at your own pace?</h2>
       <p><strong>Your free meditation plan — free.</strong> Answer a few questions and build your 7-day plan, with 10 to 15 minute daily practices for beginners and a tracker to record how you feel.</p>

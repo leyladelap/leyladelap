@@ -32,14 +32,14 @@ export default function CasaInterior() {
     <section><h2>Para ti si…</h2><ul>
       <li>Sientes ansiedad, estrés laboral o frustración, y tu mente no para.</li><li>No duermes bien y quieres relajarte y bajar el ritmo.</li><li>Quieres empezar a meditar y sin acompañamiento no lo sostienes.</li>
       <li>Estás en un momento de cambio y quieres acompañamiento, no solo información.</li></ul></section>
-    <section className="casa-prices"><h2>Elige tu proceso</h2>
-      <div><h3>3 meses</h3><p className="casa-price">$450 USD</p><p>Tu plan personalizado + 12 acompañamientos online de 45 minutos + seguimiento por WhatsApp y tracker.</p><a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior-3-meses" target="_blank" rel="noreferrer">reservar →</a></div>
-      <div><h3>6 meses</h3><p className="casa-price">$800 USD</p><p>Tu plan personalizado + 24 acompañamientos online de 45 minutos + seguimiento por WhatsApp y tracker. El proceso completo, con tiempo para sostenerlo.</p><a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior-6-meses" target="_blank" rel="noreferrer">reservar →</a></div>
-      <p>Pago por PayPal, transferencia o efectivo, completo o a meses.</p>
-    </section>
     <section><h2>Lo que dicen quienes ya estuvieron ♡</h2>
       {reviews.map((r) => <blockquote key={r}>“{r}”</blockquote>)}
       <p><a href="https://www.instagram.com/p/Dc9NnGEiVHc/">Ver las reviews en mi Instagram →</a></p>
+    </section>
+    <section className="casa-prices"><h2>Elige tu proceso</h2>
+      <div><h3>3 meses</h3><p className="casa-price">$450 USD</p><p>Tu plan personalizado + 12 acompañamientos online de 45 minutos + seguimiento por WhatsApp y tracker. <strong>$450 USD completo o a meses.</strong></p><a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior-3-meses" target="_blank" rel="noreferrer">reservar →</a></div>
+      <div><h3>6 meses</h3><p className="casa-price">$800 USD</p><p>Tu plan personalizado + 24 acompañamientos online de 45 minutos + seguimiento por WhatsApp y tracker. El proceso completo, con tiempo para sostenerlo.</p><a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior-6-meses" target="_blank" rel="noreferrer">reservar →</a></div>
+      <p><strong>Pago por PayPal, transferencia o efectivo, completo o a meses.</strong></p><p><a className="casa-cta" href="mailto:universe@leyladelap.com?subject=Quiero%20Casa%20Interior&body=Hola%20Leyla%2C%20quiero%20Casa%20Interior.">escríbeme: quiero Casa Interior →</a></p>
     </section>
     <section className="casa-plan"><h2>¿Prefieres ir a tu ritmo?</h2>
       <p><strong>Tu plan meditativo gratis — gratis.</strong> Respondes unas preguntas y te armas tu plan de 7 días, con prácticas de 10 a 15 minutos al día para principiantes y tracker para registrar cómo te vas sintiendo.</p>
