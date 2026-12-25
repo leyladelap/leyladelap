@@ -5,11 +5,12 @@ import SubscribeForm from "@/components/SubscribeForm";
 import { logoLeyla } from "./logo-leyla";
 
 const audienceSignals = [
-  "Sientes ansiedad o estrés laboral, tu mente no para y quieres meditar, pero sin acompañamiento no lo sostienes.",
-  "Te frustras cuando las cosas no salen como esperabas.",
-  "No duermes bien, sientes mucho y quieres relajarte y bajar el ritmo.",
+  "Tienes estrés laboral, no duermes bien y quieres relajarte.",
+  "Quieres meditar, pero sin acompañamiento no lo sostienes.",
+  "Estás atravesando un duelo y necesitas respirar, sentir sin tener que explicarlo todo y volver a ti poco a poco.",
+  "Sientes frustración cuando las cosas no salen como esperabas.",
   "Quieres encontrar tu valor dentro de ti, y dejar de buscarlo afuera.",
-  "Quieres aprender a poner límites sin sentir culpa, con acompañamiento.",
+  "Estás aprendiendo a poner límites sin culpa.",
   "Quieres encontrar tu voz y empezar a escucharte de verdad.",
 ];
 
