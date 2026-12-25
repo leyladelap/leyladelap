@@ -50,7 +50,7 @@ export default function HomeEn() {
           <p>For people with work stress, anxiety or frustration, who want to relax, slow down, and learn to meditate with accompaniment, at their own pace.</p>
           <p>Breathing, meditation, and simple exercises to lower anxiety, sleep better, and relax. Every plan is different, made for you.</p>
           <p className="casa-lead-detail">Personalized plan + weekly accompaniment 45 min + WhatsApp · EN/ES<br/>3 months $450 USD · 6 months $800 USD</p>
-          <a className="casa-lead-cta" href="/en/casa-interior">I want to start →</a>
+          <img className="casa-photo-main casa-lead-photo" src="https://lh3.googleusercontent.com/d/1tGYEJ9Cr7NPqCXu_OBr7ykbmsE8OiB6O=w1000" alt="Leyla de la Peña smiling" /><span className="casa-doodle casa-hola">hi, I am Leyla ~</span><div className="casa-hero-btns"><a className="btn-primary" href="/en/casa-interior">I WANT TO START →</a><a className="btn-ghost" href="/en/plan">FREE PLAN</a></div>
         </div>
       </section>
 
@@ -149,6 +149,6 @@ export default function HomeEn() {
         </div>
         <p className="legal">This space accompanies personal exploration processes and does not replace medical or psychological care.</p>
       </footer>
-    </main>
+    <a className="sticky-plan" href="/en/plan">free 7-day plan →</a></main>
   );
 }

@@ -14,7 +14,7 @@ export default function CasaInteriorEn() {
     <span className="lang-toggle"><a href="/casa-interior">ES</a> | <strong>EN</strong></span>
     <p className="section-kicker">CASA INTERIOR · ONLINE ACCOMPANIMENT</p>
     <h1>Starting to meditate, with accompaniment.</h1>
-    <span className="casa-doodle">embodiment, choose yourself, build. 𖦹</span><div className="casa-photos"><img src="https://lh3.googleusercontent.com/d/17KYotlIlBsGbZ68tpzo0twbgf0uda7Uf=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP=w800" alt="" /></div><p className="casa-intro">Accompaniment for anxiety, work stress, frustration, grief, a mind that won't stop, and nights when you do not sleep well. Every plan is different, made for where you are, to help you relax and slow down. It includes your personalized plan, one weekly live accompaniment with me, and WhatsApp follow-up.</p>
+    <span className="casa-doodle">embodiment, choose yourself, build. 𖦹</span><div className="casa-hero-organic"><span className="casa-star" aria-hidden="true">☆</span><img className="casa-photo-main" src="https://lh3.googleusercontent.com/d/1tGYEJ9Cr7NPqCXu_OBr7ykbmsE8OiB6O=w1000" alt="Leyla de la Peña smiling" /><span className="casa-doodle casa-hola">hi, I am Leyla ~</span><div className="casa-hero-btns"><a className="btn-primary" href="#prices">I WANT TO START →</a><a className="btn-ghost" href="/en/plan">FREE PLAN</a></div></div><p className="casa-intro">Accompaniment for anxiety, work stress, frustration, grief, a mind that won't stop, and nights when you do not sleep well. Every plan is different, made for where you are, to help you relax and slow down. It includes your personalized plan, one weekly live accompaniment with me, and WhatsApp follow-up.</p>
     <section><h2>What can it help you move through?</h2>
       <p>Anxiety, work stress, and a mind that won't stop. Grief, when you need to breathe, feel without having to explain it all, and come back to yourself little by little. Frustration when things don't turn out as you expected. Not sleeping well, feeling a lot, and not knowing what comes next. Looking for your worth outside yourself, not knowing how to set boundaries, not listening to yourself.</p>
       <p>Meditation gives you a space to breathe, observe yourself without judgment, and come back to yourself, little by little.</p>
@@ -32,19 +32,19 @@ export default function CasaInteriorEn() {
     <section><h2>For you if…</h2><ul>
       <li>You feel anxiety, work stress, or frustration, and your mind will not stop.</li><li>You do not sleep well and want to relax and slow down.</li><li>You want to start meditating and cannot sustain it on your own.</li>
       <li>You are going through grief and need company while you go through it.</li><li>You are in a moment of change and want accompaniment, not only information.</li></ul></section>
-    <section><h2>What people who were already here say ♡</h2>
+    <div className="casa-bn-review"><img className="casa-photo-bn" src="https://lh3.googleusercontent.com/d/1BOR2BYEs7S6nARHJw0HKoSsHLbj9TSp4=w1000" alt="Leyla de la Peña in calm" /><blockquote>“I love the accompaniment because you give the tools so I can use them on my own.”</blockquote></div><section><h2>What people who were already here say ♡</h2>
       {reviews.map((r) => <blockquote key={r}>“{r}”</blockquote>)}
       <p><a href="https://www.instagram.com/p/Dc9NnGEiVHc/">See the reviews on my Instagram →</a></p>
     </section>
-    <section className="casa-prices"><h2>Choose your process</h2>
+    <section className="casa-prices" id="prices"><h2>Choose your process</h2>
       <div><h3>3 months</h3><p className="casa-price">$450 USD</p><p>Your personalized plan + 12 online accompaniments of 45 minutes + WhatsApp follow-up and tracker. <strong>$450 USD in full or monthly.</strong></p><a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior-3-meses" target="_blank" rel="noreferrer">book →</a></div>
       <div><h3>6 months</h3><p className="casa-price">$800 USD</p><p>Your personalized plan + 24 online accompaniments of 45 minutes + WhatsApp follow-up and tracker. The complete process, with time to sustain it.</p><a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior-6-meses" target="_blank" rel="noreferrer">book →</a></div>
-      <p><strong>Payment by PayPal, bank transfer or cash, in full or monthly.</strong></p><p><a className="casa-cta" href="mailto:universe@leyladelap.com?subject=I%20want%20Casa%20Interior&body=Hi%20Leyla%2C%20I%20want%20Casa%20Interior.">message me: I want Casa Interior →</a></p>
+      <p><strong>Payment by PayPal, bank transfer or cash, in full or monthly.</strong></p><p className="write-me"><img className="write-me-photo" src="https://lh3.googleusercontent.com/d/1tGYEJ9Cr7NPqCXu_OBr7ykbmsE8OiB6O=w1000" alt="Leyla" /><a className="casa-cta" href="mailto:universe@leyladelap.com?subject=I%20want%20Casa%20Interior&body=Hi%20Leyla%2C%20I%20want%20Casa%20Interior.">message me: I want Casa Interior →</a></p>
     </section>
     <section className="casa-plan"><h2>Prefer to go at your own pace?</h2>
       <p><strong>Your free meditation plan — free.</strong> Answer a few questions and build your 7-day plan, with 10 to 15 minute daily practices for beginners and a tracker to record how you feel.</p>
       <a className="casa-cta" href="/en/plan">make my free plan →</a>
     </section>
     <p className="casa-doodle">also in English, if that feels like home ♡</p><footer><a href="mailto:universe@leyladelap.com">universe@leyladelap.com</a></footer>
-  </main>;
+  <a className="sticky-plan" href="/en/plan">free 7-day plan →</a></main>;
 }

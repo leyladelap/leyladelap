@@ -14,7 +14,7 @@ export default function CasaInterior() {
     <span className="lang-toggle"><strong>ES</strong> | <a href="/en/casa-interior">EN</a></span>
     <p className="section-kicker">CASA INTERIOR · ACOMPAÑAMIENTO ONLINE</p>
     <h1>Empezar a meditar, con acompañamiento.</h1>
-    <span className="casa-doodle">habitarte, elegirte, construir. 𖦹</span><div className="casa-photos"><img src="https://lh3.googleusercontent.com/d/17KYotlIlBsGbZ68tpzo0twbgf0uda7Uf=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP=w800" alt="" /></div><p className="casa-intro">Un acompañamiento para ansiedad, estrés laboral, frustración, duelo, mente que no para y noches en que no duermes bien. Cada plan es distinto, según tu momento, para relajarte y bajar el ritmo. Incluye tu plan personalizado, 1 acompañamiento semanal conmigo en vivo y seguimiento por WhatsApp.</p>
+    <span className="casa-doodle">habitarte, elegirte, construir. 𖦹</span><div className="casa-hero-organic"><span className="casa-star" aria-hidden="true">☆</span><img className="casa-photo-main" src="https://lh3.googleusercontent.com/d/1tGYEJ9Cr7NPqCXu_OBr7ykbmsE8OiB6O=w1000" alt="Leyla de la Peña sonriendo" /><span className="casa-doodle casa-hola">hola, soy Leyla ~</span><div className="casa-hero-btns"><a className="btn-primary" href="#precios">QUIERO EMPEZAR →</a><a className="btn-ghost" href="/plan">PLAN GRATIS</a></div></div><p className="casa-intro">Un acompañamiento para ansiedad, estrés laboral, frustración, duelo, mente que no para y noches en que no duermes bien. Cada plan es distinto, según tu momento, para relajarte y bajar el ritmo. Incluye tu plan personalizado, 1 acompañamiento semanal conmigo en vivo y seguimiento por WhatsApp.</p>
     <section><h2>¿Qué puede ayudarte a atravesar?</h2>
       <p>Ansiedad, estrés laboral y mente que no para. Duelo, cuando necesitas respirar, sentir sin tener que explicarlo todo y volver a ti poco a poco. Frustración cuando las cosas no salen como esperabas. No dormir bien, sentir mucho y no saber qué sigue. Buscar tu valor afuera, no saber poner límites, no escucharte.</p>
       <p>La meditación te da un espacio para respirar, observarte sin juicio y volver a ti, poco a poco.</p>
@@ -32,19 +32,19 @@ export default function CasaInterior() {
     <section><h2>Para ti si…</h2><ul>
       <li>Sientes ansiedad, estrés laboral o frustración, y tu mente no para.</li><li>No duermes bien y quieres relajarte y bajar el ritmo.</li><li>Quieres empezar a meditar y sin acompañamiento no lo sostienes.</li>
       <li>Estás atravesando un duelo y necesitas compañía mientras lo atraviesas.</li><li>Estás en un momento de cambio y quieres acompañamiento, no solo información.</li></ul></section>
-    <section><h2>Lo que dicen quienes ya estuvieron ♡</h2>
+    <div className="casa-bn-review"><img className="casa-photo-bn" src="https://lh3.googleusercontent.com/d/1BOR2BYEs7S6nARHJw0HKoSsHLbj9TSp4=w1000" alt="Leyla de la Peña en calma" /><blockquote>“Me encanta el acompañamiento porque das las herramientas para yo poderlas utilizar por mi propia cuenta.”</blockquote></div><section><h2>Lo que dicen quienes ya estuvieron ♡</h2>
       {reviews.map((r) => <blockquote key={r}>“{r}”</blockquote>)}
       <p><a href="https://www.instagram.com/p/Dc9NnGEiVHc/">Ver las reviews en mi Instagram →</a></p>
     </section>
-    <section className="casa-prices"><h2>Elige tu proceso</h2>
+    <section className="casa-prices" id="precios"><h2>Elige tu proceso</h2>
       <div><h3>3 meses</h3><p className="casa-price">$450 USD</p><p>Tu plan personalizado + 12 acompañamientos online de 45 minutos + seguimiento por WhatsApp y tracker. <strong>$450 USD completo o a meses.</strong></p><a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior-3-meses" target="_blank" rel="noreferrer">reservar →</a></div>
       <div><h3>6 meses</h3><p className="casa-price">$800 USD</p><p>Tu plan personalizado + 24 acompañamientos online de 45 minutos + seguimiento por WhatsApp y tracker. El proceso completo, con tiempo para sostenerlo.</p><a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior-6-meses" target="_blank" rel="noreferrer">reservar →</a></div>
-      <p><strong>Pago por PayPal, transferencia o efectivo, completo o a meses.</strong></p><p><a className="casa-cta" href="mailto:universe@leyladelap.com?subject=Quiero%20Casa%20Interior&body=Hola%20Leyla%2C%20quiero%20Casa%20Interior.">escríbeme: quiero Casa Interior →</a></p>
+      <p><strong>Pago por PayPal, transferencia o efectivo, completo o a meses.</strong></p><p className="write-me"><img className="write-me-photo" src="https://lh3.googleusercontent.com/d/1tGYEJ9Cr7NPqCXu_OBr7ykbmsE8OiB6O=w1000" alt="Leyla" /><a className="casa-cta" href="mailto:universe@leyladelap.com?subject=Quiero%20Casa%20Interior&body=Hola%20Leyla%2C%20quiero%20Casa%20Interior.">escríbeme: quiero Casa Interior →</a></p>
     </section>
     <section className="casa-plan"><h2>¿Prefieres ir a tu ritmo?</h2>
       <p><strong>Tu plan meditativo gratis — gratis.</strong> Respondes unas preguntas y te armas tu plan de 7 días, con prácticas de 10 a 15 minutos al día para principiantes y tracker para registrar cómo te vas sintiendo.</p>
       <a className="casa-cta" href="/plan">hacer mi plan gratis →</a>
     </section>
     <p className="casa-doodle">also in English, if that feels like home ♡</p><footer><a href="mailto:universe@leyladelap.com">universe@leyladelap.com</a></footer>
-  </main>;
+  <a className="sticky-plan" href="/plan">plan gratis de 7 días →</a></main>;
 }
