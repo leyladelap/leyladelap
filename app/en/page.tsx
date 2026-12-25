@@ -46,6 +46,7 @@ export default function HomeEn() {
           <p className="section-kicker">CASA INTERIOR · ONLINE ACCOMPANIMENT</p>
           <h2>Starting to meditate, <em>accompanied.</em></h2>
           <svg className="doodle-wave" viewBox="0 0 220 18" aria-hidden="true"><path d="M3 10 Q 22 2 42 10 T 82 10 T 122 10 T 162 10 T 217 9" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg>
+          <p>For women who feel anxiety, frustration, or a lot of noise inside, and want to learn to meditate accompanied, at their own pace.</p>
           <p>Tools and techniques to find the present moment and reconnect with yourself. Every plan is different, made for you.</p>
           <p className="casa-lead-detail">Personalized plan + weekly accompaniment 45 min + WhatsApp · EN/ES<br/>3 months $450 USD · 6 months $800 USD</p>
           <a className="casa-lead-cta" href="/en/casa-interior">I want to start →</a>
