@@ -5,9 +5,9 @@ import SubscribeForm from "@/components/SubscribeForm";
 import { logoLeyla } from "./logo-leyla";
 
 const audienceSignals = [
-  "Quieres meditar, pero sola no lo sostienes y tu mente no para.",
-  "Estás en un momento de cambio y quieres acompañamiento, no solo información.",
-  "Buscas calma y claridad en tu día a día, con un plan hecho para ti y seguimiento real.",
+  "Sientes ansiedad, tu mente no para y quieres meditar, pero sola no lo sostienes.",
+  "Te frustras cuando las cosas no salen como esperabas.",
+  "Estás en un momento de cambio, sientes mucho y no sabes qué sigue.",
   "Quieres encontrar tu valor dentro de ti, y dejar de buscarlo afuera.",
   "Estás aprendiendo a poner límites y quieres sostener esa transformación acompañada.",
   "Quieres encontrar tu voz y empezar a escucharte de verdad.",
@@ -102,7 +102,7 @@ export default function Home() {
       <section className="recognition" aria-labelledby="recognition-title">
         <div className="quiet-heading">
           <p className="section-kicker">PARA QUIÉN ES</p>
-          <h2 id="recognition-title">Para ti, si algo está <span className="doodle-circle">cambiando<svg viewBox="0 0 160 60" aria-hidden="true"><ellipse cx="80" cy="30" rx="74" ry="24" fill="none" stroke="#2f5aa8" strokeWidth="2" transform="rotate(-3 80 30)"/></svg></span>.</h2>
+          <h2 id="recognition-title">Para ti, si sientes <span className="doodle-circle">ansiedad<svg viewBox="0 0 160 60" aria-hidden="true"><ellipse cx="80" cy="30" rx="74" ry="24" fill="none" stroke="#2f5aa8" strokeWidth="2" transform="rotate(-3 80 30)"/></svg></span>, frustración o tu mente no para.</h2>
           <p className="quiet-sub">Un espacio para sentir sin tener que entenderlo todo.</p><svg className="doodle-wave" viewBox="0 0 220 18" aria-hidden="true"><path d="M3 10 Q 22 2 42 10 T 82 10 T 122 10 T 162 10 T 217 9" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg>
         </div>
         <div className="signal-list">

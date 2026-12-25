@@ -65,11 +65,11 @@ export default function HomeEn() {
       <section className="recognition" aria-labelledby="recognition-title-en">
         <div className="quiet-heading">
           <p className="section-kicker">WHO IT IS FOR</p>
-          <h2 id="recognition-title-en">For you, if something is <span className="doodle-circle">changing<svg viewBox="0 0 160 60" aria-hidden="true"><ellipse cx="80" cy="30" rx="74" ry="24" fill="none" stroke="#2f5aa8" strokeWidth="2" transform="rotate(-3 80 30)"/></svg></span>.</h2>
+          <h2 id="recognition-title-en">For you, if you feel <span className="doodle-circle">anxiety<svg viewBox="0 0 160 60" aria-hidden="true"><ellipse cx="80" cy="30" rx="74" ry="24" fill="none" stroke="#2f5aa8" strokeWidth="2" transform="rotate(-3 80 30)"/></svg></span>, frustration, or your mind won't stop.</h2>
           <p className="quiet-sub">A space to feel, without having to understand it all.</p><svg className="doodle-wave" viewBox="0 0 220 18" aria-hidden="true"><path d="M3 10 Q 22 2 42 10 T 82 10 T 122 10 T 162 10 T 217 9" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg>
         </div>
         <div className="signal-list">
-          {["When you feel a lot and your mind will not stop.", "When you do not know what comes next and you need a rest from yourself.", "When you want to take a small step and choose yourself.", "You want to find your worth within yourself, and stop looking for it outside.", "You are learning to set boundaries and want support to sustain that transformation.", "You want to find your voice and start truly listening to yourself."].map((signal, index) => (
+          {["You feel anxiety, your mind won't stop, and you want to meditate, but on your own you don't keep it up.", "You get frustrated when things don't turn out as you expected.", "You are in a moment of change, you feel a lot, and you don't know what comes next.", "You want to find your worth within yourself, and stop looking for it outside.", "You are learning to set boundaries and want support to sustain that transformation.", "You want to find your voice and start truly listening to yourself."].map((signal, index) => (
             <article className="signal-row" key={signal}><span>0{index + 1}</span><p>{signal}</p></article>
           ))}
         </div>
