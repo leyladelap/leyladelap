@@ -83,7 +83,7 @@ export default function Home() {
           <p className="section-kicker">CASA INTERIOR · ACOMPAÑAMIENTO ONLINE</p>
           <h2>Empezar a meditar, <em>con acompañamiento.</em></h2>
           <svg className="doodle-wave" viewBox="0 0 220 18" aria-hidden="true"><path d="M3 10 Q 22 2 42 10 T 82 10 T 122 10 T 162 10 T 217 9" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg>
-          <p>Para personas con mucho trabajo, ansiedad o frustración, que quieren relajarse, bajar el ritmo y aprender a meditar con acompañamiento, a su ritmo.</p>
+          <p>Para personas con estrés laboral, ansiedad o frustración, que quieren relajarse, bajar el ritmo y aprender a meditar con acompañamiento, a su ritmo.</p>
           <p>Herramientas y técnicas para encontrar el momento presente y reconectar contigo. Cada plan es distinto, hecho para ti.</p>
           <p className="casa-lead-detail">Plan personalizado + acompañamiento semanal 45 min + WhatsApp · ES/EN<br/>3 meses $450 USD · 6 meses $800 USD</p>
           <a className="casa-lead-cta" href="/casa-interior">quiero empezar →</a>
