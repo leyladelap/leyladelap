@@ -1,6 +1,7 @@
 import Image from "next/image";
 import HomeEditorialHero from "@/components/HomeEditorialHero";
 import SubscribeForm from "@/components/SubscribeForm";
+import MeditationRecommender from "@/components/MeditationRecommender";
 import UniverseIcons from "../UniverseIcons";
 import { logoLeyla } from "../logo-leyla";
 export const metadata = { title: "Leyla de la Peña | embodiment, choose yourself, build", description: "Online meditation and breathwork accompaniment, in English or Spanish. Casa Interior, sensory therapy in Mérida, and a free 7-day meditation plan." };
@@ -106,6 +107,7 @@ export default function HomeEn() {
               </summary>
               <div className="offer-detail-panel">
                 <p>{offer.body}</p>
+                {offer.title === "Guided meditations" ? <MeditationRecommender lang="en" /> : null}
                 {offer.price ? <div className="offer-price"><span>SESSION</span><strong>{offer.price}</strong></div> : null}
                 <div className="card-links">
                   {offer.links.map((link) => (

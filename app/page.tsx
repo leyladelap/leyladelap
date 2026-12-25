@@ -2,6 +2,7 @@ import UniverseIcons from "./UniverseIcons";
 import Image from "next/image";
 import HomeEditorialHero from "@/components/HomeEditorialHero";
 import SubscribeForm from "@/components/SubscribeForm";
+import MeditationRecommender from "@/components/MeditationRecommender";
 import { logoLeyla } from "./logo-leyla";
 
 const audienceSignals = [
@@ -159,6 +160,7 @@ export default function Home() {
                 </summary>
                 <div className="offer-detail-panel">
                   <p>{offer.body}</p>
+                  {offer.title === "Meditaciones guiadas" ? <MeditationRecommender lang="es" /> : null}
                   {offer.price ? (
                     <div className="offer-price">
                       <span>SESIÓN</span>
