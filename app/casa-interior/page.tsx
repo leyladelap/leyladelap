@@ -15,6 +15,10 @@ export default function CasaInterior() {
     <p className="section-kicker">CASA INTERIOR · ACOMPAÑAMIENTO ONLINE</p>
     <h1>Empezar a meditar, acompañada.</h1>
     <span className="casa-doodle">habitarte, elegirte, construir. 𖦹</span><div className="casa-photos"><img src="https://lh3.googleusercontent.com/d/17KYotlIlBsGbZ68tpzo0twbgf0uda7Uf=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP=w800" alt="" /></div><p className="casa-intro">Una serie de herramientas y técnicas para encontrar el momento presente y reconectar contigo: respiración, dibujo libre, journaling con preguntas honestas, silencio, escaneo corporal, observar la luna o una vela, bailar sin pasos. Cada plan es distinto, según tu momento, para bajar el ruido y bajar el ritmo. Incluye tu plan personalizado, 1 acompañamiento semanal conmigo en vivo y seguimiento por WhatsApp.</p>
+    <section><h2>¿Qué puede ayudarte a atravesar?</h2>
+      <p>Ansiedad y mente que no para. Frustración cuando las cosas no salen como esperabas. Días de cambio, de sentir mucho y no saber qué sigue. Buscar tu valor afuera, no saber poner límites, no escucharte.</p>
+      <p>La meditación te da un espacio para respirar, observarte sin juicio y volver a ti, poco a poco.</p>
+    </section>
     <section><h2>Las herramientas</h2>
       <p>Casa Interior es una serie de herramientas y técnicas para encontrar el momento presente y reconectar contigo. Cada plan es distinto según la persona y su momento, para bajar el ruido y bajar el ritmo. Algunas de las actividades que pueden tocarte:</p>
       <ul>
