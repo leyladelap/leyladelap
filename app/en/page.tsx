@@ -4,7 +4,7 @@ import SubscribeForm from "@/components/SubscribeForm";
 import MeditationRecommender from "@/components/MeditationRecommender";
 import UniverseIcons from "../UniverseIcons";
 import { logoLeyla } from "../logo-leyla";
-export const metadata = { title: "Leyla de la Peña | embodiment, choose yourself, build", description: "Online meditation and breathwork accompaniment, in English or Spanish. Casa Interior, sensory therapy in Mérida, and a free 7-day meditation plan." };
+export const metadata = { title: "Leyla de la Peña | embodiment, choose yourself, build", description: "embodiment, choose yourself, build. Meditation accompaniment for anxiety, work stress, frustration and grief. Free 7-day plan.", openGraph: { title: "Leyla de la Peña", description: "embodiment, choose yourself, build. Meditation with accompaniment, ES/EN.", url: "https://leyladelap.com/en", siteName: "Leyla de la Peña", images: [{ url: "https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w1200", width: 1200, height: 1200, alt: "Leyla de la Peña with her drum" }], locale: "en_US", type: "website" }, twitter: { card: "summary_large_image", title: "Leyla de la Peña", description: "embodiment, choose yourself, build.", images: ["https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w1200"] } };
 function SpiralIcon({ className = "" }: { className?: string }) {
   return (<svg className={className} viewBox="0 0 60 60" aria-hidden="true"><path d="M30 30 m0 -3 a3 3 0 0 1 3 3 a6 6 0 0 1 -6 6 a10 10 0 0 1 -10 -10 a15 15 0 0 1 15 -15 a21 21 0 0 1 21 21" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /><circle cx="55" cy="52" r="2" fill="#E8A0B4" /></svg>);
 }
@@ -83,20 +83,6 @@ export default function HomeEn() {
           <p className="section-kicker">EXPERIENCES</p>
           <h2 id="experiences-title-en">How you can start <svg className="doodle-heart" viewBox="0 0 50 46" aria-hidden="true"><path d="M25 42 C8 28 4 16 12 8 C19 2 25 8 25 14 C25 8 32 2 39 8 C47 16 42 28 25 42Z" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg></h2>
         </div>
-        <article className="casa-hero">
-          <span className="casa-hero-doodle">the main one ♡</span>
-          <p className="section-kicker">CASA INTERIOR · <span className="offer-label">ONLINE</span></p>
-          <h3>Starting to meditate, with accompaniment.</h3>
-          <p>For work stress, anxiety, frustration, and nights when you do not sleep well. Lower the noise, slow the pace. Every plan is different, made for you.</p>
-          <ul>
-            <li>Your <strong>personalized plan</strong></li>
-            <li><strong>One weekly accompaniment</strong> online, 45 min · EN/ES</li>
-            <li><strong>WhatsApp follow-up</strong></li>
-            <li><strong>Tracker for your practices</strong></li>
-          </ul>
-          <div className="casa-hero-prices"><span>3 months <strong>$450 USD</strong></span><span>6 months <strong>$800 USD</strong></span></div>
-          <a className="casa-lead-cta" href="/en/casa-interior">I want to start →</a>
-        </article>
         <h3 className="other-services">Other services</h3>
         <div className="offer-list">
           {offers.map((offer) => (

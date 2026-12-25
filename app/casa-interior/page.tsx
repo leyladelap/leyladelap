@@ -1,4 +1,4 @@
-export const metadata = { title: "Casa Interior | Leyla de la Peña", description: "Acompañamiento online para ansiedad, estrés laboral, frustración y no dormir bien. Meditación para relajarte y bajar el ritmo, 3 y 6 meses." };
+export const metadata = { title: "Casa Interior | Leyla de la Peña", description: "Acompañamiento online para ansiedad, estrés laboral, frustración, duelo y no dormir bien. Meditación para relajarte y bajar el ritmo, 3 y 6 meses.", openGraph: { title: "Casa Interior | Leyla de la Peña", description: "Empezar a meditar, con acompañamiento. Para ansiedad, estrés laboral, frustración y duelo.", url: "https://leyladelap.com/casa-interior", siteName: "Leyla de la Peña", images: [{ url: "https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w1200", width: 1200, height: 1200, alt: "Leyla de la Peña con su tambor" }], locale: "es_MX", type: "website" }, twitter: { card: "summary_large_image", title: "Casa Interior | Leyla de la Peña", description: "Empezar a meditar, con acompañamiento.", images: ["https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w1200"] } };
 const reviews = [
   "Al terminar me sentí muy tranquilo, estaba sorprendido de hecho hasta mi confianza subió por momentos y me reí y estuve muy bien.",
   "Me encanta el acompañamiento porque das las herramientas para yo poderlas utilizar por mi propia cuenta.",
@@ -14,9 +14,9 @@ export default function CasaInterior() {
     <span className="lang-toggle"><strong>ES</strong> | <a href="/en/casa-interior">EN</a></span>
     <p className="section-kicker">CASA INTERIOR · ACOMPAÑAMIENTO ONLINE</p>
     <h1>Empezar a meditar, con acompañamiento.</h1>
-    <span className="casa-doodle">habitarte, elegirte, construir. 𖦹</span><div className="casa-photos"><img src="https://lh3.googleusercontent.com/d/17KYotlIlBsGbZ68tpzo0twbgf0uda7Uf=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP=w800" alt="" /></div><p className="casa-intro">Un acompañamiento para ansiedad, estrés laboral, frustración, mente que no para y noches en que no duermes bien. Cada plan es distinto, según tu momento, para relajarte y bajar el ritmo. Incluye tu plan personalizado, 1 acompañamiento semanal conmigo en vivo y seguimiento por WhatsApp.</p>
+    <span className="casa-doodle">habitarte, elegirte, construir. 𖦹</span><div className="casa-photos"><img src="https://lh3.googleusercontent.com/d/17KYotlIlBsGbZ68tpzo0twbgf0uda7Uf=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w800" alt="" /><img src="https://lh3.googleusercontent.com/d/1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP=w800" alt="" /></div><p className="casa-intro">Un acompañamiento para ansiedad, estrés laboral, frustración, duelo, mente que no para y noches en que no duermes bien. Cada plan es distinto, según tu momento, para relajarte y bajar el ritmo. Incluye tu plan personalizado, 1 acompañamiento semanal conmigo en vivo y seguimiento por WhatsApp.</p>
     <section><h2>¿Qué puede ayudarte a atravesar?</h2>
-      <p>Ansiedad, estrés laboral y mente que no para. Frustración cuando las cosas no salen como esperabas. No dormir bien, sentir mucho y no saber qué sigue. Buscar tu valor afuera, no saber poner límites, no escucharte.</p>
+      <p>Ansiedad, estrés laboral y mente que no para. Duelo, cuando necesitas respirar, sentir sin tener que explicarlo todo y volver a ti poco a poco. Frustración cuando las cosas no salen como esperabas. No dormir bien, sentir mucho y no saber qué sigue. Buscar tu valor afuera, no saber poner límites, no escucharte.</p>
       <p>La meditación te da un espacio para respirar, observarte sin juicio y volver a ti, poco a poco.</p>
     </section>
     <section><h2>Tu plan mensual, escogido para ti</h2>
@@ -31,7 +31,7 @@ export default function CasaInterior() {
     </ol></section>
     <section><h2>Para ti si…</h2><ul>
       <li>Sientes ansiedad, estrés laboral o frustración, y tu mente no para.</li><li>No duermes bien y quieres relajarte y bajar el ritmo.</li><li>Quieres empezar a meditar y sin acompañamiento no lo sostienes.</li>
-      <li>Estás en un momento de cambio y quieres acompañamiento, no solo información.</li></ul></section>
+      <li>Estás atravesando un duelo y necesitas compañía mientras lo atraviesas.</li><li>Estás en un momento de cambio y quieres acompañamiento, no solo información.</li></ul></section>
     <section><h2>Lo que dicen quienes ya estuvieron ♡</h2>
       {reviews.map((r) => <blockquote key={r}>“{r}”</blockquote>)}
       <p><a href="https://www.instagram.com/p/Dc9NnGEiVHc/">Ver las reviews en mi Instagram →</a></p>

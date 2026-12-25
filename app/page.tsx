@@ -5,6 +5,8 @@ import SubscribeForm from "@/components/SubscribeForm";
 import MeditationRecommender from "@/components/MeditationRecommender";
 import { logoLeyla } from "./logo-leyla";
 
+export const metadata = { title: "Leyla de la Peña | Meditación para ansiedad, estrés laboral y duelo", description: "habitarte, elegirte, construir. Acompañamiento en meditación para ansiedad, estrés laboral, frustración y duelo. Plan gratis de 7 días.", openGraph: { title: "Leyla de la Peña", description: "habitarte, elegirte, construir. Meditación con acompañamiento, ES/EN.", url: "https://leyladelap.com", siteName: "Leyla de la Peña", images: [{ url: "https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w1200", width: 1200, height: 1200, alt: "Leyla de la Peña con su tambor" }], locale: "es_MX", type: "website" }, twitter: { card: "summary_large_image", title: "Leyla de la Peña", description: "habitarte, elegirte, construir.", images: ["https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w1200"] } };
+
 const audienceSignals = [
   "Tienes estrés laboral, no duermes bien y quieres relajarte.",
   "Quieres meditar, pero sin acompañamiento no lo sostienes.",
@@ -124,20 +126,6 @@ export default function Home() {
           <p className="section-kicker">EXPERIENCIAS</p>
           <h2 id="experiences-title">Cómo puedes empezar <svg className="doodle-heart" viewBox="0 0 50 46" aria-hidden="true"><path d="M25 42 C8 28 4 16 12 8 C19 2 25 8 25 14 C25 8 32 2 39 8 C47 16 42 28 25 42Z" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg></h2>
         </div>
-        <article className="casa-hero">
-          <span className="casa-hero-doodle">el protagonista ♡</span>
-          <p className="section-kicker">CASA INTERIOR · <span className="offer-label">ONLINE</span></p>
-          <h3>Empezar a meditar, con acompañamiento.</h3>
-          <p>Para estrés laboral, ansiedad, frustración y noches en que no duermes bien. Bajar el ruido, bajar el ritmo. Cada plan es distinto, hecho para ti.</p>
-          <ul>
-            <li>Tu <strong>plan personalizado</strong></li>
-            <li><strong>1 acompañamiento semanal</strong> online, 45 min · ES/EN</li>
-            <li><strong>Seguimiento por WhatsApp</strong></li>
-            <li><strong>Tracker de tus prácticas</strong></li>
-          </ul>
-          <div className="casa-hero-prices"><span>3 meses <strong>$450 USD</strong></span><span>6 meses <strong>$800 USD</strong></span></div>
-          <a className="casa-lead-cta" href="/casa-interior">quiero empezar →</a>
-        </article>
         <h3 className="other-services">Otros servicios</h3>
         <div className="offer-list">
           {offers.map((offer) =>
