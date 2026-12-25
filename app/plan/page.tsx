@@ -1,120 +1,59 @@
 "use client";
 import { useEffect, useState } from "react";
-
-const intentions = ["Bajar el ruido", "Bajar el ritmo", "Reconectar conmigo", "Dormir y descansar", "Empezar a meditar"];
-const moments = ["Mi mente no para", "Siento mucho", "Me distraigo de mí", "No me permito sentir", "Estoy en un cambio"];
-const areas = ["Claridad mental", "Estabilidad emocional", "Conexión con tu cuerpo", "Relación contigo misma"];
-const levels = ["Baja", "Media", "Alta"];
-const tried = ["Apps de meditación", "Videos sueltos", "Journaling", "Yoga o ejercicio", "Nada todavía"];
-const didntWork = ["No lo sostuve", "Me aburrió o se sintió ajeno", "Me faltó acompañamiento", "Lo dejé cuando me sentí mejor", "Nada, empiezo hoy"];
-const spaces = ["5–15 min","15–30 min","30–60 min"];
-const whens = ["En la mañana", "En la tarde", "Antes de dormir"];
-const LOW = "Baja";
-
-type Tool = {id:string;text:string;why:string};
-const tools: Tool[] = [
-  {id:"nadi",text:"Respiración suave Nadi Shodhana 2 min + sentarte en silencio y notar",why:"para bajar el ruido y darle a tu mente un ancla suave"},
-  {id:"silencio",text:"Sentarte en silencio, sin técnica ni intención de meditar, y notar",why:"para observar sin juicio, sin tener que lograr nada"},
-  {id:"dibujo",text:"Dibujo libre en hoja en blanco, sin música, observando tus pensamientos",why:"para volver a tu cuerpo y a tus manos cuando la mente se va"},
-  {id:"journal1",text:"Journaling honesto: ¿en qué momentos me distraigo de mí?",why:"para mirar con honestidad dónde te pierdes de ti"},
-  {id:"journal2",text:"Journaling: ¿cómo me hablo cuando nadie me escucha?",why:"para suavizar tu relación contigo misma"},
-  {id:"escaneo",text:"Escaneo corporal lento buscando la tensión que normalmente ignoras: ¿qué estoy sosteniendo aquí?",why:"para reconectar con tu cuerpo y escuchar lo que sostiene"},
-  {id:"luna",text:"Observar la luna, un árbol o una vela con respiración natural",why:"para encontrar el momento presente afuera de tu cabeza"},
-  {id:"escribir",text:"Escribir lo que no puedes decir, sin orden ni filtro, y respirar",why:"para darle salida a lo que sientes sin tener que explicarlo"},
-  {id:"carta",text:"Escribir una carta breve a tu niña, agradeciéndole traerte hasta aquí",why:"para reconectar contigo con ternura"},
-  {id:"bailar",text:"Bailar una canción sin pasos, como se sienta tu cuerpo, + silencio",why:"para soltar por el cuerpo lo que la mente no suelta"},
-  {id:"corazon",text:"Mano en el corazón, respiración en cuatro tiempos, sentir",why:"para estabilizarte cuando sientes mucho"},
-  {id:"guiada",text:"Meditación guiada de Leyla + escribir cómo te sientes",why:"para cerrar la semana acompañada por una voz"}
-];
-
-function buildPlan(intention:string,moment:string,scores:Record<string,string>,triedSel:string,didnt:string,space:string) {
-  const score: Record<string,number> = {};
-  const add=(id:string,n:number)=>{score[id]=(score[id]||0)+n;};
-  // Intención (índice)
-  const ii=intentions.indexOf(intention);
-  if(ii===0){add("nadi",3);add("silencio",3);add("luna",2);}
-  if(ii===1){add("corazon",3);add("escaneo",2);add("luna",2);add("silencio",2);}
-  if(ii===2){add("carta",3);add("journal2",3);add("corazon",2);add("escaneo",2);}
-  if(ii===3){add("escaneo",3);add("luna",3);add("nadi",2);add("corazon",2);}
-  if(ii===4){add("nadi",3);add("silencio",2);add("guiada",2);add("dibujo",1);}
-  // Momento actual
-  const mi=moments.indexOf(moment);
-  if(mi===0){add("nadi",3);add("silencio",3);add("luna",2);}
-  if(mi===1){add("corazon",3);add("escribir",3);add("bailar",2);}
-  if(mi===2){add("journal1",4);add("dibujo",2);add("luna",2);}
-  if(mi===3){add("escribir",4);add("carta",2);add("corazon",2);}
-  if(mi===4){add("journal2",3);add("carta",2);add("silencio",2);}
-  // Autoevaluación: lo bajo pide herramienta
-  if(scores[areas[0]]===LOW){add("nadi",3);add("silencio",3);add("luna",2);}
-  if(scores[areas[1]]===LOW){add("journal1",2);add("journal2",2);add("carta",3);add("corazon",3);add("escribir",2);}
-  if(scores[areas[2]]===LOW){add("escaneo",4);add("dibujo",3);add("bailar",3);}
-  if(scores[areas[3]]===LOW){add("journal2",4);add("carta",3);add("corazon",2);}
-  // Lo intentado / lo que no funcionó: variar, no repetir lo ajeno
-  const ti=tried.indexOf(triedSel);
-  if(ti===0){add("dibujo",2);add("bailar",2);add("luna",2);} // apps -> cuerpo y papel
-  if(ti===2){add("escaneo",2);add("bailar",2);} // journaling -> cuerpo
-  if(ti===3){add("silencio",2);add("journal1",2);} // yoga -> quietud y palabra
-  const di=didntWork.indexOf(didnt);
-  if(di===0){add("nadi",2);add("luna",2);} // no sostuvo -> anclas cortas y bellas
-  if(di===1){add("bailar",3);add("dibujo",3);} // aburrió -> juego
-  if(di===2){add("guiada",3);add("corazon",1);} // faltó acompañamiento -> voz
-  const ranked=[...tools].sort((a,b)=>(score[b.id]||0)-(score[a.id]||0));
-  const picked:Tool[]=[];
-  const push=(t?:Tool)=>{if(t&&!picked.find(p=>p.id===t.id))picked.push(t);};
-  push(tools.find(t=>t.id==="nadi")); // día 1 ancla
-  for(const t of ranked){ if(picked.length>=6)break; if(t.id!=="guiada")push(t); }
-  push(tools.find(t=>t.id==="guiada")); // cierre acompañado
-  const mins = space==="5–15 min" ? [10,10,10,12,10,12,15] : space==="15–30 min" ? [12,15,12,15,12,15,15] : [15,15,15,15,15,15,15];
-  return picked.slice(0,7).map((t,i)=>({...t,mins:mins[i]}));
+const intentions=["Bajar estrés laboral", "Calmar ansiedad", "Dormir y descansar", "Atravesar un duelo", "Poner límites y encontrar mi voz"];
+const moments=["Estrés laboral", "Ansiedad, mente no para", "Frustración", "Duelo", "No duermo bien"];
+const areas=["Claridad mental", "Estabilidad emocional", "Conexión con tu cuerpo", "Relación contigo"]; const levels=["Baja", "Media", "Alta"];
+const tried=["Apps de meditación", "Videos sueltos", "Journaling", "Yoga o ejercicio", "Nada todavía"]; const didntWork=["No lo sostuve", "Me aburrió o se sintió ajeno", "Me faltó acompañamiento", "Lo dejé cuando me sentí mejor", "Nada, empiezo hoy"];
+const spaces=["5–15 min","15–30 min","30–60 min"]; const whens=["En la mañana", "En la tarde", "Antes de dormir"];
+type Tool={id:string;text:string;cat:string;tags:string[]};
+const tools:Tool[]=[{"id": "t1", "text": "Respiración lenta 4-6", "cat": "breath", "tags": ["ansiedad", "estres", "mente"]}, {"id": "t2", "text": "Manos en abdomen y pecho en 4 tiempos", "cat": "breath", "tags": ["ansiedad", "estres", "mente"]}, {"id": "t3", "text": "Nadi Shodhana suave sin retención", "cat": "breath", "tags": ["ansiedad", "estres", "mente"]}, {"id": "t4", "text": "Suspiro suave doble inhala y exhala larga", "cat": "breath", "tags": ["ansiedad", "estres", "mente"]}, {"id": "t5", "text": "Respirar contando pasos", "cat": "breath", "tags": ["ansiedad", "estres", "mente"]}, {"id": "t6", "text": "Bhramari zumbido bajito", "cat": "breath", "tags": ["ansiedad", "estres", "mente"]}, {"id": "t7", "text": "Respiración con frase calma", "cat": "breath", "tags": ["ansiedad", "estres", "mente"]}, {"id": "t8", "text": "Pausa de 3 respiraciones antes de responder", "cat": "breath", "tags": ["ansiedad", "estres", "mente"]}, {"id": "t9", "text": "Escaneo corporal acostada/o", "cat": "body", "tags": ["cuerpo", "estres", "ansiedad"]}, {"id": "t10", "text": "Yoga nidra corto de noche", "cat": "body", "tags": ["cuerpo", "estres", "ansiedad"]}, {"id": "t11", "text": "Estiramientos cuello y hombros", "cat": "body", "tags": ["cuerpo", "estres", "ansiedad"]}, {"id": "t12", "text": "Gato-vaca lento", "cat": "body", "tags": ["cuerpo", "estres", "ansiedad"]}, {"id": "t13", "text": "Postura del niño con cojín", "cat": "body", "tags": ["cuerpo", "estres", "ansiedad"]}, {"id": "t14", "text": "Piernas en la pared", "cat": "body", "tags": ["cuerpo", "estres", "ansiedad"]}, {"id": "t15", "text": "Yin suave mariposa y torsión", "cat": "body", "tags": ["cuerpo", "estres", "ansiedad"]}, {"id": "t16", "text": "Sacudir el cuerpo 2 minutos", "cat": "body", "tags": ["cuerpo", "estres", "ansiedad", "frustracion"]}, {"id": "t17", "text": "Bailar sin pasos una canción", "cat": "body", "tags": ["cuerpo", "estres", "ansiedad", "frustracion"]}, {"id": "t18", "text": "Caminata lenta notando pies", "cat": "body", "tags": ["cuerpo", "estres", "ansiedad"]}, {"id": "t19", "text": "Automasaje manos mandíbula pies", "cat": "body", "tags": ["cuerpo", "estres", "ansiedad"]}, {"id": "t20", "text": "Tensar y soltar por zonas", "cat": "body", "tags": ["cuerpo", "estres", "ansiedad"]}, {"id": "t21", "text": "Sentarse en silencio y notar", "cat": "mind", "tags": ["mente", "ansiedad"]}, {"id": "t22", "text": "Pensamientos como nubes", "cat": "mind", "tags": ["mente", "ansiedad"]}, {"id": "t23", "text": "Atención a sonidos", "cat": "mind", "tags": ["mente", "ansiedad"]}, {"id": "t24", "text": "Mirar vela luna árbol o agua", "cat": "mind", "tags": ["mente", "ansiedad"]}, {"id": "t25", "text": "5-4-3-2-1 sentidos", "cat": "mind", "tags": ["mente", "ansiedad"]}, {"id": "t26", "text": "Una sola tarea sin celular", "cat": "mind", "tags": ["mente", "ansiedad"]}, {"id": "t27", "text": "Pausa sin celular 10 minutos", "cat": "mind", "tags": ["mente", "ansiedad"]}, {"id": "t28", "text": "Cerrar el día 3 cosas que sí hice", "cat": "mind", "tags": ["mente", "ansiedad"]}, {"id": "t29", "text": "Journaling ¿en qué me distraigo de mí?", "cat": "write", "tags": ["duelo", "voz", "limites", "valor", "frustracion"]}, {"id": "t30", "text": "Journaling ¿cómo me hablo?", "cat": "write", "tags": ["duelo", "voz", "limites", "valor", "frustracion"]}, {"id": "t31", "text": "Escribir lo que no puedo decir", "cat": "write", "tags": ["duelo", "voz", "limites", "valor", "frustracion", "frustracion"]}, {"id": "t32", "text": "Carta a mi niña/o", "cat": "write", "tags": ["duelo", "voz", "limites", "valor", "frustracion"]}, {"id": "t33", "text": "Carta que no se manda a quien extraño", "cat": "write", "tags": ["duelo", "voz", "limites", "valor", "frustracion", "duelo"]}, {"id": "t34", "text": "Hoy necesito / hoy suelto el control", "cat": "write", "tags": ["duelo", "voz", "limites", "valor", "frustracion", "duelo", "frustracion"]}, {"id": "t35", "text": "Poner límite qué sí qué no", "cat": "write", "tags": ["duelo", "voz", "limites", "valor", "frustracion"]}, {"id": "t36", "text": "Frase para mi voz", "cat": "write", "tags": ["duelo", "voz", "limites", "valor", "frustracion"]}, {"id": "t37", "text": "Valor dentro 3 cosas sin testigos", "cat": "write", "tags": ["duelo", "voz", "limites", "valor", "frustracion"]}, {"id": "t38", "text": "Dibujo libre", "cat": "write", "tags": ["duelo", "voz", "limites", "valor", "frustracion"]}, {"id": "t39", "text": "Dibujar mi casa interior hoy", "cat": "write", "tags": ["duelo", "voz", "limites", "valor", "frustracion"]}, {"id": "t40", "text": "Escribir y cerrar con respiración", "cat": "write", "tags": ["duelo", "voz", "limites", "valor", "frustracion", "duelo"]}, {"id": "t41", "text": "Mano en pecho autocompasión", "cat": "compassion", "tags": ["valor", "limites", "voz", "duelo", "duelo"]}, {"id": "t42", "text": "Frase amable en espejo", "cat": "compassion", "tags": ["valor", "limites", "voz", "duelo"]}, {"id": "t43", "text": "Decir no en voz baja", "cat": "compassion", "tags": ["valor", "limites", "voz", "duelo"]}, {"id": "t44", "text": "Guión de límite corto", "cat": "compassion", "tags": ["valor", "limites", "voz", "duelo"]}, {"id": "t45", "text": "Pedir ayuda concreta", "cat": "compassion", "tags": ["valor", "limites", "voz", "duelo"]}, {"id": "t46", "text": "Revisar redes sin juzgar", "cat": "compassion", "tags": ["valor", "limites", "voz", "duelo"]}, {"id": "t47", "text": "Salir de rutina chiquita", "cat": "compassion", "tags": ["valor", "limites", "voz", "duelo"]}, {"id": "t48", "text": "Lista de personas y lugares que calman", "cat": "compassion", "tags": ["valor", "limites", "voz", "duelo"]}, {"id": "t49", "text": "Bajar luces y celular antes de dormir", "cat": "sleep", "tags": ["dormir", "ansiedad"]}, {"id": "t50", "text": "Body scan en cama", "cat": "sleep", "tags": ["dormir", "ansiedad"]}, {"id": "t51", "text": "Respiración lenta acostada/o", "cat": "sleep", "tags": ["dormir", "ansiedad"]}, {"id": "t52", "text": "Pendientes en papel y cerrar", "cat": "sleep", "tags": ["dormir", "ansiedad"]}, {"id": "t53", "text": "Música suave o lluvia", "cat": "sleep", "tags": ["dormir", "ansiedad"]}, {"id": "t54", "text": "Estiramientos antes de dormir", "cat": "sleep", "tags": ["dormir", "ansiedad"]}, {"id": "t55", "text": "Si despierto mente no para", "cat": "sleep", "tags": ["dormir", "ansiedad"]}, {"id": "t56", "text": "Caminar entre árboles", "cat": "nature", "tags": ["duelo", "estres", "cuerpo", "duelo"]}, {"id": "t57", "text": "Mirar cielo amanecer o atardecer", "cat": "nature", "tags": ["duelo", "estres", "cuerpo", "duelo"]}, {"id": "t58", "text": "Escuchar agua lluvia pájaros", "cat": "nature", "tags": ["duelo", "estres", "cuerpo", "duelo"]}, {"id": "t59", "text": "Cuenco o tambor suave", "cat": "nature", "tags": ["duelo", "estres", "cuerpo"]}, {"id": "t60", "text": "Música que calma", "cat": "nature", "tags": ["duelo", "estres", "cuerpo"]}, {"id": "t61", "text": "Tocar tierra planta piedra agua", "cat": "nature", "tags": ["duelo", "estres", "cuerpo"]}, {"id": "t62", "text": "Sentarse fuera sin celular", "cat": "nature", "tags": ["duelo", "estres", "cuerpo", "duelo"]}];
+const guide:Record<string,{what:string;steps:string;feel:string;ifBad:string}>={"breath": {"what": "Respirar despacio para bajar el ritmo del cuerpo. No tienes que respirar perfecto.", "steps": "Siéntate o acuéstate. Inhala por la nariz contando 4, exhala contando 6. Repite suave. Si te mareas, respira normal.", "feel": "Puede sentirse calma, sueño o nada al principio. Todo cuenta.", "ifBad": "Abre los ojos, mira alrededor, mueve manos y pies. Para si incomoda."}, "body": {"what": "Mover o sentir el cuerpo suave, sin competir y sin dolor.", "steps": "Hazlo lento, con cojín si ayuda. Respira natural. Para antes de que duela.", "feel": "Puede salir tensión, bostezos, tristeza o alivio.", "ifBad": "Cambia de postura, abre ojos, camina un poco o deja la práctica."}, "mind": {"what": "Poner atención en una cosa simple, sin pelear con pensamientos.", "steps": "Elige un ancla: sonido, vela, pies o respiración. Cuando tu mente se vaya, vuelve sin regañarte.", "feel": "La mente se va muchas veces. Volver es la práctica.", "ifBad": "Abre ojos, nombra 5 cosas que ves y mueve el cuerpo."}, "write": {"what": "Escribir o dibujar para sacar lo que traes, sin que quede bonito.", "steps": "Pon temporizador. Escribe sin parar ni corregir. Al terminar cierra cuaderno y respira 3 veces.", "feel": "Puede salir alivio, llanto, enojo o claridad chiquita.", "ifBad": "Para, cierra cuaderno, toma agua, sal a caminar. No fuerces duelo."}, "compassion": {"what": "Tratarte suave y practicar límites y voz en pasos chiquitos.", "steps": "Mano en pecho o frase en voz baja. Repite una vez, sin obligarte a creerla.", "feel": "Puede sentirse raro o tierno. No tiene que sentirse perfecto.", "ifBad": "Baja la mano, respira normal y elige una frase más simple."}, "sleep": {"what": "Bajar ritmo de noche para descansar mejor. No promete curar insomnio.", "steps": "Baja luces y celular. Haz la práctica acostada/o, suave, sin mirar la hora.", "feel": "Sueño, calma o mente activa. No pelees con el sueño.", "ifBad": "Si despiertas mucho, levántate con luz baja, lee algo aburrido y vuelve con sueño."}, "nature": {"what": "Usar naturaleza o sonido como ancla simple para respirar.", "steps": "Sal o mira por ventana. Sin celular. Nota cielo, árbol, agua o sonido por unos minutos.", "feel": "Aire, espacio, tristeza o calma. Lo que haya.", "ifBad": "Vuelve adentro, toma agua y elige sonido suave en casa."}};
+function buildPlan(intention:string,moment:string,scores:Record<string,string>,triedSel:string,didnt:string,space:string){
+ const want:string[]=[];
+ const map:Record<string,string>={"Bajar estrés laboral": "estres", "Calmar ansiedad": "ansiedad", "Dormir y descansar": "dormir", "Atravesar un duelo": "duelo", "Poner límites y encontrar mi voz": "limites", "Estrés laboral": "estres", "Ansiedad, mente no para": "ansiedad", "Frustración": "frustracion", "Duelo": "duelo", "No duermo bien": "dormir", "Lower work stress": "estres", "Calm anxiety": "ansiedad", "Sleep and rest": "dormir", "Move through grief": "duelo", "Set boundaries and find my voice": "limites", "Work stress": "estres", "Anxiety, mind won't stop": "ansiedad", "Frustration": "frustracion", "Grief": "duelo", "I don't sleep well": "dormir"};
+ [intention,moment].forEach(x=>{if(map[x])want.push(map[x])});
+ if(scores[areas[0]]===levels[0])want.push("mente","ansiedad");
+ if(scores[areas[1]]===levels[0])want.push("duelo","valor");
+ if(scores[areas[2]]===levels[0])want.push("cuerpo");
+ if(scores[areas[3]]===levels[0])want.push("valor","voz");
+ if(didntWork.indexOf(didnt)===1)want.push("frustracion","cuerpo");
+ if(didntWork.indexOf(didnt)===2)want.push("valor");
+ const ranked=[...tools].sort((a,b)=>b.tags.filter(t=>want.includes(t)).length-a.tags.filter(t=>want.includes(t)).length);
+ const picked:Tool[]=[]; const push=(t?:Tool)=>{if(t&&!picked.find(p=>p.id===t.id))picked.push(t)};
+ push(tools[0]); for(const t of ranked){if(picked.length>=7)break;push(t)}
+ const mins=space==="5–15 min"?[10,10,10,12,10,12,15]:space==="15–30 min"?[15,20,15,20,15,20,20]:[20,30,20,30,20,30,30];
+ return picked.slice(0,7).map((t,i)=>({...t,mins:mins[i]}));
 }
-
-function Opts({items,value,set}:{items:string[];value:string;set:(v:string)=>void}) {
-  return <div className="plan-opts">{items.map(k=><button key={k} type="button" className={value===k?"on":""} onClick={()=>set(k)}>{k}</button>)}</div>;
-}
-
-export default function Plan() {
-  const [intention,setIntention]=useState(""); const [moment,setMoment]=useState("");
-  const [scores,setScores]=useState<Record<string,string>>({});
-  const [triedSel,setTriedSel]=useState(""); const [didnt,setDidnt]=useState("");
-  const [space,setSpace]=useState(""); const [when,setWhen]=useState("");
-  const [done,setDone]=useState<number[]>([]);
-  const [email,setEmail]=useState(""); const [sendState,setSendState]=useState(""); const [sending,setSending]=useState(false);
-  useEffect(()=>{ const e=new URLSearchParams(window.location.search).get("email"); if(e)setEmail(e); },[]);
-  const ready = intention && moment && areas.every(a=>scores[a]) && triedSel && didnt && space && when;
-  const plan = ready ? buildPlan(intention,moment,scores,triedSel,didnt,space) : [];
-  const lows = areas.filter(a=>scores[a]===LOW);
-  const planText = plan.map((t,i)=>`Día ${i+1} (${t.mins} min): ${t.text}`).join("\n");
-  return <main className="casa-page">
-    <a className="casa-back" href="/">← leyladelap.com</a>{" "}
-    <span className="lang-toggle"><strong>ES</strong> | <a href="/en/plan">EN</a></span>
-    <p className="section-kicker">GRATIS · PARA PRINCIPIANTES</p>
-    <h1>Tu plan meditativo de 7 días</h1>
-    <p className="casa-intro">Este es un primer espacio para ti. Para pausar… y que mires con honestidad dónde estás hoy. Lo que es verdad para ti en este momento, es la respuesta correcta.</p>
-    <p>Prácticas de 10 a 15 minutos al día, con herramientas de Casa Interior. Tu plan se arma según tus respuestas, no es genérico.</p>
-    <h2>¿Cuál es tu intención?</h2><Opts items={intentions} value={intention} set={setIntention}/>
-    <h2>¿Qué momento estás viviendo?</h2><Opts items={moments} value={moment} set={setMoment}/>
-    <h2>Obsérvate sin juicio</h2><p>Hoy, ¿cómo sientes cada una?</p>
-    {areas.map(a=><div key={a}><p><strong>{a}</strong></p><Opts items={levels} value={scores[a]||""} set={v=>setScores({...scores,[a]:v})}/></div>)}
-    <h2>¿Qué has intentado antes?</h2><Opts items={tried} value={triedSel} set={setTriedSel}/>
-    <h2>¿Y qué no te ha funcionado?</h2><Opts items={didntWork} value={didnt} set={setDidnt}/>
-    <h2>¿Cuánto espacio consciente quieres dedicarte cada día?</h2><Opts items={spaces} value={space} set={setSpace}/>
-    <p>Tu plan gratis empieza con 10–15 minutos. Si quieres más espacio, en Casa Interior lo diseñamos a tu medida.</p>
-    <h2>¿Cuándo puedes?</h2><Opts items={whens} value={when} set={setWhen}/>
-    {ready && <section>
-      <h2>Tu plan · {intention.toLowerCase()} · {when.toLowerCase()}</h2>
-      <p><strong>Por qué este plan es para ti:</strong> {intention} · {moment}{lows.length?` · ${lows.join(", ")}`:''} · {didnt}.</p>
-      {plan.map((t,i)=><label key={t.id} className="plan-day"><input type="checkbox" checked={done.includes(i)} onChange={()=>setDone(done.includes(i)?done.filter(x=>x!==i):[...done,i])}/> <strong>Día {i+1} · {t.mins} min.</strong> {t.text} <em>— {t.why}.</em></label>)}
-      <p>Marca cada día en tu tracker: qué practicaste y cómo te sentiste. Nada está bien y nada está mal, solo lo que sientes en este momento.</p>
-      <p className="casa-doodle">tómale screenshot a tu plan ♡</p>
-      <p><button type="button" className="casa-cta" onClick={()=>{ const c=document.createElement("canvas"); c.width=1080; const x=c.getContext("2d"); if(!x)return; const lines:string[]=[]; const wrap=(t:string)=>{ const words=t.split(" "); let line=""; for(const w of words){ if((line+" "+w).length>52){lines.push(line);line=w;} else line=line?line+" "+w:w; } if(line)lines.push(line); }; plan.forEach((t,i)=>{ wrap(`Día ${i+1} · ${t.mins} min. ${t.text}`); lines.push(""); }); c.height=340+lines.length*44; x.fillStyle="#fbf6f0"; x.fillRect(0,0,c.width,c.height); x.strokeStyle="#e6d5c3"; x.strokeRect(36,36,c.width-72,c.height-72); x.fillStyle="#b76e79"; x.font="italic 54px Georgia"; x.fillText("Tu plan meditativo de 7 días ♡",80,130); x.fillStyle="#5e4636"; x.font="34px Georgia"; lines.forEach((l,i)=>x.fillText(l,80,220+i*44)); x.fillStyle="#b76e79"; x.font="italic 38px Georgia"; x.fillText("habitarte, elegirte, construir.",80,c.height-90); const a=document.createElement("a"); a.download="mi-plan-7-dias.png"; a.href=c.toDataURL("image/png"); a.click(); }}>descargar mi plan como imagen ↓</button></p>
-      <h3>Déjame tu correo</h3>
-      <form className="plan-email" onSubmit={async e=>{e.preventDefault(); if(sending)return; setSending(true); setSendState(""); try{localStorage.setItem("leyla-plan-email",email);}catch{} try{ const res=await fetch("/api/subscribe",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email,lang:"es",source:"plan-gratis",summary:`${intention} · ${moment}${lows.length?` · ${lows.join(", ")}`:''} · ${didnt}`})}); const data=await res.json().catch(()=>({})); setSendState(data.message||""); }catch{ setSendState(""); } setSending(false); }}>
-        <input type="email" required value={email} onChange={e=>setEmail(e.target.value)} placeholder="tu correo" aria-label="tu correo" />
-        <button type="submit" disabled={sending}>{sending?"guardando…":"guardar mi correo"}</button>
-      </form>
-      {sendState && <p role="status">{sendState}</p>}
-      <p>¿Quieres tu plan personalizado, con acompañamiento semanal y seguimiento por WhatsApp?</p>
-      <a className="casa-cta" href="/casa-interior">conoce Casa Interior →</a>
-    </section>}
-  </main>;
+function Opts({items,value,set}:{items:string[];value:string;set:(v:string)=>void}){return <div className="plan-opts">{items.map(k=><button key={k} type="button" className={value===k?"on":""} onClick={()=>set(k)}>{k}</button>)}</div>}
+export default function Plan(){
+ const [intention,setIntention]=useState("");const [moment,setMoment]=useState("");const [scores,setScores]=useState<Record<string,string>>({});
+ const [triedSel,setTriedSel]=useState("");const [didnt,setDidnt]=useState("");const [space,setSpace]=useState("");const [when,setWhen]=useState("");
+ const [done,setDone]=useState<number[]>([]);const [email,setEmail]=useState("");const [sendState,setSendState]=useState("");const [sending,setSending]=useState(false);
+ useEffect(()=>{const e=new URLSearchParams(window.location.search).get("email");if(e)setEmail(e)},[]);
+ const ready=intention&&moment&&areas.every(a=>scores[a])&&triedSel&&didnt&&space&&when;
+ const plan=ready?buildPlan(intention,moment,scores,triedSel,didnt,space):[];
+ const lows=areas.filter(a=>scores[a]===levels[0]);
+ return <main className="casa-page">
+  <a className="casa-back" href="/">← leyladelap.com</a>{" "}<span className="lang-toggle"><strong>ES</strong> | <a href="/en/plan">EN</a></span>
+  <p className="section-kicker">GRATIS · PARA PRINCIPIANTES</p><h1>Tu plan meditativo de 7 días</h1>
+  <p className="casa-intro">Este es un primer espacio para ti. Para pausar… y que mires con honestidad dónde estás hoy.</p><p>Tu plan se arma según tus respuestas, de un banco de 62 técnicas. Cada actividad viene explicada paso a paso. No promete curar ansiedad, duelo o insomnio.</p>
+  <h2>¿Cuál es tu intención?</h2><Opts items={intentions} value={intention} set={setIntention}/>
+  <h2>¿Qué momento estás viviendo?</h2><Opts items={moments} value={moment} set={setMoment}/>
+  <h2>Obsérvate sin juicio</h2><p>Hoy, ¿cómo sientes cada una?</p>{areas.map(a=><div key={a}><p><strong>{a}</strong></p><Opts items={levels} value={scores[a]||""} set={v=>setScores({...scores,[a]:v})}/></div>)}
+  <h2>¿Qué has intentado antes?</h2><Opts items={tried} value={triedSel} set={setTriedSel}/>
+  <h2>¿Y qué no te ha funcionado?</h2><Opts items={didntWork} value={didnt} set={setDidnt}/>
+  <h2>¿Cuánto espacio quieres dedicarte cada día?</h2><Opts items={spaces} value={space} set={setSpace}/>
+  <h2>¿Cuándo puedes?</h2><Opts items={whens} value={when} set={setWhen}/>
+  {ready&&<section><h2>Tu plan · {intention.toLowerCase()} · {when.toLowerCase()}</h2>
+  <p><strong>Por qué este plan es para ti:</strong> {intention} · {moment}{lows.length?` · ${lows.join(", ")}`:''} · {didnt}.</p>
+  <p>Si una práctica te incomoda, para, abre los ojos y muévete. Esto acompaña, no sustituye terapia. Duelo severo, trauma o no poder funcionar necesita apoyo profesional.</p>
+  {plan.map((t,i)=>{const g=guide[t.cat];return <div key={t.id} className="plan-day"><label><input type="checkbox" checked={done.includes(i)} onChange={()=>setDone(done.includes(i)?done.filter(x=>x!==i):[...done,i])}/> <strong>Día {i+1} · {t.mins} min. {t.text}</strong></label>
+  <p><strong>Qué es:</strong> {g.what}</p><p><strong>Cómo hacerlo:</strong> {g.steps}</p><p><strong>Qué puedes sentir:</strong> {g.feel}</p><p><strong>Si incomoda:</strong> {g.ifBad}</p></div>})}
+  <p className="casa-doodle">tómale screenshot a tu plan ♡</p>
+  <h3>Déjame tu correo</h3>
+  <form className="plan-email" onSubmit={async e=>{e.preventDefault();if(sending)return;setSending(true);try{const res=await fetch("/api/subscribe",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email,lang:"es",source:"plan-gratis",summary:`${intention} · ${moment} · ${didnt}`})});const data=await res.json().catch(()=>({}));setSendState(data.message||"")}catch{setSendState("")}setSending(false)}}>
+  <input type="email" required value={email} onChange={e=>setEmail(e.target.value)} placeholder="tu correo" aria-label="tu correo"/><button type="submit" disabled={sending}>{sending?"guardando…":"guardar mi correo"}</button></form>
+  {sendState&&<p role="status">{sendState}</p>}
+  <p>¿Quieres tu plan personalizado, con acompañamiento semanal y seguimiento por WhatsApp?</p><a className="casa-cta" href="/casa-interior">conoce Casa Interior →</a></section>}
+ </main>;
 }
