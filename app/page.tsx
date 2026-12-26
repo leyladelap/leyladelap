@@ -90,7 +90,7 @@ export default function Home() {
           <p>Para personas con estrés laboral, ansiedad o frustración, que quieren relajarse, bajar el ritmo y aprender a meditar con acompañamiento, a su ritmo.</p>
           <p>Respiración, meditación y ejercicios simples para bajar la ansiedad, dormir mejor y relajarte. Cada plan es distinto, hecho para ti.</p>
           <p className="casa-lead-detail">Plan personalizado + acompañamiento semanal 45 min + WhatsApp · ES/EN<br/>3 meses $450 USD · 6 meses $800 USD</p>
-          <img className="casa-photo-main casa-lead-photo" src="https://lh3.googleusercontent.com/d/1tGYEJ9Cr7NPqCXu_OBr7ykbmsE8OiB6O=w1000" alt="Leyla de la Peña sonriendo" /><span className="casa-doodle casa-hola">hola, soy Leyla ~</span><div className="casa-hero-btns"><a className="btn-primary" href="/casa-interior">QUIERO EMPEZAR →</a><a className="btn-ghost" href="/plan">PLAN GRATIS</a></div>
+          <img className="casa-photo-main casa-lead-photo" src="https://lh3.googleusercontent.com/d/1tGYEJ9Cr7NPqCXu_OBr7ykbmsE8OiB6O=w1000" alt="Leyla de la Peña sonriendo" /><span className="casa-doodle casa-hola">hola, soy Leyla ~</span><a className="casa-historia-link" href="/bitacora-sobre-mi">más sobre mi historia →</a><div className="casa-hero-btns"><a className="btn-primary" href="/casa-interior">QUIERO EMPEZAR →</a><a className="btn-ghost" href="/plan">PLAN GRATIS</a></div>
         </div>
       </section>
 

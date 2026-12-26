@@ -608,7 +608,8 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 .casa-hero-organic:before{content:"";position:absolute;right:-70px;top:-30px;width:280px;height:280px;background:#e9ede4;opacity:.65;z-index:-1}
 .casa-photo-main{display:block;width:min(440px,86%);height:auto;object-fit:contain;margin:0 0 0 auto;transform:rotate(.6deg);box-shadow:14px 18px 0 rgba(214,191,171,.35)}
 .casa-lead-photo{margin:28px auto 6px}
-.casa-hola{display:block;margin:16px 0 14px;color:#2f5aa8;font-size:1.35rem;transform:rotate(-1deg)}
+.casa-hola{display:block;margin:16px 0 6px;color:#2f5aa8;font-size:1.35rem;transform:rotate(-1deg)}
+.casa-historia-link{display:block;margin:0 0 16px;color:#2f5aa8;font-size:.95rem;text-decoration:underline;text-underline-offset:4px}
 .casa-star{position:absolute;left:6px;top:90px;color:#2f5aa8;font-size:1.5rem;transform:rotate(-8deg)}
 .casa-hero-btns{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:8px 0 22px}
 .casa-lead .casa-hero-btns{justify-content:center}
