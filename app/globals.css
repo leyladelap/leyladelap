@@ -639,3 +639,11 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 @media(max-width:640px){.casa-reviews-price{margin:56px 0 44px}.casa-reviews-head{flex-direction:column;align-items:flex-start;gap:26px}.casa-reviews-head .casa-photo-bn{width:min(320px,82%)}}
 
 .casa-historia-corta{max-width:560px;margin:14px auto 6px;text-align:center;line-height:1.7;color:#5E4636}
+
+.galeria-cierre{max-width:620px;margin:90px auto 70px;text-align:center;padding:54px 28px;background:rgba(255,255,255,.38);border:1px solid rgba(214,191,171,.55)}
+.galeria-cierre h2{font-family:"EB Garamond",Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.25;color:var(--cacao);margin:16px 0}
+.galeria-cierre p{color:var(--muted);line-height:1.85}
+.galeria-cierre-botones{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.galeria-cierre-botones a{padding:14px 22px;border:1px solid var(--cacao);color:var(--cacao);text-decoration:none;letter-spacing:.08em;text-transform:uppercase;font-size:.78rem}
+.galeria-cierre-botones a:first-child{background:#c98a9b;border-color:#c98a9b;color:#fff}
+.momento{margin-bottom:110px}
