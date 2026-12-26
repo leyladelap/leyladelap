@@ -628,3 +628,12 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
   .sticky-plan{display:block;position:fixed;left:14px;right:14px;bottom:14px;z-index:60;background:#A1A57C;color:#fff!important;text-align:center;padding:15px 18px;letter-spacing:.12em;text-transform:uppercase;font-size:.82rem;font-weight:700;text-decoration:none;box-shadow:0 12px 30px rgba(94,70,54,.22)}
   body{padding-bottom:72px}
 }
+
+/* Reviews junto al precio, con aire */
+.casa-reviews-price{margin:72px 0 56px}
+.casa-reviews-head{display:flex;gap:42px;align-items:center;margin-bottom:42px}
+.casa-reviews-head .casa-photo-bn{width:min(300px,38%);height:auto;object-fit:contain;flex:0 0 auto}
+.casa-reviews-head h2{margin-top:0}
+.casa-reviews-head blockquote{margin:18px 0}
+.casa-reviews-price .casa-prices{margin-top:0}
+@media(max-width:640px){.casa-reviews-price{margin:56px 0 44px}.casa-reviews-head{flex-direction:column;align-items:flex-start;gap:26px}.casa-reviews-head .casa-photo-bn{width:min(320px,82%)}}
