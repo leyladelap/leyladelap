@@ -647,3 +647,11 @@ footer{padding:58px 5vw 34px;display:grid;grid-template-columns:1fr auto;gap:35p
 .galeria-cierre-botones a{padding:14px 22px;border:1px solid var(--cacao);color:var(--cacao);text-decoration:none;letter-spacing:.08em;text-transform:uppercase;font-size:.78rem}
 .galeria-cierre-botones a:first-child{background:#c98a9b;border-color:#c98a9b;color:#fff}
 .momento{margin-bottom:110px}
+
+/* Casa Interior minimalista: menos texto, mas aire */
+.casa-page{max-width:680px;padding:84px 28px 110px}
+.casa-page section{margin:72px 0}
+.casa-minimal p{margin:10px 0}
+.casa-minimal ol{padding-left:22px}
+.casa-minimal li{margin:14px 0}
+@media(max-width:640px){.casa-page{padding:64px 24px 96px}.casa-page section{margin:56px 0}}
