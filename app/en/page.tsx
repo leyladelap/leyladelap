@@ -133,7 +133,7 @@ export default function HomeEn() {
         <div className="footer-brand">
           <Image src={logoLeyla} width={352} height={103} alt="Leyla de la Peña" className="footer-logo" />
           <p>A personal universe for self-discovery.</p>
-          <p className="nenufar-nota nenufar-footer">the turtle: slow movement, presence, her own rhythm, coming home. the water lily: stillness, water, contemplation.</p>
+          <p className="nenufar-nota nenufar-footer">today I walk slowly, observing myself, carrying my home with me like the turtle, and when the noise rises I breathe quietly like the water lily on the water, returning to myself without having to understand everything.</p>
         </div>
         <div className="footer-links">
           <a href="#experiences">EXPERIENCES</a>

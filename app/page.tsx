@@ -204,7 +204,7 @@ export default function Home() {
         <div className="footer-brand">
           <Image src={logoLeyla} width={352} height={103} alt="Leyla de la Peña" className="footer-logo" />
           <p>A personal universe for self-discovery.</p>
-          <p className="nenufar-nota nenufar-footer">la tortuga: movimiento lento, presencia, ritmo propio, regreso a casa. el nenúfar: quietud, agua, contemplación.</p>
+          <p className="nenufar-nota nenufar-footer">hoy camino despacio, observándome, llevando mi casa conmigo como la tortuga, y cuando sube el ruido respiro quieta como el nenúfar sobre el agua, volviendo a mí sin tener que entenderlo todo.</p>
         </div>
         <div className="footer-links">
           <a href="#experiences">EXPERIENCIAS</a>

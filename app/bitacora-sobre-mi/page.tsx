@@ -62,8 +62,7 @@ export default function BitacoraSobreMi() {
       <p className="galeria-formacion">200 hrs Hatha y Ashtanga Vinyasa · 100 hrs Yin Yoga · 300 hrs en Rishikesh Yogkulam · diez meses en India · 3 meses en Tailandia · 1 mes en Nepal · 1 mes en Sri Lanka · Dalai Lama y monjes tibetanos · monjes de Koyasan</p>
 
       <aside className="simbolos-papelito" aria-label="La tortuga y el nenúfar">
-        <div><h3>la tortuga</h3><p>movimiento lento · presencia · ritmo propio · regreso a casa · observación y paciencia · habitar el camino</p><p className="simbolos-cierre">es una criatura que lleva su casa consigo</p></div>
-        <div><h3>el nenúfar</h3><p>quietud · agua · naturaleza · contemplación · belleza orgánica</p></div>
+        <p>hoy camino despacio, observándome, llevando mi casa conmigo como la tortuga, y cuando sube el ruido respiro quieta como el nenúfar sobre el agua, volviendo a mí sin tener que entenderlo todo.</p>
       </aside>
 
       <footer className="galeria-foot">
