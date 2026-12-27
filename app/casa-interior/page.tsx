@@ -21,9 +21,9 @@ export default function CasaInterior() {
       {[reviews[1], reviews[3], reviews[6]].map((r) => <blockquote key={r}>“{r}”</blockquote>)}
       <p><a href="https://www.instagram.com/p/Dc9NnGEiVHc/">Ver todas las reviews en mi Instagram →</a></p></div></div>
     <section className="casa-prices" id="precios"><h2>Elige tu proceso</h2>
-      <div><h3>3 meses</h3><p className="casa-price">$450 USD</p><p>Plan + 12 acompañamientos + WhatsApp y tracker. <strong>Completo o a meses.</strong></p><a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior-3-meses" target="_blank" rel="noreferrer">reservar →</a></div>
+      <div><h3>3 meses</h3><p className="casa-price">$450 USD</p><p>Plan + 12 acompañamientos + WhatsApp y tracker.</p><a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior-3-meses" target="_blank" rel="noreferrer">reservar →</a></div>
       <div><h3>6 meses</h3><p className="casa-price">$800 USD</p><p>Plan + 24 acompañamientos + WhatsApp y tracker.</p><a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior-6-meses" target="_blank" rel="noreferrer">reservar →</a></div>
-      <p><strong>Pago por PayPal, transferencia o efectivo, completo o a meses.</strong></p><p className="write-me"><img className="write-me-photo" src="https://lh3.googleusercontent.com/d/1tGYEJ9Cr7NPqCXu_OBr7ykbmsE8OiB6O=w1000" alt="Leyla" /><a className="casa-cta" href="mailto:universe@leyladelap.com?subject=Quiero%20Casa%20Interior&body=Hola%20Leyla%2C%20quiero%20Casa%20Interior.">escríbeme: quiero Casa Interior →</a></p>
+      <p><strong>Pago por PayPal, transferencia o efectivo.</strong></p><p className="write-me"><img className="write-me-photo" src="https://lh3.googleusercontent.com/d/1tGYEJ9Cr7NPqCXu_OBr7ykbmsE8OiB6O=w1000" alt="Leyla" /><a className="casa-cta" href="mailto:universe@leyladelap.com?subject=Quiero%20Casa%20Interior&body=Hola%20Leyla%2C%20quiero%20Casa%20Interior.">escríbeme: quiero Casa Interior →</a></p>
     </section></section>
     <section className="casa-plan"><h2>¿Prefieres ir a tu ritmo?</h2>
       <p>7 días, 10 a 15 minutos al día, según tus respuestas.</p>
