@@ -65,7 +65,7 @@ export default function BitacoraSobreMi() {
 
       <section className="galeria-cierre" aria-label="Casa Interior">
         <p className="section-kicker">CASA INTERIOR</p>
-        <h2>Hoy acompaño conmigo, Leyla. No una app ni un curso grabado.</h2>
+        <h2>Hoy acompaño en Casa Interior.</h2>
         <p>Si tienes estrés laboral, ansiedad, frustración o estás en duelo, puedes empezar con mi plan gratis de 7 días o trabajar conmigo en Casa Interior.</p>
         <div className="galeria-cierre-botones"><a href="/casa-interior">quiero empezar →</a><a href="/plan">plan gratis</a></div>
       </section>
