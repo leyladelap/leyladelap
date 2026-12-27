@@ -8,13 +8,13 @@ import { logoLeyla } from "./logo-leyla";
 export const metadata = { title: "Leyla de la Peña | Meditación para ansiedad, estrés laboral y duelo", description: "habitarte, elegirte, construir. Acompañamiento en meditación para ansiedad, estrés laboral, frustración y duelo. Plan gratis de 7 días.", openGraph: { title: "Leyla de la Peña", description: "habitarte, elegirte, construir. Meditación con acompañamiento, ES/EN.", url: "https://leyladelap.com", siteName: "Leyla de la Peña", images: [{ url: "https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w1200", width: 1200, height: 1200, alt: "Leyla de la Peña con su tambor" }], locale: "es_MX", type: "website" }, twitter: { card: "summary_large_image", title: "Leyla de la Peña", description: "habitarte, elegirte, construir.", images: ["https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w1200"] } };
 
 const audienceSignals = [
-  "Tienes estrés laboral, no duermes bien y quieres relajarte.",
-  "Quieres meditar, pero sin acompañamiento no lo sostienes.",
-  "Estás atravesando un duelo y necesitas respirar, sentir sin tener que explicarlo todo y volver a ti poco a poco.",
-  "Sientes frustración cuando las cosas no salen como esperabas.",
-  "Quieres encontrar tu valor dentro de ti, y dejar de buscarlo afuera.",
-  "Estás aprendiendo a poner límites sin culpa.",
-  "Quieres encontrar tu voz y empezar a escucharte de verdad.",
+  "Dormir tranquila.",
+  "Calmarte cuando todo pesa.",
+  "Atravesar tu duelo acompañada.",
+  "Vivir con menos frustración.",
+  "Elegirte sin culpa.",
+  "Decir no y sostenerlo.",
+  "Vivir la vida que tú elijas.",
 ];
 
 function SpiralIcon({ className = "" }: { className?: string }) {
@@ -107,8 +107,8 @@ export default function Home() {
       <section className="recognition" aria-labelledby="recognition-title">
         <div className="quiet-heading">
           <p className="section-kicker">PARA QUIÉN ES</p>
-          <h2 id="recognition-title">Para ti, si sientes <span className="doodle-circle">ansiedad<svg viewBox="0 0 160 60" aria-hidden="true"><ellipse cx="80" cy="30" rx="74" ry="24" fill="none" stroke="#2f5aa8" strokeWidth="2" transform="rotate(-3 80 30)"/></svg></span>, frustración o tu mente no para.</h2>
-          <p className="quiet-sub">Un espacio para sentir sin tener que entenderlo todo.</p><svg className="doodle-wave" viewBox="0 0 220 18" aria-hidden="true"><path d="M3 10 Q 22 2 42 10 T 82 10 T 122 10 T 162 10 T 217 9" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg>
+          <h2 id="recognition-title">Para ti, si quieres sentirte en <span className="doodle-circle">paz<svg viewBox="0 0 160 60" aria-hidden="true"><ellipse cx="80" cy="30" rx="74" ry="24" fill="none" stroke="#2f5aa8" strokeWidth="2" transform="rotate(-3 80 30)"/></svg></span> contigo y con tu vida.</h2>
+          <p className="quiet-sub">A tu ritmo, acompañada.</p><svg className="doodle-wave" viewBox="0 0 220 18" aria-hidden="true"><path d="M3 10 Q 22 2 42 10 T 82 10 T 122 10 T 162 10 T 217 9" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg>
         </div>
         <div className="signal-list">
           {audienceSignals.map((signal, index) => (

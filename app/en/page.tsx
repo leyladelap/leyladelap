@@ -67,11 +67,11 @@ export default function HomeEn() {
       <section className="recognition" aria-labelledby="recognition-title-en">
         <div className="quiet-heading">
           <p className="section-kicker">WHO IT IS FOR</p>
-          <h2 id="recognition-title-en">For you, if you feel <span className="doodle-circle">anxiety<svg viewBox="0 0 160 60" aria-hidden="true"><ellipse cx="80" cy="30" rx="74" ry="24" fill="none" stroke="#2f5aa8" strokeWidth="2" transform="rotate(-3 80 30)"/></svg></span>, frustration, or your mind won't stop.</h2>
-          <p className="quiet-sub">A space to feel, without having to understand it all.</p><svg className="doodle-wave" viewBox="0 0 220 18" aria-hidden="true"><path d="M3 10 Q 22 2 42 10 T 82 10 T 122 10 T 162 10 T 217 9" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg>
+          <h2 id="recognition-title-en">For you, if you want to feel at <span className="doodle-circle">peace<svg viewBox="0 0 160 60" aria-hidden="true"><ellipse cx="80" cy="30" rx="74" ry="24" fill="none" stroke="#2f5aa8" strokeWidth="2" transform="rotate(-3 80 30)"/></svg></span> with yourself and your life.</h2>
+          <p className="quiet-sub">At your pace, with accompaniment.</p><svg className="doodle-wave" viewBox="0 0 220 18" aria-hidden="true"><path d="M3 10 Q 22 2 42 10 T 82 10 T 122 10 T 162 10 T 217 9" fill="none" stroke="#2f5aa8" strokeWidth="2" strokeLinecap="round"/></svg>
         </div>
         <div className="signal-list">
-          {["You have work stress, you do not sleep well, and you want to relax.", "You want to meditate, but without accompaniment you do not keep it up.", "You are going through grief and need to breathe, feel without having to explain it all, and come back to yourself little by little.", "You feel frustration when things do not turn out as you expected.", "You want to find your worth within yourself, and stop looking for it outside.", "You are learning to set boundaries without guilt.", "You want to find your voice and start truly listening to yourself."].map((signal, index) => (
+          {["Sleep peacefully.", "Calm down when everything feels heavy.", "Move through your grief with accompaniment.", "Live with less frustration.", "Choose yourself without guilt.", "Say no and stick to it.", "Live the life you choose."].map((signal, index) => (
             <article className="signal-row" key={signal}><span>0{index + 1}</span><p>{signal}</p></article>
           ))}
         </div>
