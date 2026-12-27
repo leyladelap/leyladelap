@@ -23,7 +23,7 @@ export default function CasaInteriorEn() {
     <section className="casa-prices" id="prices"><h2>Choose your process</h2>
       <div><h3>3 months</h3><p className="casa-price">$450 USD</p><p>Plan + 12 accompaniments + WhatsApp and tracker.</p><a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior-3-meses" target="_blank" rel="noreferrer">book →</a></div>
       <div><h3>6 months</h3><p className="casa-price">$800 USD</p><p>Plan + 24 accompaniments + WhatsApp and tracker.</p><a className="casa-cta reserve-btn" href="https://cal.com/leyladelap/casa-interior-6-meses" target="_blank" rel="noreferrer">book →</a></div>
-      <p><strong>Payment by PayPal, bank transfer or cash.</strong></p><p className="write-me"><img className="write-me-photo" src="https://lh3.googleusercontent.com/d/1tGYEJ9Cr7NPqCXu_OBr7ykbmsE8OiB6O=w1000" alt="Leyla" /><a className="casa-cta" href="mailto:universe@leyladelap.com?subject=I%20want%20Casa%20Interior&body=Hi%20Leyla%2C%20I%20want%20Casa%20Interior.">message me: I want Casa Interior →</a></p>
+      <p><strong>Payment by bank transfer or cash.</strong></p><p className="write-me"><img className="write-me-photo" src="https://lh3.googleusercontent.com/d/1tGYEJ9Cr7NPqCXu_OBr7ykbmsE8OiB6O=w1000" alt="Leyla" /><a className="casa-cta" href="mailto:universe@leyladelap.com?subject=I%20want%20Casa%20Interior&body=Hi%20Leyla%2C%20I%20want%20Casa%20Interior.">message me: I want Casa Interior →</a></p>
     </section></section>
     <section className="casa-plan"><h2>Prefer to go at your own pace?</h2>
       <p>7 days, 10 to 15 minutes a day, based on your answers.</p>

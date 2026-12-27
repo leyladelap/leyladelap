@@ -31,7 +31,7 @@ const offers = [
     title: "Terapia sensorial",
     summary: "Baño de sonido · tecito",
     label: "MÉRIDA",
-    body: "Sesión presencial 1:1 en Mérida para estrés laboral, ansiedad y mente que no para. Baño de sonido, estiramientos suaves y tecito para relajarte y descansar de verdad. 90 minutos. Paquete de 4: $200 USD. Pago por PayPal, transferencia o efectivo.",
+    body: "Sesión presencial 1:1 en Mérida para estrés laboral, ansiedad y mente que no para. Baño de sonido, estiramientos suaves y tecito para relajarte y descansar de verdad. 90 minutos. Paquete de 4: $200 USD. Pago por transferencia o efectivo.",
     price: "$55 USD",
     links: [{ label: "reservar", href: "https://cal.com/leyladelap/terapia-sensorial" }],
   },
