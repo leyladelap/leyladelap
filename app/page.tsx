@@ -5,7 +5,7 @@ import SubscribeForm from "@/components/SubscribeForm";
 import MeditationRecommender from "@/components/MeditationRecommender";
 import { logoLeyla } from "./logo-leyla";
 
-export const metadata = { title: "Leyla de la Peña | Somos la luz de Dios. Vívelo.", description: "Somos la luz de Dios. Vívelo. Te recuerdo lo que tu alma ya sabe. Plan gratis de 7 días y acompañamiento para ansiedad, estrés laboral, frustración y duelo.", openGraph: { title: "Leyla de la Peña", description: "Somos la luz de Dios. Vívelo. Te recuerdo lo que tu alma ya sabe, ES/EN.", url: "https://leyladelap.com", siteName: "Leyla de la Peña", images: [{ url: "https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w1200", width: 1200, height: 1200, alt: "Leyla de la Peña con su tambor" }], locale: "es_MX", type: "website" }, twitter: { card: "summary_large_image", title: "Leyla de la Peña", description: "Somos la luz de Dios. Vívelo.", images: ["https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w1200"] } };
+export const metadata = { title: "Leyla de la Peña | Te recuerdo lo que tu alma ya sabe", description: "Somos la luz de Dios. Vívelo. Te recuerdo lo que tu alma ya sabe. Plan gratis de 7 días y acompañamiento para ansiedad, estrés laboral, frustración y duelo.", openGraph: { title: "Leyla de la Peña", description: "Somos la luz de Dios. Vívelo. Te recuerdo lo que tu alma ya sabe, ES/EN.", url: "https://leyladelap.com", siteName: "Leyla de la Peña", images: [{ url: "https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w1200", width: 1200, height: 1200, alt: "Leyla de la Peña con su tambor" }], locale: "es_MX", type: "website" }, twitter: { card: "summary_large_image", title: "Leyla de la Peña", description: "Somos la luz de Dios. Vívelo.", images: ["https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w1200"] } };
 
 const audienceSignals = [
   "Dormir tranquila.",
@@ -86,7 +86,7 @@ export default function Home() {
         <a className="nav-cta" href="#experiences">EMPEZAR</a>
       </header>
 
-      <HomeEditorialHero kicker="UN UNIVERSO PERSONAL" headline="Somos la luz de Dios. Vívelo." exploreLabel="Plan gratis" exploreHref="/plan" listenLabel="Escuchar meditaciones" journalLabel="Bitácora" />
+      <HomeEditorialHero kicker="UN UNIVERSO PERSONAL" headline="Te recuerdo lo que tu alma ya sabe" exploreLabel="Plan gratis" exploreHref="/plan" listenLabel="Escuchar meditaciones" journalLabel="Bitácora" />
 
       <section className="recognition" aria-label="Identidad">
         <div className="quiet-heading">

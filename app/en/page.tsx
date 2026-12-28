@@ -4,7 +4,7 @@ import SubscribeForm from "@/components/SubscribeForm";
 import MeditationRecommender from "@/components/MeditationRecommender";
 import UniverseIcons from "../UniverseIcons";
 import { logoLeyla } from "../logo-leyla";
-export const metadata = { title: "Leyla de la Peña | We are the light of God. Live it.", description: "We are the light of God. Live it. I remind you what your soul already knows. Free 7-day plan and accompaniment for anxiety, work stress, frustration and grief.", openGraph: { title: "Leyla de la Peña", description: "We are the light of God. Live it. I remind you what your soul already knows, ES/EN.", url: "https://leyladelap.com/en", siteName: "Leyla de la Peña", images: [{ url: "https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w1200", width: 1200, height: 1200, alt: "Leyla de la Peña with her drum" }], locale: "en_US", type: "website" }, twitter: { card: "summary_large_image", title: "Leyla de la Peña", description: "We are the light of God. Live it.", images: ["https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w1200"] } };
+export const metadata = { title: "Leyla de la Peña | I remind you what your soul already knows", description: "We are the light of God. Live it. I remind you what your soul already knows. Free 7-day plan and accompaniment for anxiety, work stress, frustration and grief.", openGraph: { title: "Leyla de la Peña", description: "We are the light of God. Live it. I remind you what your soul already knows, ES/EN.", url: "https://leyladelap.com/en", siteName: "Leyla de la Peña", images: [{ url: "https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w1200", width: 1200, height: 1200, alt: "Leyla de la Peña with her drum" }], locale: "en_US", type: "website" }, twitter: { card: "summary_large_image", title: "Leyla de la Peña", description: "We are the light of God. Live it.", images: ["https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w1200"] } };
 function SpiralIcon({ className = "" }: { className?: string }) {
   return (<svg className={className} viewBox="0 0 60 60" aria-hidden="true"><path d="M30 30 m0 -3 a3 3 0 0 1 3 3 a6 6 0 0 1 -6 6 a10 10 0 0 1 -10 -10 a15 15 0 0 1 15 -15 a21 21 0 0 1 21 21" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /><circle cx="55" cy="52" r="2" fill="#E8A0B4" /></svg>);
 }
@@ -39,7 +39,7 @@ export default function HomeEn() {
         <a className="nav-cta" href="#experiences">START</a>
       </header>
 
-      <HomeEditorialHero kicker="A PERSONAL UNIVERSE" headline="We are the light of God. Live it." exploreLabel="Free plan" exploreHref="/en/plan" listenLabel="Listen to meditations" journalLabel="Journal" />
+      <HomeEditorialHero kicker="A PERSONAL UNIVERSE" headline="I remind you what your soul already knows" exploreLabel="Free plan" exploreHref="/en/plan" listenLabel="Listen to meditations" journalLabel="Journal" />
 
       <section className="recognition" aria-label="Identity">
         <div className="quiet-heading">
