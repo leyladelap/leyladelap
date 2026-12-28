@@ -4,7 +4,7 @@ import SubscribeForm from "@/components/SubscribeForm";
 import MeditationRecommender from "@/components/MeditationRecommender";
 import UniverseIcons from "../UniverseIcons";
 import { logoLeyla } from "../logo-leyla";
-export const metadata = { title: "Leyla de la Peña | I remind you what your soul already knows", description: "We are the light of God. Live it. I remind you what your soul already knows. Free 7-day plan and accompaniment for anxiety, work stress, frustration and grief.", openGraph: { title: "Leyla de la Peña", description: "We are the light of God. Live it. I remind you what your soul already knows, ES/EN.", url: "https://leyladelap.com/en", siteName: "Leyla de la Peña", images: [{ url: "https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w1200", width: 1200, height: 1200, alt: "Leyla de la Peña with her drum" }], locale: "en_US", type: "website" }, twitter: { card: "summary_large_image", title: "Leyla de la Peña", description: "We are the light of God. Live it.", images: ["https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w1200"] } };
+export const metadata = { title: "Leyla de la Peña | I remind you what your soul already knows", description: "Accompaniment to return to your peace. I remind you what your soul already knows. Free 7-day plan and accompaniment for anxiety, work stress, frustration and grief.", openGraph: { title: "Leyla de la Peña", description: "Accompaniment to return to your peace. I remind you what your soul already knows, ES/EN.", url: "https://leyladelap.com/en", siteName: "Leyla de la Peña", images: [{ url: "https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w1200", width: 1200, height: 1200, alt: "Leyla de la Peña with her drum" }], locale: "en_US", type: "website" }, twitter: { card: "summary_large_image", title: "Leyla de la Peña", description: "Accompaniment to return to your peace.", images: ["https://lh3.googleusercontent.com/d/1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ=w1200"] } };
 function SpiralIcon({ className = "" }: { className?: string }) {
   return (<svg className={className} viewBox="0 0 60 60" aria-hidden="true"><path d="M30 30 m0 -3 a3 3 0 0 1 3 3 a6 6 0 0 1 -6 6 a10 10 0 0 1 -10 -10 a15 15 0 0 1 15 -15 a21 21 0 0 1 21 21" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /><circle cx="55" cy="52" r="2" fill="#E8A0B4" /></svg>);
 }
@@ -15,7 +15,7 @@ const collage = [
   ["1IxDR2o8WsEniy-DL9yGgAqXMF3-5jp0D","collage-e","back-pink","live slowly and breathe"],
   ["1z2r0miHhQASycTdSnInxOyMWG8dt-46k","collage-c","back-mint","When you want to take a small step and choose yourself."],
   ["1zSrU4Tr_Wvu2TUtwCw1CyhD6cMuM8evp","collage-f","back-blue","You do not have to understand what you are living to deserve company while you go through it"],
-  ["1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP","collage-g","back-cream","We are the light of God. Live it."],
+  ["1qFM4aV09VTWax-MhpuLNDfuJoxp7U2VP","collage-g","back-cream","Accompaniment to return to your peace."],
   ["1Xbfe9bOHQgc2G7fQACwbH9-VG7wogXRQ","collage-h","back-pink","I am the light of God that never fails"],
   ["15Ea273Rk2GFtHTs1ZYSOcKtWkc_EnRHL","collage-i","back-mint","Maybe one day I will explain in words what it feels like to be at peace."],
 ];
@@ -44,7 +44,7 @@ export default function HomeEn() {
       <section className="recognition" aria-label="Identity">
         <div className="quiet-heading">
           <p className="section-kicker">I REMIND YOU WHAT YOUR SOUL ALREADY KNOWS</p>
-          <h2>We are the light of God. <em>Live it.</em></h2>
+          <h2>Accompaniment to return to <em>your peace.</em></h2>
           <p className="quiet-sub">the turtle carries its home with it · the water lily breathes quietly on the water · the spiral returns to you, little by little 𖦹</p>
         </div>
         <div className="casa-lead-copy">
